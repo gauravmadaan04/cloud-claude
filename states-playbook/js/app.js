@@ -281,7 +281,7 @@ function storyCard(p, i, n) {
       : '<b>No other state</b> has copied it yet.'}${p.national_status === 'none' ? ' There is no all-India scheme.' : ''}</p>
     <div class="actions">
       <a class="btn primary" href="#/policy/${esc(p.id)}">Read the full story ${icon('right', { size: 20 })}</a>
-      ${proof(p.evidence_level)}
+      ${proof(p.evidence_level)}${strainChip(p)}
     </div>
     <div class="dots-nav" role="group" aria-label="Choose an idea">
       ${Array.from({ length: n }, (_, k) => `<button type="button" data-story-go="${k}" aria-label="Idea ${k + 1}" ${k === i ? 'aria-current="true"' : ''}></button>`).join('')}
