@@ -178,10 +178,24 @@
      "type": "report"
     },
     {
+     "title": "PM launches Bihar's Mukhyamantri Mahila Rojgar Yojana",
+     "publisher": "Prime Minister's Office",
+     "year": 2025,
+     "url": "https://www.pmindia.gov.in/en/news_updates/pm-launches-bihars-mukhyamantri-mahila-rojgar-yojana",
+     "type": "government"
+    },
+    {
      "title": "West Bengal Assembly Elections 2026 | Higher dole promise, shifting sentiment reshape women's vote (PTI)",
      "publisher": "Deccan Herald",
      "year": 2026,
      "url": "https://www.deccanherald.com/elections/west-bengal/wb-polls-dole-women-3991641",
+     "type": "news"
+    },
+    {
+     "title": "State verdicts redraw India's political map (Sanjay Kumar)",
+     "publisher": "The Tribune",
+     "year": 2026,
+     "url": "https://www.tribuneindia.com/news/comment/implication-of-verdict-2026-on-national-politics/",
      "type": "news"
     }
    ]
@@ -189,11 +203,11 @@
   {
    "id": "women-vote-as-much-as-men",
    "title": "Women now vote as much as men, or more",
-   "text": "In the 2024 Lok Sabha election, 65.78% of women electors voted against 65.55% of men, only the second time women outvoted men in a general election. In Bihar women have outvoted men in every assembly election since 2010, by 8.8 points in 2025. Women are 48.6% of electors, so schemes that reach them reach about half the electorate. Whether schemes caused the rise in women's turnout is not proven.",
+   "text": "In the 2024 Lok Sabha election, 65.78% of women electors voted against 65.55% of men, only the second time women outvoted men in a general election. In Bihar women's turnout topped men's in the 2010, 2015 and 2025 assembly polls (60.5% vs 53.3% in 2015; 8.8 points ahead in 2025). Women are 48.6% of electors, so schemes that reach them reach about half the electorate. Whether schemes caused the rise in women's turnout is not proven.",
    "strength": "strong",
    "examples": [
     "Lok Sabha 2024: women 65.78%, men 65.55%",
-    "Bihar 2010: women 59.6%, men 54.9%; 2025: women ahead by 8.8 points",
+    "Bihar 2015: women 60.5%, men 53.3%; 2025: women ahead by 8.8 points",
     "Jharkhand 2024: women 70.5%, men 65.1%"
    ],
    "sources": [
@@ -210,6 +224,13 @@
      "year": 2024,
      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2088064",
      "type": "data"
+    },
+    {
+     "title": "How Bihar polls show the emergence of women vote bank",
+     "publisher": "Governance Now",
+     "year": 2015,
+     "url": "https://www.governancenow.com/news/regular-story/how-bihar-polls-show-the-emergence-women-vote-bank",
+     "type": "news"
     },
     {
      "title": "Bihar Verdict 2025: Not just 'Dus Hazari', slew of other schemes by Nitish Kumar made state's women his solid vote bank",
@@ -338,7 +359,7 @@
    "strength": "strong",
    "examples": [
     "Maharashtra 2024: ₹7,500 in women's accounts before polling",
-    "Bihar 2025: ₹10,000 transfers before polling"
+    "Bihar 2025: ₹10,000 each to 75 lakh women in September, weeks before the vote"
    ],
    "sources": [
     {
@@ -354,13 +375,20 @@
      "year": 2024,
      "url": "https://openthemagazine.com/cover-story/welfare-wins",
      "type": "news"
+    },
+    {
+     "title": "PM launches Bihar's Mukhyamantri Mahila Rojgar Yojana",
+     "publisher": "Prime Minister's Office",
+     "year": 2025,
+     "url": "https://www.pmindia.gov.in/en/news_updates/pm-launches-bihars-mukhyamantri-mahila-rojgar-yojana",
+     "type": "government"
     }
    ]
   },
   {
    "id": "disaster-response-rewarded",
-   "title": "Good disaster response is rewarded",
-   "text": "Voters blame ruling parties even for weather they cannot control, but fewer do so when the government responds strongly with relief. Visible, fast protection in a crisis is one of the few areas where a causal study shows a vote reward.",
+   "title": "Strong disaster relief softens the blame voters give",
+   "text": "Voters blame ruling parties even for weather they cannot control, but fewer do so when the government responds strongly with relief. Visible, fast relief in a crisis is one of the few areas where a causal study shows a vote benefit, though it comes as a smaller penalty rather than a gain.",
    "strength": "strong",
    "examples": [
     "State elections after droughts and floods: vigorous relief reduced the penalty"
@@ -435,5 +463,198 @@
    ]
   }
  ],
- "voter_groups": {}
+ "voter_groups": {
+  "women": {
+   "label": "women voters",
+   "size": 476311240,
+   "size_text": "about 47.6 crore women electors (48.6% of all electors)",
+   "year": "2024",
+   "source": {
+    "title": "ECI releases statistical reports of General Elections 2024 (press release, 26 Dec 2024)",
+    "publisher": "Press Information Bureau / Election Commission of India",
+    "year": 2024,
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2088064",
+    "type": "data"
+   }
+  },
+  "mothers": {
+   "label": "women giving birth each year",
+   "size": 25200000,
+   "size_text": "about 2.52 crore registered births a year",
+   "year": "2023",
+   "source": {
+    "title": "2023 saw decline in registered births and increase in registered deaths, says govt. report",
+    "publisher": "The Hindu",
+    "year": 2025,
+    "url": "https://www.thehindu.com/news/national/2023-saw-decline-in-registered-births-and-increase-in-registered-deaths-says-govt-report/article70159042.ece",
+    "type": "news"
+   }
+  },
+  "girls": {
+   "label": "girls in school",
+   "size": 119600000,
+   "size_text": "about 12 crore girls in school (48.4% of 24.72 crore students; our calculation)",
+   "year": "2025-26",
+   "source": {
+    "title": "UDISE+ 2025-26 (PIB backgrounder, August 2026)",
+    "publisher": "Press Information Bureau / Ministry of Education",
+    "year": 2026,
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026817960201.pdf",
+    "type": "government"
+   }
+  },
+  "students": {
+   "label": "school students",
+   "size": 247200000,
+   "size_text": "about 24.72 crore school students",
+   "year": "2025-26",
+   "source": {
+    "title": "UDISE+ 2025-26 (PIB backgrounder, August 2026)",
+    "publisher": "Press Information Bureau / Ministry of Education",
+    "year": 2026,
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026817960201.pdf",
+    "type": "government"
+   }
+  },
+  "parents": {
+   "label": "parents",
+   "size": null,
+   "size_text": "No official count of parents found",
+   "year": "",
+   "source": null
+  },
+  "farmers": {
+   "label": "farmers getting PM-KISAN",
+   "size": 94400000,
+   "size_text": "over 9.44 crore farmers paid in the 23rd PM-KISAN instalment (2.18 crore women)",
+   "year": "2026",
+   "source": {
+    "title": "23rd instalment of PM-KISAN (PIB backgrounder, 20 June 2026)",
+    "publisher": "Press Information Bureau",
+    "year": 2026,
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026620898101.pdf",
+    "type": "government"
+   }
+  },
+  "rural-poor": {
+   "label": "poor families in villages",
+   "size": null,
+   "size_text": "No single official count found",
+   "year": "",
+   "source": null
+  },
+  "urban-poor": {
+   "label": "poor families in towns and cities",
+   "size": null,
+   "size_text": "No single official count found",
+   "year": "",
+   "source": null
+  },
+  "workers": {
+   "label": "informal workers registered on e-Shram",
+   "size": 318900000,
+   "size_text": "over 31.89 crore unorganised workers registered on e-Shram",
+   "year": "2026",
+   "source": {
+    "title": "e-Shram (PIB press release, 2026)",
+    "publisher": "Press Information Bureau / Ministry of Labour and Employment",
+    "year": 2026,
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2303053",
+    "type": "government"
+   }
+  },
+  "seniors": {
+   "label": "people aged 60 and over",
+   "size": 138000000,
+   "size_text": "about 13.8 crore people aged 60+ (official projection)",
+   "year": "2021",
+   "source": {
+    "title": "India's elderly population grows to 13.8 crore in 2021 (PTI, citing NSO 'Elderly in India 2021')",
+    "publisher": "Business Today",
+    "year": 2021,
+    "url": "https://www.businesstoday.in/lifestyle/health/story/indias-elderly-population-grows-to-138-cr-in-2021-over-lower-death-rates-nso-study-304209-2021-08-15",
+    "type": "data"
+   }
+  },
+  "youth": {
+   "label": "voters aged 18-29",
+   "size": 215918770,
+   "size_text": "about 21.6 crore electors aged 18-29 (18-19 and 20-29 added together)",
+   "year": "2024",
+   "source": {
+    "title": "Largest electorate for General Elections - over 96.88 crore electors registered across the country (press release, 9 Feb 2024)",
+    "publisher": "Press Information Bureau / Election Commission of India",
+    "year": 2024,
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2005189",
+    "type": "data"
+   }
+  },
+  "commuters": {
+   "label": "bus and train commuters",
+   "size": null,
+   "size_text": "No official count found",
+   "year": "",
+   "source": null
+  },
+  "patients": {
+   "label": "patients",
+   "size": null,
+   "size_text": "No official count found",
+   "year": "",
+   "source": null
+  },
+  "city-residents": {
+   "label": "people living in towns and cities",
+   "size": 377000000,
+   "size_text": "about 37.7 crore people (31.1% of 121 crore; our calculation)",
+   "year": "2011",
+   "source": {
+    "title": "Statistical Year Book India 2017, Chapter 28: Urban Development",
+    "publisher": "Ministry of Statistics and Programme Implementation",
+    "year": 2017,
+    "url": "https://www.mospi.gov.in/sites/default/files/Statistical_year_book_india_chapters/Ch_28_SYB2017.pdf",
+    "type": "data"
+   }
+  },
+  "tribal": {
+   "label": "Scheduled Tribe people",
+   "size": 104500000,
+   "size_text": "about 10.45 crore people (8.6% of the population)",
+   "year": "2011",
+   "source": {
+    "title": "Statistical profile of Scheduled Tribes (PIB backgrounder, 3 Oct 2024)",
+    "publisher": "Press Information Bureau",
+    "year": 2024,
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/oct/doc2024103406801.pdf",
+    "type": "government"
+   }
+  },
+  "coastal": {
+   "label": "people in coastal areas",
+   "size": null,
+   "size_text": "No official count found",
+   "year": "",
+   "source": null
+  },
+  "businesses": {
+   "label": "small businesses",
+   "size": null,
+   "size_text": "No official figure opened (Udyam registrations not checked)",
+   "year": "",
+   "source": null
+  },
+  "everyone": {
+   "label": "all voters",
+   "size": 979751847,
+   "size_text": "about 98 crore electors",
+   "year": "2024",
+   "source": {
+    "title": "ECI releases statistical reports of General Elections 2024 (press release, 26 Dec 2024)",
+    "publisher": "Press Information Bureau / Election Commission of India",
+    "year": 2024,
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2088064",
+    "type": "data"
+   }
+  }
+ }
 }

@@ -52,6 +52,7 @@ const VOTE_EV = {
   mixed: { label: 'Mixed', long: 'The evidence points both ways.' },
   commentary: { label: 'Commentary only', long: 'Journalists or politicians say so, without data.' },
 };
+const EV_RANK = { strong: 0, suggestive: 1, mixed: 2, commentary: 3 };
 const ROUTE_NAMES = {
   'central-scheme': 'An existing central scheme', 'finance-commission': 'Finance Commission grants', 'disaster-funds': 'Disaster funds',
   dmf: 'District Mineral Foundation', csr: 'Company CSR funds', 'welfare-cess': 'Construction workers’ welfare cess',
@@ -173,10 +174,11 @@ const easySort = (a, b) => a.strain_n - b.strain_n || a.ev_rank - b.ev_rank || (
 function easyWins() { return live().filter(isEasy).sort(easySort); }
 const routeInfo = (id) => (D.leaders.routes || []).find((r) => r.id === id) || null;
 const routeName = (id) => routeInfo(id)?.name || ROUTE_NAMES[id] || id;
-const groupLabel = (g) => D.leaders.voter_groups?.[g]?.label || GROUPS[g] || g;
+const groupLabel = (g) => GROUPS[g] || D.leaders.voter_groups?.[g]?.label || g;
+const cap = (t) => (t ? t[0].toUpperCase() + t.slice(1) : t);
 function groupSize(g) {
   const v = D.leaders.voter_groups?.[g];
-  return v?.size_text ? `<small>${esc(v.size_text)}</small>` : '';
+  return v?.size && v?.size_text ? `<small>${esc(cap(v.size_text))}</small>` : '';
 }
 function seenMeter(key) {
   const s = SEEN[key];
@@ -716,7 +718,11 @@ function politicsSection(p) {
   const po = p.politics;
   if (!po) return '';
   const all = po.evidence || [];
-  const ev = all.filter((e) => e.kind !== 'opinion');
+  const ev = all.map((e, i) => ({ ...e, i })).filter((e) => e.kind !== 'opinion')
+    .sort((a, b) => (EV_RANK[a.strength] ?? 9) - (EV_RANK[b.strength] ?? 9) || a.i - b.i);
+  const evItem = (e) => `<li><span class="ev-badge" data-s="${esc(e.strength)}" data-tip="${esc(VOTE_EV[e.strength]?.long || '')}" tabindex="0">${esc(VOTE_EV[e.strength]?.label || e.strength)}</span>
+        <span>${e.election ? `<b>${esc(e.election)}.</b> ` : ''}${esc(e.text)}${srcRef(p, e.source)}</span></li>`;
+  const SHOW = 4;
   const rated = all.filter((e) => e.kind === 'opinion');
   return `<section>${sectionHead('vote', p.lesson ? 'The political side' : 'Why a leader would back it')}
     ${po.pitch && !p.lesson ? `<blockquote class="pitch"><p>${esc(po.pitch)}</p><cite>The promise, in people’s own words</cite></blockquote>` : ''}
@@ -729,10 +735,10 @@ function politicsSection(p) {
         ${seenMeter(po.visibility)}</div>
     </div>
     <h3 class="sub-h">Has it won votes before?</h3>
-    ${ev.length ? `<ul class="ev-list">${ev.map((e) => `
-      <li><span class="ev-badge" data-s="${esc(e.strength)}" data-tip="${esc(VOTE_EV[e.strength]?.long || '')}" tabindex="0">${esc(VOTE_EV[e.strength]?.label || e.strength)}</span>
-        <span>${e.election ? `<b>${esc(e.election)}.</b> ` : ''}${esc(e.text)}${srcRef(p, e.source)}</span></li>`).join('')}</ul>`
-      : '<p class="muted">We found no study or survey that links this policy to election results. Few policies are ever studied this way, so this is not proof that it does not help.</p>'}
+    ${ev.length ? `${po.causal_study ? '' : '<p>No careful study has yet measured whether this idea itself won votes. Here is what surveys and election results show, strongest first.</p>'}
+      <ul class="ev-list">${ev.slice(0, SHOW).map(evItem).join('')}</ul>
+      ${ev.length > SHOW ? `<details class="more-ev"><summary>Show ${ev.length - SHOW} more</summary><ul class="ev-list">${ev.slice(SHOW).map(evItem).join('')}</ul></details>` : ''}`
+      : '<p class="muted">We found no study or survey linking this idea to election results. Few policies are ever studied this way, so this does not mean it does not help.</p>'}
     ${rated.length ? `<h3 class="sub-h">How people rated it</h3>
       <ul class="ev-list">${rated.map((e) => `<li><span class="ev-badge" data-s="opinion" data-tip="What people told researchers. It shows how they felt about it, not how they voted." tabindex="0">Survey</span>
         <span>${esc(e.text)}${srcRef(p, e.source)}</span></li>`).join('')}</ul>` : ''}
@@ -1273,7 +1279,7 @@ function viewLeaders(params) {
   const stock = routes.filter((r) => Number.isFinite(r.size_cr) && r.size_cr > 0 && (r.recurring === false || r.size_kind === 'unspent balance'))
     .map((r) => ({ id: r.id, label: r.name, value: r.size_cr, text: r.size_text || '' })).sort((a, b) => b.value - a.value);
   const lessonsV = Ld.lessons || [];
-  const groups = Object.entries(Ld.voter_groups || {}).filter(([, g]) => g && g.size_text);
+  const groups = Object.entries(Ld.voter_groups || {}).filter(([, g]) => g && g.size && g.size_text).sort((a, b) => b[1].size - a[1].size);
   setTimeout(() => {
     const f = params.get('s');
     const el = f && document.getElementById(f);
@@ -1373,7 +1379,7 @@ function viewLeaders(params) {
             <p class="small">${leaderSource(x.sources)}</p>
           </article>`).join('')}</div>` : '<p class="muted">The evidence review is being compiled.</p>'}
         ${groups.length ? `<h3 class="sub-h" style="margin-top:28px">Large groups of voters these ideas reach</h3>
-          <div class="facts">${groups.map(([id, g]) => `<div class="fact"><b>${esc(g.size_text)}</b><span>${esc(g.label || GROUPS[id] || id)}${g.year ? ` (${esc(g.year)})` : ''}</span><p class="small">${leaderSource(g.source)}</p></div>`).join('')}</div>` : ''}
+          <div class="facts">${groups.map(([id, g]) => `<div class="fact"><b>${esc(fmtCount(g.size))}</b><span>${esc(cap(g.label) || GROUPS[id] || id)}${g.year ? ` (${esc(g.year)})` : ''}</span><p>${esc(cap(g.size_text))}</p><p class="small">${leaderSource(g.source)}</p></div>`).join('')}</div>` : ''}
       </div>
     </section>
 
@@ -1684,6 +1690,13 @@ async function main() {
     return;
   }
   window.addEventListener('hashchange', route);
+  // A printed brief should show the full vote evidence, not a folded list.
+  let opened = [];
+  window.addEventListener('beforeprint', () => {
+    opened = [...document.querySelectorAll('main details.more-ev:not([open])')];
+    opened.forEach((d) => { d.open = true; });
+  });
+  window.addEventListener('afterprint', () => { opened.forEach((d) => { d.open = false; }); opened = []; });
   route();
 }
 

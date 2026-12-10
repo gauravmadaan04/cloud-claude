@@ -112,3 +112,22 @@ independent fact-check pass; "the brief" means the research instructions.
 - Heat: the NCDC 2024 heat-death counts were not used (unverifiable). No city budget for a heat action plan was found, so new_money_cr is null.
 - Smog towers: '14% of all government spending' uses the brief's ₹86 lakh crore figure; running cost shown as a range (₹1.5 crore O&M to ~₹2.4 crore with power, DPCC via DTE).
 - All politics.evidence arrays are empty: none of the research files carries sourced electoral evidence for these ten entries.
+
+## Votes research
+
+- Strength labels describe how well an item links a policy to votes. Items that only report an election result or a reach figure carry 'commentary', even when the fact itself is solid.
+- No scheme-level causal study (difference-in-differences or regression discontinuity on vote shares) was found for any of the 26 priority policies. The 'strong' items are general studies (Uppal; Zimmermann; Cole, Healy and Werker; Baskaran, Min and Uppal; Min and Golden).
+- Several Lokniti-CSDS numbers are cited second-hand through news or think-tank write-ups (Maharashtra 2024 via ISAS and Open; Jharkhand 2024 via BehanBox; Madhya Pradesh 2023 and Telangana 2023 via Oneindia; Andhra Pradesh 2024 via The India Forum; Tamil Nadu women's lead via Scroll). The original tables were not opened for these.
+- Lokniti topline quotes are copied from PDF tables; spacing is flattened. Delhi 2020 is an election-eve (pre-poll) survey, and Tamil Nadu 2016 is a pre-poll survey, not post-poll. The Telangana 2023 file is labelled a survey with fieldwork 25 Nov-1 Dec 2023.
+- Down To Earth gave Bihar 2010 turnout as women 59.6% and men 54.9%; another source seen gave lower figures (about 54.5% and 51.1%). The 2010 figures were left out; check ECI data before using them.
+- Bihar ₹10,000 payment: the PMO says 75 lakh women were paid at launch (26 Sept 2025); Newslaundry says about 1.20 crore women got it by the election; an ISAS brief gave a much lower figure. Later instalments may explain the gap.
+- SBI's Ladli Behna estimate is significant only at the 10% level; treat it as weak.
+- The Tamil Nadu 10-point women's lead for the AIADMK is cited by Scroll (2019) from an earlier Lokniti-CSDS post-poll; the year (assumed 2016) was not confirmed from the original table.
+- The Election Commission 'Leap of Faith' quote comes from a two-column PDF page; the quoted words were joined across columns and should be checked against the printed page. The Model Code text came from a district copy.
+- Tamil Nadu 2026 seat counts come from Open magazine (final: TVK 108, DMK 59, AIADMK 47); a Business Today piece gave early trends (TVK 97). How the new government was formed was not checked.
+- No Lokniti-CSDS post-poll tables were found for West Bengal 2026, Tamil Nadu 2026, Kerala 2026 or Bihar 2025; the 2026 lessons rest on results and news reports.
+- The Deccan Herald figure that BJP women's vote in Madhya Pradesh rose from 43% to 50% was not used because its source was unclear.
+- Voter group sizes for girls, youth and city residents are our own calculations from the quoted figures. Seniors is a 2021 projection (all people, not only voters). Farmers counts PM-KISAN payees, not all farm households. Mothers counts registered births in 2023 (2.52 crore), a little below the brief's 2.56 crore.
+- The lesson 'Women now vote as much as men' is marked strong because turnout is measured Election Commission data; it makes no claim that schemes caused the rise.
+- Only the 26 priority policies (plus Rythu Bandhu phone checks and Delhi odd-even) were researched; the other policies in the list have no by_policy entries and should be read as 'not checked', not 'no evidence'.
+- Results for Gujarat 2007, Chhattisgarh 2013 and Haryana 2019 were not sourced separately and are not stated as facts.

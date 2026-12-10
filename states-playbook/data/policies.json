@@ -271,6 +271,30 @@
      "year": 2013,
      "url": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf",
      "type": "government"
+    },
+    {
+     "id": "s15",
+     "title": "How does Nitish Kumar fare with Bihar's women voters?",
+     "publisher": "Newslaundry",
+     "year": 2020,
+     "url": "https://www.newslaundry.com/amp/story/2020%2F11%2F06%2Fhow-does-nitish-kumar-fare-with-bihars-women-voters",
+     "type": "news"
+    },
+    {
+     "id": "s16",
+     "title": "How Bihar polls show the emergence of women vote bank",
+     "publisher": "Governance Now",
+     "year": 2015,
+     "url": "https://www.governancenow.com/news/regular-story/how-bihar-polls-show-the-emergence-women-vote-bank",
+     "type": "news"
+    },
+    {
+     "id": "s17",
+     "title": "Bihar Verdict 2025: Not just 'Dus Hazari', slew of other schemes by Nitish Kumar made state's women his solid vote bank",
+     "publisher": "Down To Earth",
+     "year": 2025,
+     "url": "https://www.downtoearth.org.in/governance/bihar-verdict-2025-not-just-dus-hazari-slew-of-other-schemes-by-nitish-kumar-made-states-women-his-solid-vote-bank",
+     "type": "news"
     }
    ],
    "benefits": {
@@ -357,7 +381,32 @@
     "visible_in": "At the start of the school year, then every day on the road to school",
     "visible_months": 3,
     "visibility": "medium",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "Lokniti-CSDS found the NDA's vote among women (39%) was about the same as its overall vote (39.1%), so no special women's swing showed up despite the cycles.",
+      "strength": "suggestive",
+      "election": "Bihar 2010 Assembly",
+      "source": "s15"
+     },
+     {
+      "text": "Women's turnout passed men's in 2010. Commentators link this to the cycles and other schemes for women; no study shows the schemes caused it.",
+      "strength": "commentary",
+      "election": "Bihar 2010 Assembly",
+      "source": "s16"
+     },
+     {
+      "text": "By 2019-20 about 70 lakh girls had received a bicycle or money for one, which made the scheme widely felt.",
+      "strength": "commentary",
+      "election": "Bihar 2020 Assembly (context)",
+      "source": "s15"
+     },
+     {
+      "text": "Down To Earth credits cycles, 50% panchayat seats and job quotas for women for Nitish Kumar's women vote bank. A journalist's view, not survey proof.",
+      "strength": "commentary",
+      "election": "Bihar 2025 Assembly",
+      "source": "s17"
+     }
+    ],
     "watch_out": "If the state buys bicycles itself, quality complaints follow: West Bengal's new chief minister called the earlier cycles 'substandard'. Paying money against receipts, as Bihar did, avoids a big purchase contract and the blame that comes with it."
    }
   },
@@ -1361,6 +1410,14 @@
      "year": 2020,
      "url": "https://nhm.gov.in/New_Updates_2018/Report_Population_Projection_2019.pdf",
      "type": "government"
+    },
+    {
+     "id": "s9",
+     "title": "BJP Sweeps Odisha After Landslide Victory, Ends 24-Year Rule Of Naveen Patnaik's BJD",
+     "publisher": "Outlook (PTI)",
+     "year": 2024,
+     "url": "https://outlookindia.com/elections/bjp-sweeps-odisha-after-landslide-victory-ends-24-year-rule-of-naveen-patnaiks-bjd",
+     "type": "news"
     }
    ],
    "benefits": {
@@ -1435,7 +1492,14 @@
     "visible_in": "From pregnancy registration, with four payments over about a year",
     "visible_months": 6,
     "visibility": "medium",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "No survey or study found linking Mamata to votes. The BJD, which began it in 2011, won 113 seats in 2019 but only 51 in 2024.",
+      "strength": "commentary",
+      "election": "Odisha 2024 Assembly",
+      "source": "s9"
+     }
+    ],
     "watch_out": "In Odisha better-off families gained most, and only 54% of surveyed mothers got any money; the poorest need outreach and simple paperwork. Late or short payments quickly turn the promise into a grievance."
    }
   },
@@ -1633,6 +1697,14 @@
      "year": 2022,
      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jul/doc202272273001.pdf",
      "type": "government"
+    },
+    {
+     "id": "s7",
+     "title": "Did TRS welfare schemes help KCR storm back to power in Telangana?",
+     "publisher": "The News Minute",
+     "year": 2018,
+     "url": "https://www.thenewsminute.com/article/did-trs-welfare-schemes-help-kcr-storm-back-power-telangana-93274",
+     "type": "news"
     }
    ],
    "benefits": {
@@ -1712,7 +1784,14 @@
     "visible_in": "Within weeks, as uniformed teams appear at bus stops and colleges",
     "visible_months": 2,
     "visibility": "high",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "No survey or study found linking SHE Teams to votes. The TRS government that created them was re-elected in 2018.",
+      "strength": "commentary",
+      "election": "Telangana 2018 Assembly",
+      "source": "s7"
+     }
+    ],
     "watch_out": "Patrols can slide into moral policing of couples or bullying of young men, which brings backlash; set clear rules and a complaint line. Undercover-only teams did not cut harassment, so keep teams in uniform and visible."
    }
   },
@@ -2174,6 +2253,14 @@
      "year": 2026,
      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026511867601.pdf",
      "type": "government"
+    },
+    {
+     "id": "s5",
+     "title": "Did TRS welfare schemes help KCR storm back to power in Telangana?",
+     "publisher": "The News Minute",
+     "year": 2018,
+     "url": "https://www.thenewsminute.com/article/did-trs-welfare-schemes-help-kcr-storm-back-power-telangana-93274",
+     "type": "news"
     }
    ],
    "benefits": {
@@ -2248,7 +2335,14 @@
     "visible_in": "Within one round, as farmers get calls asking if they were paid; announce it",
     "visible_months": 2,
     "visibility": "low",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "Farmers hailed Rythu Bandhu (₹4,000 an acre a crop) before the TRS won 88 of 119 seats. No study found on the phone-checks themselves.",
+      "strength": "commentary",
+      "election": "Telangana 2018 Assembly",
+      "source": "s5"
+     }
+    ],
     "watch_out": "Officials may resent being ranked; use the first reports to help, not punish, until several rounds agree. The effect fades if officials learn that nothing follows from the reports."
    }
   },
@@ -4149,6 +4243,30 @@
      "year": 2015,
      "url": "https://www.thc.nic.in/Central%20Governmental%20Rules/Food%20Security%20(Assistance%20to%20State%20Governments)%20Rules,%202015.pdf",
      "type": "government"
+    },
+    {
+     "id": "s14",
+     "title": "Congress and BJP play 'rice politics' in Chhattisgarh (IANS)",
+     "publisher": "Gulf News",
+     "year": 2008,
+     "url": "https://gulfnews.com/world/asia/india/congress-and-bjp-play--rice-politics-in-chhattisgarh-1.142961",
+     "type": "news"
+    },
+    {
+     "id": "s15",
+     "title": "Interview: Dr Raman Singh (Organiser, RSS-linked weekly)",
+     "publisher": "Organiser",
+     "year": 2009,
+     "url": "https://organiser.org/2009/02/15/39550/general/r4fe47423/amp/",
+     "type": "news"
+    },
+    {
+     "id": "s16",
+     "title": "Can freebies counter anti-incumbency in Chhattisgarh?",
+     "publisher": "Governance Now",
+     "year": 2013,
+     "url": "https://www.governancenow.com/news/lse-2013/can-freebies-counter-anti-incumbency-chhattisgarh",
+     "type": "news"
     }
    ],
    "benefits": {
@@ -4237,7 +4355,26 @@
     "visible_in": "Every month on ration day; SMS alerts when trucks leave",
     "visible_months": 6,
     "visibility": "high",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "Before the 2008 vote both the BJP and Congress promised heavily subsidised rice, so cheap grain was not one party's edge.",
+      "strength": "commentary",
+      "election": "Chhattisgarh 2008 Assembly",
+      "source": "s14"
+     },
+     {
+      "text": "Raman Singh's BJP government, which ran the PDS reforms, won a second term in 2008. No survey or study found linking the reforms to votes.",
+      "strength": "commentary",
+      "election": "Chhattisgarh 2008 Assembly",
+      "source": "s15"
+     },
+     {
+      "text": "Governance Now wrote that 'people seem to prefer actual delivery to what has been pledged on a piece of paper'. A journalist's view.",
+      "strength": "commentary",
+      "election": "Chhattisgarh 2013 Assembly",
+      "source": "s16"
+     }
+    ],
     "watch_out": "Private ration dealers and transporters lose income and may go to court; give notice and put the change in a statutory control order. Never cut rations to show savings, as Jharkhand's 2017 experience shows."
    }
   },
@@ -4428,6 +4565,22 @@
      "year": 2007,
      "url": "https://doi.org/10.1016/j.worlddev.2006.07.001",
      "type": "peer-reviewed"
+    },
+    {
+     "id": "s6",
+     "title": "Good-bye people's planning",
+     "publisher": "Down To Earth",
+     "year": 2005,
+     "url": "https://www.downtoearth.org.in/coverage/governance/good-bye-peoples-planning-10388",
+     "type": "news"
+    },
+    {
+     "id": "s7",
+     "title": "A note on Decentralised Planning Initiative: possible lessons from the Kerala experience (MPRA Paper 65710)",
+     "publisher": "K. Jafar; Munich Personal RePEc Archive",
+     "year": 2014,
+     "url": "https://mpra.ub.uni-muenchen.de/65710/9/MPRA_paper_65710.pdf",
+     "type": "report"
     }
    ],
    "benefits": {
@@ -4500,7 +4653,20 @@
     "visible_in": "Within a year, as works chosen in ward meetings appear on the ground",
     "visible_months": 12,
     "visibility": "medium",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "The LDF, which ran the People's Plan, lost badly. Down To Earth reported claims of high-handed CPI(M) cadres and said the plan had 'turned into a farce'.",
+      "strength": "commentary",
+      "election": "Kerala 2001 Assembly",
+      "source": "s6"
+     },
+     {
+      "text": "The new UDF government renamed it the Kerala Development Programme but kept its basic structure, so the reform outlived the defeat.",
+      "strength": "commentary",
+      "election": "Kerala 2001 Assembly",
+      "source": "s7"
+     }
+    ],
     "watch_out": "State departments and legislators lose control over projects and may push back; lock the share into a Finance Commission formula so it survives changes of government. Handing duties without money or staff backfires."
    }
   },
@@ -5100,6 +5266,22 @@
      "year": 2012,
      "url": "https://gap.hks.harvard.edu/power-political-voice-women%E2%80%99s-political-representation-and-crime-india",
      "type": "peer-reviewed"
+    },
+    {
+     "id": "s5",
+     "title": "How does Nitish Kumar fare with Bihar's women voters?",
+     "publisher": "Newslaundry",
+     "year": 2020,
+     "url": "https://www.newslaundry.com/amp/story/2020%2F11%2F06%2Fhow-does-nitish-kumar-fare-with-bihars-women-voters",
+     "type": "news"
+    },
+    {
+     "id": "s6",
+     "title": "How Bihar polls show the emergence of women vote bank",
+     "publisher": "Governance Now",
+     "year": 2015,
+     "url": "https://www.governancenow.com/news/regular-story/how-bihar-polls-show-the-emergence-women-vote-bank",
+     "type": "news"
     }
    ],
    "benefits": {
@@ -5174,7 +5356,20 @@
     "visible_in": "At the next panchayat election, when half the winners are women",
     "visible_months": 30,
     "visibility": "medium",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "In 2010, the first assembly poll after the 2006 quota, Lokniti-CSDS found the NDA's vote among women (39%) matched its overall vote (39.1%).",
+      "strength": "suggestive",
+      "election": "Bihar 2010 Assembly",
+      "source": "s5"
+     },
+     {
+      "text": "An expert cited by Governance Now called the 50% panchayat quota and the 35% police job quota 'revolutionary' for women. Commentary, not vote data.",
+      "strength": "commentary",
+      "election": "Bihar 2015 Assembly",
+      "source": "s6"
+     }
+    ],
     "watch_out": "Men who hold seats lose some to rotation, and many may put up wives as proxies ('sarpanch pati'); MoPR's 2025 committee suggests penalties for proxies and public oath-taking. Voters often rate women leaders lower at first even when they do as well."
    }
   },
@@ -5974,6 +6169,22 @@
      "year": 2011,
      "url": "https://en.wikipedia.org/wiki/List_of_states_and_union_territories_of_India_by_urban_population",
      "type": "other"
+    },
+    {
+     "id": "s7",
+     "title": "Tamil Nadu Prepoll 2016: Findings",
+     "publisher": "Lokniti-CSDS",
+     "year": 2016,
+     "url": "https://www.lokniti.org/media/PDF-upload/1537709991_60205900_download_report.pdf",
+     "type": "survey"
+    },
+    {
+     "id": "s8",
+     "title": "Tamil Nadu women are upset with AIADMK for neglecting the schemes Jayalalithaa started",
+     "publisher": "Scroll",
+     "year": 2019,
+     "url": "https://scroll.in/article/918142/tamil-nadu-women-are-upset-with-aiadmk-for-neglecting-the-schemes-jayalalithaa-started",
+     "type": "news"
     }
    ],
    "benefits": {
@@ -6056,7 +6267,26 @@
     "visible_in": "From opening day, every meal",
     "visible_months": 1,
     "visibility": "high",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "88% of pre-poll respondents had heard of Amma canteens and 37.6% said their family had used them: very wide reach.",
+      "strength": "suggestive",
+      "election": "Tamil Nadu 2016 Assembly",
+      "source": "s7"
+     },
+     {
+      "text": "Asked why they backed a party, only 2.2% named 'Amma schemes' and 1.5% government welfare. Popular schemes were rarely the stated reason.",
+      "strength": "suggestive",
+      "election": "Tamil Nadu 2016 Assembly",
+      "source": "s7"
+     },
+     {
+      "text": "A Lokniti-CSDS post-poll (as cited by Scroll) found the AIADMK did 10 points better among women than men; media linked this to Jayalalithaa's welfare for women.",
+      "strength": "suggestive",
+      "election": "Tamil Nadu 2016 Assembly",
+      "source": "s8"
+     }
+    ],
     "watch_out": "Canteens were shut, renamed or had budgets cut after changes of government in Andhra Pradesh and Rajasthan; a neutral name and a ring-fenced budget help them last. Pay operators on time and inspect quality, or kitchens close and decay."
    }
   },
@@ -6523,6 +6753,30 @@
      "year": 2025,
      "url": "https://www.thenewsminute.com/amp/story/andhra-pradesh/opinion-why-the-andhra-govt-must-be-careful-in-reducing-welfare-pensioners",
      "type": "news"
+    },
+    {
+     "id": "s5",
+     "title": "Andhra's Polls Should Temper Political Hopes from Cash Transfers (Venkateshwarlu K.)",
+     "publisher": "The India Forum",
+     "year": 2024,
+     "url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/06/21/1593-1718943554.pdf",
+     "type": "news"
+    },
+    {
+     "id": "s6",
+     "title": "AP CM Chandrababu Naidu launches enhanced pension distribution (IANS)",
+     "publisher": "Telangana Today",
+     "year": 2024,
+     "url": "https://telanganatoday.com/ap-cm-chandrababu-naidu-launches-enhanced-pension-distribution",
+     "type": "news"
+    },
+    {
+     "id": "s7",
+     "title": "Andhra Pradesh gets ready to deliver social security pensions using government staff, leaving volunteers in a lurch",
+     "publisher": "South First",
+     "year": 2024,
+     "url": "https://thesouthfirst.com/news/andhra-pradesh-gets-ready-to-deliver-social-security-pensions-using-government-staff-leaving-volunteers-in-a-lurch",
+     "type": "news"
     }
    ],
    "benefits": {
@@ -6592,7 +6846,32 @@
     "visible_in": "From the first month: money arrives on a fixed date",
     "visible_months": 1,
     "visibility": "high",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "The YSRCP government delivered about ₹2.7 lakh crore in cash transfers over five years, pensions included, but won only 11 seats.",
+      "strength": "commentary",
+      "election": "Andhra Pradesh 2024 Assembly",
+      "source": "s5"
+     },
+     {
+      "text": "Lokniti-CSDS (as reported): 4 in 10 poor voters and over 6 in 10 rich voters backed the TDP alliance, so welfare did not hold even the poor.",
+      "strength": "suggestive",
+      "election": "Andhra Pradesh 2024 Assembly",
+      "source": "s5"
+     },
+     {
+      "text": "The winning TDP alliance had promised ₹4,000 and raised pensions from ₹3,000 to ₹4,000 in July 2024. The higher offer came from the challenger.",
+      "strength": "commentary",
+      "election": "Andhra Pradesh 2024 Assembly",
+      "source": "s6"
+     },
+     {
+      "text": "About 65 lakh people were due pensions in July 2024. No election has yet tested the ₹4,000 pension.",
+      "strength": "commentary",
+      "election": "none yet",
+      "source": "s7"
+     }
+    ],
     "watch_out": "The cost grows every year and is almost impossible to cut later. Re-verification drives that drop names (65.5 lakh to 63.9 lakh in six months in Andhra Pradesh) anger families; give notice and an appeal before any deletion."
    }
   },
@@ -7074,6 +7353,22 @@
      "year": 2022,
      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jul/doc202272273001.pdf",
      "type": "government"
+    },
+    {
+     "id": "s9",
+     "title": "How Bihar polls show the emergence of women vote bank",
+     "publisher": "Governance Now",
+     "year": 2015,
+     "url": "https://www.governancenow.com/news/regular-story/how-bihar-polls-show-the-emergence-women-vote-bank",
+     "type": "news"
+    },
+    {
+     "id": "s10",
+     "title": "Bihar Verdict 2025: Not just 'Dus Hazari', slew of other schemes by Nitish Kumar made state's women his solid vote bank",
+     "publisher": "Down To Earth",
+     "year": 2025,
+     "url": "https://www.downtoearth.org.in/governance/bihar-verdict-2025-not-just-dus-hazari-slew-of-other-schemes-by-nitish-kumar-made-states-women-his-solid-vote-bank",
+     "type": "news"
     }
    ],
    "benefits": {
@@ -7140,7 +7435,20 @@
     "visible_in": "At each recruitment result, and in uniform at local stations",
     "visible_months": 18,
     "visibility": "medium",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "No survey or study found linking the police quota to votes. Commentators list it among reasons for Nitish Kumar's appeal to women.",
+      "strength": "commentary",
+      "election": "Bihar 2015 Assembly",
+      "source": "s9"
+     },
+     {
+      "text": "Down To Earth cites a 35% quota for women in all government jobs as part of Nitish Kumar's women vote bank. A journalist's view.",
+      "strength": "commentary",
+      "election": "Bihar 2025 Assembly",
+      "source": "s10"
+     }
+    ],
     "watch_out": "Male job-seekers may protest and quota rules can be challenged in court; pair the quota with a large recruitment drive so fewer feel they lose. Without toilets, fair postings and promotions, women leave or get stuck at desks."
    }
   },
@@ -7872,6 +8180,14 @@
      "year": 2022,
      "url": "https://ipds.gov.in/webappdocs/RDSS_Docs/Guidelines_RDSS_dt_03_Jan_2022.pdf",
      "type": "government"
+    },
+    {
+     "id": "s8",
+     "title": "Maharashtra Assembly Election: BJP-led Coalition in Landslide Victory (ISAS Brief 1186)",
+     "publisher": "Institute of South Asian Studies, National University of Singapore",
+     "year": 2024,
+     "url": "https://www.isas.nus.edu.sg/wp-content/uploads/2024/12/ISAS-Brief-1186-ISAS_v2-1.pdf",
+     "type": "report"
     }
    ],
    "benefits": {
@@ -7961,6 +8277,12 @@
       "strength": "suggestive",
       "source": "s3",
       "kind": "opinion"
+     },
+     {
+      "text": "No survey or study found linking 24-hour village power to votes. The BJP, in power since the scheme began, won a majority in 2024 with under 1 point more votes than Congress.",
+      "strength": "commentary",
+      "election": "Haryana 2024 Assembly",
+      "source": "s8"
      }
     ],
     "watch_out": "Paying households on high-loss feeders feel punished for others' theft, and cutting hours back is unpopular; explain the rule early and act fast on theft. Slow contracts (flagged by the CAG) delay the payoff."
@@ -8225,6 +8547,14 @@
      "year": 2026,
      "url": "https://prsindia.org/files/policy/policy_committee_reports/16th_FC_Report_Summary.pdf",
      "type": "other"
+    },
+    {
+     "id": "s14",
+     "title": "MP: BJP retains 7 out of 11 mayoral seats, loses 3 to Cong, 1 to AAP",
+     "publisher": "Outlook",
+     "year": 2022,
+     "url": "https://www.outlookindia.com/national/mp-bjp-retains-7-out-of-11-mayoral-seats-loses-3-to-cong-1-to-aap-news-209895",
+     "type": "news"
     }
    ],
    "benefits": {
@@ -8315,7 +8645,14 @@
     "visible_in": "Within months: bins gone, daily door pickup, main roads swept at night",
     "visible_months": 3,
     "visibility": "high",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "In 'India's cleanest city' the BJP won the mayor's race by 5,92,519 votes to 4,59,562. No study found that links the waste system to votes.",
+      "strength": "commentary",
+      "election": "Indore 2022 mayoral",
+      "source": "s14"
+     }
+    ],
     "watch_out": "People resist fees and fines ('no one wants to pay', Scroll 2019), and neighbours of processing plants complain of smell. The yearly bill of about ₹200 crore passes to every future council, so tie fees to good service and publish ward-wise results."
    }
   },
@@ -10863,6 +11200,30 @@
      "year": 2024,
      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2082745",
      "type": "government"
+    },
+    {
+     "id": "s20",
+     "title": "Do voters demand responsive governments? Evidence from Indian disaster relief (Journal of Development Economics 97(2), 2012)",
+     "publisher": "Shawn Cole, Andrew Healy, Eric Werker; abstract via IDEAS/RePEc",
+     "year": 2012,
+     "url": "https://ideas.repec.org/a/eee/deveco/v97y2012i2p167-181.html",
+     "type": "study"
+    },
+    {
+     "id": "s21",
+     "title": "Odisha State Assembly Election, April 2019 (Cyclone Fani, May 2019)",
+     "publisher": "International IDEA",
+     "year": 2024,
+     "url": "https://www.idea.int/node/157001",
+     "type": "report"
+    },
+    {
+     "id": "s22",
+     "title": "Modi praises Naveen, eye on post-poll pact?",
+     "publisher": "OdishaBytes",
+     "year": 2019,
+     "url": "https://odishabytes.com/modi-praises-naveen-eye-on-post-poll-pact/",
+     "type": "news"
     }
    ],
    "benefits": {
@@ -10959,7 +11320,26 @@
     "visible_in": "In the first storm: sirens, SMS, transport to shelters, food; a drill each year",
     "visible_months": 12,
     "visibility": "medium",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "Across Indian states, voters punished ruling parties for bad weather, but fewer did so when relief was vigorous. General evidence, not about Odisha's model.",
+      "strength": "strong",
+      "election": "State elections (many years)",
+      "source": "s20"
+     },
+     {
+      "text": "Cyclone Fani hit on 3 May 2019, after most of Odisha had voted in April; 64 died and 12 lakh were evacuated. So the 2019 result was not a test of the response.",
+      "strength": "commentary",
+      "election": "Odisha 2019 Assembly",
+      "source": "s21"
+     },
+     {
+      "text": "The Prime Minister, from a rival party, publicly praised Naveen Patnaik's handling of Fani. Visible praise, but no study links the model to votes.",
+      "strength": "commentary",
+      "election": "Odisha 2019 Assembly",
+      "source": "s22"
+     }
+    ],
     "watch_out": "Few deaths can hide huge damage: Cyclone Fani (2019) killed 64 but damaged 5.56 lakh houses, and people also judge relief and power restoration. Shelters and volunteers decay in calm years, so fund upkeep and hold the drill every year, not only before a storm."
    }
   },
@@ -13007,6 +13387,30 @@
      "year": 2025,
      "url": "https://www.business-standard.com/india-news/bihar-lowest-sex-ratio-at-birth-2022-crs-report-women-voters-125061100743_1.html",
      "type": "news"
+    },
+    {
+     "id": "s11",
+     "title": "Did TRS welfare schemes help KCR storm back to power in Telangana?",
+     "publisher": "The News Minute",
+     "year": 2018,
+     "url": "https://www.thenewsminute.com/article/did-trs-welfare-schemes-help-kcr-storm-back-power-telangana-93274",
+     "type": "news"
+    },
+    {
+     "id": "s12",
+     "title": "Telangana Survey 2023: Survey Findings (fieldwork 25 Nov-1 Dec 2023)",
+     "publisher": "Lokniti-CSDS",
+     "year": 2023,
+     "url": "https://www.lokniti.org/media/PDF-upload/1703572571_80706800_download_report.pdf",
+     "type": "survey"
+    },
+    {
+     "id": "s13",
+     "title": "What Went Wrong For BRS In Telangana Polls? The Findings Of Lokniti-CSDS Survey Is Here",
+     "publisher": "Oneindia (summarising the Lokniti-CSDS survey)",
+     "year": 2023,
+     "url": "https://www.oneindia.com/hyderabad/what-went-wrong-for-brs-in-telangana-polls-the-findings-of-lokniti-csds-survey-is-here-3698745.html",
+     "type": "news"
     }
    ],
    "benefits": {
@@ -13083,7 +13487,26 @@
     "visible_in": "At every birth; the kit is seen by the whole family",
     "visible_months": 9,
     "visibility": "high",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "The TRS won 88 of 119 seats with about 47% of votes; The News Minute said beneficiaries 'appeared' to back it. A journalist's reading, not a survey.",
+      "strength": "commentary",
+      "election": "Telangana 2018 Assembly",
+      "source": "s11"
+     },
+     {
+      "text": "31% said they benefited from KCR Kit, but 34% named rising unemployment as what they most disliked about the government. The BRS lost.",
+      "strength": "suggestive",
+      "election": "Telangana 2023 Assembly",
+      "source": "s12"
+     },
+     {
+      "text": "Lokniti-CSDS (as reported): over 80% of SC and OBC voters did not get scheme benefits, and 43% of non-beneficiaries voted Congress.",
+      "strength": "suggestive",
+      "election": "Telangana 2023 Assembly",
+      "source": "s13"
+     }
+    ],
     "watch_out": "A scheme named after one leader is easy for the next government to drop, as reportedly happened in Telangana, so use a neutral name. Costs rise as more births move to government hospitals, and late payments turn a gift into a grievance."
    }
   },
@@ -13297,6 +13720,14 @@
      "year": 2026,
      "url": "https://upstox.com/news/business-news/latest-updates/govt-notifies-375-permissible-works-under-vb-g-ram-g-scheme-water-security-gets-biggest-share/article-201322/",
      "type": "news"
+    },
+    {
+     "id": "s8",
+     "title": "Did TRS welfare schemes help KCR storm back to power in Telangana?",
+     "publisher": "The News Minute",
+     "year": 2018,
+     "url": "https://www.thenewsminute.com/article/did-trs-welfare-schemes-help-kcr-storm-back-power-telangana-93274",
+     "type": "news"
     }
    ],
    "benefits": {
@@ -13371,7 +13802,14 @@
     "visible_in": "Within months, as desilting and bund repair happen in the village",
     "visible_months": 6,
     "visibility": "medium",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "No survey or study found linking tank restoration to votes. The TRS, which launched it, won 88 of 119 seats in 2018 and lost in 2023.",
+      "strength": "commentary",
+      "election": "Telangana 2018 Assembly",
+      "source": "s8"
+     }
+    ],
     "watch_out": "Contractors removed a third less silt than estimated and works ran late (CAG), so let villagers check measurements. Tanks need yearly upkeep: restored tanks in Telangana breached in the 2024 floods after maintenance lapsed."
    }
   },
@@ -13624,6 +14062,14 @@
      "year": 2025,
      "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/pradhan-mantri-khanij-kshetra-kalyan-yojana-pmkkky",
      "type": "other"
+    },
+    {
+     "id": "s12",
+     "title": "Tamil Nadu Election Results 2026: Vijay's TVK Shatters DMK–AIADMK Duopoly, Emerges Single-Largest Party",
+     "publisher": "Open magazine",
+     "year": 2026,
+     "url": "https://openthemagazine.com/india/tamil-nadus-political-earthquake-everything-you-need-to-know-about-the-2026-assembly-election-results",
+     "type": "news"
     }
    ],
    "benefits": {
@@ -13702,7 +14148,14 @@
     "visible_in": "From the first week: children eat at school every morning",
     "visible_months": 1,
     "visibility": "high",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "No survey or study found linking the breakfast scheme to votes. The DMK, which began it in 2022, lost in 2026 (59 seats; TVK 108).",
+      "strength": "commentary",
+      "election": "Tamil Nadu 2026 Assembly",
+      "source": "s12"
+     }
+    ],
     "watch_out": "Once started it is very hard to stop: Telangana's 2023 scheme halted after December 2023, and its 2026 relaunch plan with smaller portions drew teachers' complaints. One food-safety scare becomes big news, so fund it as a yearly budget line with strict kitchen checks."
    }
   },
@@ -13912,6 +14365,14 @@
      "year": 2025,
      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2104884",
      "type": "government"
+    },
+    {
+     "id": "s9",
+     "title": "State verdicts redraw India's political map (Sanjay Kumar)",
+     "publisher": "The Tribune",
+     "year": 2026,
+     "url": "https://www.tribuneindia.com/news/comment/implication-of-verdict-2026-on-national-politics/",
+     "type": "news"
     }
    ],
    "benefits": {
@@ -13988,7 +14449,14 @@
     "visible_in": "Every month, when the health worker brings the medicines",
     "visible_months": 6,
     "visibility": "high",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "No survey or study found linking doorstep healthcare to votes. The DMK, which started it in 2021, lost in 2026 as its alliance vote fell 13.9 points.",
+      "strength": "commentary",
+      "election": "Tamil Nadu 2026 Assembly",
+      "source": "s9"
+     }
+    ],
     "watch_out": "Volunteers' pay and workload must be fair or the service stalls. Report how many patients have BP and sugar under control, not just kits handed out, or critics will call it mere distribution."
    }
   },
@@ -14185,6 +14653,14 @@
      "year": 2022,
      "url": "https://gktoday.in/?p=501034",
      "type": "news"
+    },
+    {
+     "id": "s8",
+     "title": "Tamil Nadu Election Results 2026: Vijay's TVK Shatters DMK–AIADMK Duopoly, Emerges Single-Largest Party",
+     "publisher": "Open magazine",
+     "year": 2026,
+     "url": "https://openthemagazine.com/india/tamil-nadus-political-earthquake-everything-you-need-to-know-about-the-2026-assembly-election-results",
+     "type": "news"
     }
    ],
    "benefits": {
@@ -14253,7 +14729,14 @@
     "visible_in": "Every month, as ₹1,000 reaches the student's bank account",
     "visible_months": 1,
     "visibility": "high",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "No survey or study found linking Pudhumai Penn or Tamil Pudhalvan to votes. The DMK government that started them lost in 2026.",
+      "strength": "commentary",
+      "election": "Tamil Nadu 2026 Assembly",
+      "source": "s8"
+     }
+    ],
     "watch_out": "The bill grows every year as new students join, and boys' families will ask for the same (Tamil Nadu added a boys' scheme in 2024). Without an evaluation, critics can say it pays students who would have gone to college anyway."
    }
   },
@@ -14508,6 +14991,22 @@
      "year": 2011,
      "url": "https://en.wikipedia.org/wiki/List_of_states_and_union_territories_of_India_by_urban_population",
      "type": "other"
+    },
+    {
+     "id": "s9",
+     "title": "Rajasthan Postpoll Survey 2023: Survey Findings",
+     "publisher": "Lokniti-CSDS",
+     "year": 2023,
+     "url": "https://www.lokniti.org/media/PDF-upload/1703685027_19401900_download_report.pdf",
+     "type": "survey"
+    },
+    {
+     "id": "s10",
+     "title": "BJP Sweeps Odisha After Landslide Victory, Ends 24-Year Rule Of Naveen Patnaik's BJD",
+     "publisher": "Outlook (PTI)",
+     "year": 2024,
+     "url": "https://outlookindia.com/elections/bjp-sweeps-odisha-after-landslide-victory-ends-24-year-rule-of-naveen-patnaiks-bjd",
+     "type": "news"
     }
    ],
    "benefits": {
@@ -14581,7 +15080,20 @@
     "visible_in": "Within months: worksites in the ward and weekly wages",
     "visible_months": 6,
     "visibility": "medium",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "179 of 678 city respondents (26%) said they benefited from the Indira Gandhi urban job scheme. The Congress government lost.",
+      "strength": "suggestive",
+      "election": "Rajasthan 2023 Assembly",
+      "source": "s9"
+     },
+     {
+      "text": "Odisha's BJD, which ran an urban wage scheme, fell from 113 to 51 seats. No survey found on this or on Kerala's Ayyankali scheme.",
+      "strength": "commentary",
+      "election": "Odisha 2024 Assembly",
+      "source": "s10"
+     }
+    ],
     "watch_out": "Late wages (144 days on average in one Odisha sample) and unfunded promises turn a guarantee into a grievance. Once it is law it is hard to withdraw, so budget for it every year."
    }
   },
@@ -15129,6 +15641,22 @@
      "year": 2026,
      "url": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31",
      "type": "report"
+    },
+    {
+     "id": "s14",
+     "title": "Delhi Election Eve Survey 2020: Findings (fieldwork 31 Jan-6 Feb 2020)",
+     "publisher": "Lokniti-CSDS",
+     "year": 2020,
+     "url": "https://www.lokniti.org/media/PDF-upload/1582887275_8116800_download_report.pdf",
+     "type": "survey"
+    },
+    {
+     "id": "s15",
+     "title": "Delhi Pre-Post Poll 2025: Survey Findings",
+     "publisher": "Lokniti-CSDS",
+     "year": 2025,
+     "url": "https://www.lokniti.org/media/PDF-upload/1741674230_19938800_download_report.pdf",
+     "type": "survey"
     }
    ],
    "benefits": {
@@ -15217,7 +15745,26 @@
     "visible_in": "From the week a clinic opens nearby; people pass it every day",
     "visible_months": 3,
     "visibility": "high",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "37.5% said they had used mohalla clinic services and 89% of them credited the state government. AAP won 62 of 70 seats.",
+      "strength": "suggestive",
+      "election": "Delhi 2020 Assembly",
+      "source": "s14"
+     },
+     {
+      "text": "42.4% said they had used mohalla clinics and 92.5% credited the state government, yet AAP lost. Reach and credit did not prevent defeat.",
+      "strength": "suggestive",
+      "election": "Delhi 2025 Assembly",
+      "source": "s15"
+     },
+     {
+      "text": "Unemployment was the top issue (20%), and 65% said the AAP government was corrupt 'a lot' or 'somewhat'.",
+      "strength": "suggestive",
+      "election": "Delhi 2025 Assembly",
+      "source": "s15"
+     }
+    ],
     "watch_out": "In Delhi the clinics were tied to one party and were shut or renamed after the government changed, so give them a neutral public name. Per-patient pay led to fake-patient claims in Punjab and one-minute consultations in Delhi, which critics will use unless checks start on day one."
    }
   },
@@ -15566,6 +16113,46 @@
      "year": 2022,
      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jul/doc202272273001.pdf",
      "type": "government"
+    },
+    {
+     "id": "s18",
+     "title": "Delhi Election Eve Survey 2020: Findings (fieldwork 31 Jan-6 Feb 2020)",
+     "publisher": "Lokniti-CSDS",
+     "year": 2020,
+     "url": "https://www.lokniti.org/media/PDF-upload/1582887275_8116800_download_report.pdf",
+     "type": "survey"
+    },
+    {
+     "id": "s19",
+     "title": "Aam Aadmi Party Storms Back to Power in Delhi (ISAS Brief 746)",
+     "publisher": "Institute of South Asian Studies, National University of Singapore",
+     "year": 2020,
+     "url": "https://www.isas.nus.edu.sg/wp-content/uploads/2020/03/ISAS-Brief-No.-746.pdf",
+     "type": "report"
+    },
+    {
+     "id": "s20",
+     "title": "Delhi Pre-Post Poll 2025: Survey Findings",
+     "publisher": "Lokniti-CSDS",
+     "year": 2025,
+     "url": "https://www.lokniti.org/media/PDF-upload/1741674230_19938800_download_report.pdf",
+     "type": "survey"
+    },
+    {
+     "id": "s21",
+     "title": "Footnotes to the Delhi shake-up",
+     "publisher": "Deccan Herald",
+     "year": 2025,
+     "url": "https://www.deccanherald.com/opinion/footnotes-to-the-delhi-shake-up-3399113",
+     "type": "news"
+    },
+    {
+     "id": "s22",
+     "title": "Tamil Nadu Election Results 2026: Vijay's TVK Shatters DMK–AIADMK Duopoly, Emerges Single-Largest Party",
+     "publisher": "Open magazine",
+     "year": 2026,
+     "url": "https://openthemagazine.com/india/tamil-nadus-political-earthquake-everything-you-need-to-know-about-the-2026-assembly-election-results",
+     "type": "news"
     }
    ],
    "benefits": {
@@ -15645,7 +16232,44 @@
     "visible_in": "From day one, on every trip, with a zero-fare ticket",
     "visible_months": 1,
     "visibility": "high",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "On the eve of the vote, 49.5% said they had benefited from free DTC bus rides and 90% of them credited the state government. AAP won 62 of 70 seats.",
+      "strength": "suggestive",
+      "election": "Delhi 2020 Assembly",
+      "source": "s18"
+     },
+     {
+      "text": "AAP campaigned on schools, clinics, cheap water and power, and free bus travel for women, and won 62 of 70 seats with almost 54% of the vote.",
+      "strength": "commentary",
+      "election": "Delhi 2020 Assembly",
+      "source": "s19"
+     },
+     {
+      "text": "Only 0.2% of Delhi voters named free bus rides for women as their most important issue, so it was popular but rarely the deciding reason.",
+      "strength": "suggestive",
+      "election": "Delhi 2020 Assembly",
+      "source": "s18"
+     },
+     {
+      "text": "64.6% said they had benefited and 92.8% of them credited the state government, yet AAP lost power. Credit did not turn into enough votes.",
+      "strength": "suggestive",
+      "election": "Delhi 2025 Assembly",
+      "source": "s20"
+     },
+     {
+      "text": "The BJP got about 45% of votes and AAP 43%, down from AAP's 50%-plus in 2020, even as more people said they used free buses.",
+      "strength": "commentary",
+      "election": "Delhi 2025 Assembly",
+      "source": "s21"
+     },
+     {
+      "text": "Tamil Nadu has had free bus travel for women since 2021; the DMK still lost in 2026. No survey found on how bus users voted.",
+      "strength": "commentary",
+      "election": "Tamil Nadu 2026 Assembly",
+      "source": "s22"
+     }
+    ],
     "watch_out": "Costs rise every year, and unpaid dues to bus corporations mean fewer buses or fare rises for men (Karnataka owed ₹5,800 crore in December 2026). It is almost impossible to withdraw, and crowding or rude staff (54% of surveyed Delhi women reported insulting remarks) can turn thanks into anger."
    }
   },
@@ -16018,7 +16642,14 @@
     "visible_in": "Within months of rewiring, when village lights stop going off",
     "visible_months": 6,
     "visibility": "high",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "Researchers noted that Gujarat's pump irrigators are a big vote bank, so rationing farm power was a political risk. No study found that measures Jyotigram's effect on votes.",
+      "strength": "commentary",
+      "election": "Gujarat 2007 Assembly (no data)",
+      "source": "s1"
+     }
+    ],
     "watch_out": "Farmers dislike rationing, and in Gujarat water buyers paid 30-50% more, so plan help for small farmers and the landless who buy water. The biggest risk is raising farm hours later under pressure, which wipes out the savings."
    }
   },
@@ -16495,6 +17126,22 @@
      "year": 2026,
      "url": "https://educationforallinindia.com/wp-content/uploads/2026/10/EFA-Universal-Secondary-Education-2030-UDISE-2025-26-ArunCMehta.pdf",
      "type": "report"
+    },
+    {
+     "id": "s9",
+     "title": "West Bengal Post Poll 2021: Survey Findings",
+     "publisher": "Lokniti-CSDS",
+     "year": 2021,
+     "url": "https://www.lokniti.org/media/PDF-upload/1622695848_3736100_download_report.pdf",
+     "type": "survey"
+    },
+    {
+     "id": "s10",
+     "title": "State verdicts redraw India's political map (Sanjay Kumar)",
+     "publisher": "The Tribune",
+     "year": 2026,
+     "url": "https://www.tribuneindia.com/news/comment/implication-of-verdict-2026-on-national-politics/",
+     "type": "news"
     }
    ],
    "benefits": {
@@ -16575,7 +17222,20 @@
     "visible_in": "Each year as grants reach girls' accounts, and at 18 with the ₹25,000",
     "visible_months": 6,
     "visibility": "medium",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "34% of post-poll respondents said their family benefited from Kanyashree and 96% of them credited the state government. No cross-tab of their vote found.",
+      "strength": "suggestive",
+      "election": "West Bengal 2021 Assembly",
+      "source": "s9"
+     },
+     {
+      "text": "The TMC, which ran Kanyashree from 2013, lost power in 2026. No survey or study found linking Kanyashree itself to votes.",
+      "strength": "commentary",
+      "election": "West Bengal 2026 Assembly",
+      "source": "s10"
+     }
+    ],
     "watch_out": "Marriage may simply move to just after 18, and critics will point to the state's still-high child-marriage rate, so publish honest numbers. False 'unmarried' declarations and late payments need checks, and a ₹25,000 promise is hard to cut later."
    }
   },
@@ -17807,6 +18467,94 @@
      "year": 2019,
      "url": "https://nhm.gov.in/New_Updates_2018/Report_Population_Projection_2019.pdf",
      "type": "government"
+    },
+    {
+     "id": "s10",
+     "title": "Madhya Pradesh Postpoll Survey 2023: Survey Findings",
+     "publisher": "Lokniti-CSDS",
+     "year": 2023,
+     "url": "https://www.lokniti.org/media/PDF-upload/1703684877_6052900_download_report.pdf",
+     "type": "survey"
+    },
+    {
+     "id": "s11",
+     "title": "SBI Research: Economic Empowerment of Women a sine qua non (Ecowrap, 14 Dec 2023)",
+     "publisher": "State Bank of India, Economic Research Department",
+     "year": 2023,
+     "url": "https://sbi.bank.in/documents/13958/36530824/141223-Women+Empowerment+&+Ladli+Behna_Dec23.pdf/af4d25d5-90a7-95ce-8480-2d3b41ea752b?t=1702555704443",
+     "type": "report"
+    },
+    {
+     "id": "s12",
+     "title": "Welfare Wins",
+     "publisher": "Open magazine",
+     "year": 2024,
+     "url": "https://openthemagazine.com/cover-story/welfare-wins",
+     "type": "news"
+    },
+    {
+     "id": "s13",
+     "title": "Maharashtra Assembly Election: BJP-led Coalition in Landslide Victory (ISAS Brief 1186)",
+     "publisher": "Institute of South Asian Studies, National University of Singapore",
+     "year": 2024,
+     "url": "https://www.isas.nus.edu.sg/wp-content/uploads/2024/12/ISAS-Brief-1186-ISAS_v2-1.pdf",
+     "type": "report"
+    },
+    {
+     "id": "s14",
+     "title": "Maiya, Kalpana, and Mahila Mandals: How Women Shaped Jharkhand Assembly Elections",
+     "publisher": "BehanBox",
+     "year": 2024,
+     "url": "https://behanbox.com/2024/11/30/maiya-kalpana-and-mahila-mandals-how-women-shaped-jharkhand-assembly-elections/",
+     "type": "news"
+    },
+    {
+     "id": "s15",
+     "title": "PM launches Bihar's Mukhyamantri Mahila Rojgar Yojana",
+     "publisher": "Prime Minister's Office",
+     "year": 2025,
+     "url": "https://www.pmindia.gov.in/en/news_updates/pm-launches-bihars-mukhyamantri-mahila-rojgar-yojana",
+     "type": "government"
+    },
+    {
+     "id": "s16",
+     "title": "Bihar 2025: Women trust Nitish's delivery over Mahagathbandhan's promises",
+     "publisher": "Newslaundry",
+     "year": 2025,
+     "url": "https://www.newslaundry.com/amp/story/2025%2F11%2F15%2Fbihar-2025-women-trust-nitishs-delivery-over-mahagathbandhans-promises",
+     "type": "news"
+    },
+    {
+     "id": "s17",
+     "title": "West Bengal Assembly Elections 2026 | Higher dole promise, shifting sentiment reshape women's vote (PTI)",
+     "publisher": "Deccan Herald",
+     "year": 2026,
+     "url": "https://www.deccanherald.com/elections/west-bengal/wb-polls-dole-women-3991641",
+     "type": "news"
+    },
+    {
+     "id": "s18",
+     "title": "State verdicts redraw India's political map (Sanjay Kumar)",
+     "publisher": "The Tribune",
+     "year": 2026,
+     "url": "https://www.tribuneindia.com/news/comment/implication-of-verdict-2026-on-national-politics/",
+     "type": "news"
+    },
+    {
+     "id": "s19",
+     "title": "Delhi Assembly Elections 2025: Clash of the handouts as BJP seeks to reclaim city-state after decades (Reuters)",
+     "publisher": "Deccan Herald",
+     "year": 2025,
+     "url": "https://www.deccanherald.com/elections/delhi/delhi-assembly-elections-2025-clash-of-the-handouts-as-bjp-seeks-to-reclaim-city-state-after-decades-3367202",
+     "type": "news"
+    },
+    {
+     "id": "s20",
+     "title": "Tamil Nadu election: Vijay wave crushes DMK, Stalin suffers shock defeats",
+     "publisher": "Deccan Herald",
+     "year": 2026,
+     "url": "https://www.deccanherald.com/elections/tamil-nadu/tamil-nadu-assembly-election-results-2026-how-the-vijay-tsunami-demolished-dmks-dravidian-model-3991500",
+     "type": "news"
     }
    ],
    "benefits": {
@@ -17885,7 +18633,80 @@
     "visible_in": "Every month, when the credit message arrives on the phone",
     "visible_months": 1,
     "visibility": "high",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "80% of post-poll respondents said a woman in their family got Ladli Behna money, and the BJP government was re-elected. Survey data, not proof the scheme caused the win.",
+      "strength": "suggestive",
+      "election": "Madhya Pradesh 2023 Assembly",
+      "source": "s10"
+     },
+     {
+      "text": "SBI economists estimated a small link between Ladli Behna reach and the ruling party's success across districts, but it was significant only at the weak 10% level.",
+      "strength": "suggestive",
+      "election": "Madhya Pradesh 2023 Assembly",
+      "source": "s11"
+     },
+     {
+      "text": "Every Ladki Bahin beneficiary had ₹7,500 before polling; CSDS found 54% of women who applied voted for the ruling Mahayuti, which won a landslide.",
+      "strength": "suggestive",
+      "election": "Maharashtra 2024 Assembly",
+      "source": "s12"
+     },
+     {
+      "text": "CSDS-Lokniti: 50% of all women voted Mahayuti and 33% MVA, a wide gap. Other factors (Modi, alliances) also mattered, so the scheme's share is unknown.",
+      "strength": "suggestive",
+      "election": "Maharashtra 2024 Assembly",
+      "source": "s13"
+     },
+     {
+      "text": "CSDS found 45% of women backed the ruling INDIA bloc against 38% for the NDA, after the state began monthly cash for women (Maiyan Samman). Survey link, not proof.",
+      "strength": "suggestive",
+      "election": "Jharkhand 2024 Assembly",
+      "source": "s14"
+     },
+     {
+      "text": "The ruling JMM returned to power in Jharkhand, one of the few 2024 incumbents to beat a strong BJP push.",
+      "strength": "commentary",
+      "election": "Jharkhand 2024 Assembly",
+      "source": "s13"
+     },
+     {
+      "text": "In September 2025, ₹10,000 each went to 75 lakh women (₹7,500 crore). The NDA then won 202 of 243 seats. No survey found that isolates the payment's effect.",
+      "strength": "commentary",
+      "election": "Bihar 2025 Assembly",
+      "source": "s15"
+     },
+     {
+      "text": "The TMC raised Lakshmir Bhandar to ₹1,500-1,700 a month before the vote; the BJP promised ₹3,000. Cash was matched and outbid.",
+      "strength": "commentary",
+      "election": "West Bengal 2026 Assembly",
+      "source": "s17"
+     },
+     {
+      "text": "The TMC lost power despite Lakshmir Bhandar; its vote share fell by 8.2 points.",
+      "strength": "commentary",
+      "election": "West Bengal 2026 Assembly",
+      "source": "s18"
+     },
+     {
+      "text": "A TMC leader said welfare is now 'viewed as entitlements rather than electoral incentives', pointing also to anger over crimes against women and recruitment scams.",
+      "strength": "commentary",
+      "election": "West Bengal 2026 Assembly",
+      "source": "s17"
+     },
+     {
+      "text": "AAP promised ₹2,100 a month to women and the BJP ₹2,500 to poor women. The BJP won. When both sides promise cash, it stops being an edge.",
+      "strength": "commentary",
+      "election": "Delhi 2025 Assembly",
+      "source": "s19"
+     },
+     {
+      "text": "The DMK paid ₹1,000 a month to women and banked on welfare, yet lost to Vijay's new party TVK. Analysts also blamed heavy self-publicity.",
+      "strength": "commentary",
+      "election": "Tamil Nadu 2026 Assembly",
+      "source": "s20"
+     }
+    ],
     "watch_out": "Once started it is very hard to cut, each election brings promises to raise the amount, and the cost crowds out roads, schools and hospitals. Start well before any election, never during the Model Code of Conduct, and budget for it year after year."
    }
   },
@@ -18322,6 +19143,30 @@
      "year": 2024,
      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2055991",
      "type": "government"
+    },
+    {
+     "id": "s5",
+     "title": "Why Madhya Pradesh's crop price scheme to mollify farmers after 2017 stir has only angered them more",
+     "publisher": "Scroll",
+     "year": 2018,
+     "url": "https://scroll.in/article/900267/why-madhya-pradeshs-crop-price-scheme-to-mollify-farmers-after-2017-stir-has-only-angered-them-more",
+     "type": "news"
+    },
+    {
+     "id": "s6",
+     "title": "Farmers in Gwalior-Chambal at the root",
+     "publisher": "Deccan Herald",
+     "year": 2018,
+     "url": "https://www.deccanherald.com/india/farmers-gwalior-chambal-root-704555.html",
+     "type": "news"
+    },
+    {
+     "id": "s7",
+     "title": "Focus on women voters to PM Modi's magic: What worked for BJP in Madhya Pradesh Assembly elections",
+     "publisher": "Deccan Herald",
+     "year": 2023,
+     "url": "https://www.deccanherald.com/india/madhya-pradesh/focus-on-women-voters-to-pm-modis-magic-what-worked-for-bjp-in-madhya-pradesh-assembly-elections-2794883",
+     "type": "news"
     }
    ],
    "benefits": {
@@ -18390,7 +19235,26 @@
     "visible_in": "Within one season: at the mandi, and when the payment arrives or not",
     "visible_months": 4,
     "visibility": "high",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "Scroll found most farmers it met did not know anyone who had registered for Bhavantar. Reporting, not a survey.",
+      "strength": "commentary",
+      "election": "Madhya Pradesh 2018 Assembly",
+      "source": "s5"
+     },
+     {
+      "text": "A farmer told Deccan Herald 'Bhavantar Yojana has flopped'. Reports suggest the scheme drew anger rather than credit.",
+      "strength": "commentary",
+      "election": "Madhya Pradesh 2018 Assembly",
+      "source": "s6"
+     },
+     {
+      "text": "The BJP lost power in December 2018 (and returned in March 2020). No survey found that isolates Bhavantar's effect.",
+      "strength": "commentary",
+      "election": "Madhya Pradesh 2018 Assembly",
+      "source": "s7"
+     }
+    ],
     "watch_out": "Traders can push prices down in a fixed sale window, and paying MSP minus an average price leaves farmers short, so anger follows. Late payments turn a promised gain into a grievance."
    }
   },
@@ -18981,7 +19845,14 @@
     "visible_in": "The label is seen at once; farm incomes show the result over 5-10 years",
     "visible_months": 12,
     "visibility": "medium",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "The SDF, which made Sikkim organic, lost to the SKM. The new CM said the mission was 'only on paper' and would not be forced on farmers. No study links it to the vote.",
+      "strength": "commentary",
+      "election": "Sikkim 2019 Assembly",
+      "source": "s1"
+     }
+    ],
     "watch_out": "The brand won praise, but farmers felt low earnings, and transport subsidies lapsed after a change of government. Do not ban inputs where farmers rely on them; build markets first."
    }
   },
@@ -19649,6 +20520,14 @@
      "year": 2019,
      "url": "https://www.thehindubusinessline.com/news/national/odd-even-rule-delhi-roads-emptier-commute-becomes-faster/article29880484.ece",
      "type": "news"
+    },
+    {
+     "id": "s5",
+     "title": "Delhi Election Eve Survey 2020: Findings (fieldwork 31 Jan-6 Feb 2020)",
+     "publisher": "Lokniti-CSDS",
+     "year": 2020,
+     "url": "https://www.lokniti.org/media/PDF-upload/1582887275_8116800_download_report.pdf",
+     "type": "survey"
     }
    ],
    "benefits": {
@@ -19717,7 +20596,14 @@
     "visible_in": "From day one: every car owner feels it on alternate days",
     "visible_months": 1,
     "visibility": "high",
-    "evidence": [],
+    "evidence": [
+     {
+      "text": "Almost no Delhi voters (0.0%, one respondent) named the odd-even scheme as their most important issue in 2020.",
+      "strength": "suggestive",
+      "election": "Delhi 2020 Assembly",
+      "source": "s5"
+     }
+    ],
     "watch_out": "It annoys car owners every day it runs, and exemptions weaken both the effect and the sense of fairness. Studies disagree on whether it cleaned the air, so claiming success invites attack; present it only as an emergency step next to permanent measures."
    }
   },

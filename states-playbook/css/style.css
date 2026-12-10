@@ -648,7 +648,10 @@ a.db-row:hover { background: var(--bg-2); }
 .ev-badge[data-s="suggestive"] { background: var(--indigo-wash); color: var(--indigo); border: 1px solid var(--indigo-2); }
 .ev-badge[data-s="mixed"] { background: var(--turmeric-wash); color: var(--turmeric-ink); }
 .ev-badge[data-s="opinion"] { background: var(--bg-3); color: var(--ink-2); border: 1px solid var(--line-2); }
-@media (max-width: 560px) { .ev-list li { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .ev-list li { grid-template-columns: 1fr; } .ev-list li > .ev-badge { justify-self: start; } }
+.more-ev { margin: -4px 0 14px; }
+.more-ev summary { cursor: pointer; font-weight: 800; color: var(--indigo); padding: 8px 0; min-height: 44px; display: flex; align-items: center; }
+.more-ev[open] summary { margin-bottom: 8px; }
 
 .mixbar { display: flex; height: 34px; border-radius: 10px; overflow: hidden; gap: 2px; margin: 10px 0; }
 .mixbar span { display: grid; place-items: center; font-weight: 800; font-size: .9rem; color: #fff; min-width: 28px; }
