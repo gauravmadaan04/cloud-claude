@@ -7,7 +7,7 @@ import {
 import { ideaMap, cartogram, gapChart, dumbbellChart, costBars, seqColor, SEQ_LEGEND } from './charts.js';
 import { icon } from './icons.js';
 import { REPO_URL, DEFAULT_REPLICATION } from './config.js';
-import { VOTE_TYPES, VOTE_LEVELS, voteEstimate, voteLevel, seatData, seatsInReach, combine, fmtPts, fmtVotes, seatSquares } from './votes.js';
+import { VOTE_TYPES, VOTE_LEVELS, INTENSITY, voteEstimate, voteLevel, seatData, seatsInReach, combine, fmtPts, fmtVotes, seatSquares } from './votes.js';
 
 /* ---------- plain-language labels ---------- */
 
@@ -821,7 +821,9 @@ function votePanel(p) {
       <p><strong>Who benefits:</strong> ${esc(p.votes.basis || '')}${p.votes.credit_note ? ` ${esc(p.votes.credit_note)}` : ''}</p>
       <p><strong>The sum:</strong> share of voters who benefit (${esc((e.B * 100).toFixed(2))}%${e.L ? ` minus ${esc((e.L * 100).toFixed(2))}% who lose` : ''})
         × rise in support among them (${esc(fmtPts(c.low))} to ${esc(fmtPts(c.high))} points, central ${esc(fmtPts(c.central))}, from studies of ${esc(e.typeLabel.toLowerCase())})
-        × credit to the government (${esc(String(e.k))}, “${esc(e.credit || 'unclear')}”) = <b>${esc(fmtPts(e.central))} points</b> of the vote.</p>
+        × credit to the government (${esc(String(e.k))}, “${esc(e.credit || 'unclear')}”)
+        × size of the change (${esc(String(e.w))}: ${esc(INTENSITY[e.intensity]?.label || '')}) = <b>${esc(fmtPts(e.central))} points</b> of the vote.</p>
+      ${p.votes.intensity_note ? `<p><strong>Size of the change:</strong> ${esc(p.votes.intensity_note)}</p>` : ''}
       <p>Extra votes = that share of the votes cast in a typical seat. Seats “won by fewer votes” are seats whose winning margin was smaller than that share. ${e.byAnalogy ? '<strong>Few or no studies cover this kind of policy, so the range borrows from similar ones.</strong> ' : ''}<a href="#/method">The full method, studies and seat data</a>.</p>
     </details>
   </div>`;
@@ -1737,7 +1739,8 @@ function viewMethod() {
         <li><strong>How much support moves.</strong> From careful studies of similar policies (randomised trials and other designs that can show cause), in India and abroad:
           the rise in support for the party in power among people who benefited, with a low, central and high value.</li>
         <li><strong>Who gets the credit.</strong> A benefit people receive from state staff under the state’s name earns full credit; one shared with a central scheme earns less; a back-office reform earns little unless it is explained.</li>
-        <li><strong>The sum.</strong> Share of voters who benefit × rise in support × credit = points of the vote. Points × votes cast in a typical seat = extra votes.
+        <li><strong>How big the change is.</strong> The studies mostly measure big, new benefits. So a new benefit counts in full, a better version of something families already get counts half, and a small improvement (medicines more often in stock, faster certificates) counts one fifth.</li>
+        <li><strong>The sum.</strong> Share of voters who benefit × rise in support × credit × size of the change = points of the vote. Points × votes cast in a typical seat = extra votes.
           We then count the seats in recent state elections that were <em>won by fewer votes than that</em>.</li>
       </ol>
       ${methodVotes()}

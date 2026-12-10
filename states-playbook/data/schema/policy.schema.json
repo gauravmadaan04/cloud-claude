@@ -749,6 +749,17 @@
             "type": "string"
           },
           "description": "Ids of entries in sources[]"
+        },
+        "intensity": {
+          "enum": [
+            "new",
+            "better",
+            "small"
+          ],
+          "description": "How big the change is for a family: new benefit (counts in full), better version of something they already get (half), small improvement (one fifth)"
+        },
+        "intensity_note": {
+          "type": "string"
         }
       },
       "required": [

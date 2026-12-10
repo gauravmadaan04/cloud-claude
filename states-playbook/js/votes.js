@@ -1,9 +1,11 @@
 // The vote estimate: how many votes an idea could bring, worked out in the open.
 //
-//   swing (points of the vote) = B × c × k
+//   swing (points of the vote) = B × c × k × w
 //     B = share of all voters who live in households that directly benefit in a five-year term
 //     c = rise in support among those voters, from careful studies of similar policies (low / central / high)
 //     k = how clearly people will credit the government that runs it (state-branded, shared, unclear)
+//     w = how big the change is for a family: a new benefit (1), a better version of something they already
+//         get (½), or a small improvement (⅕). The studies behind c mostly measure big, new benefits.
 //   minus the same sum for groups that lose something.
 //   extra votes in a typical seat = swing × votes cast per seat
 //   seats won by fewer votes than that = seats whose winning margin (as % of votes cast) is below the swing
@@ -12,6 +14,12 @@
 // on each idea, with its source, so anyone can check or change it.
 
 import { esc, fmtCount } from './util.js';
+
+export const INTENSITY = {
+  new: { w: 1, label: 'a new benefit families did not have', short: 'New benefit' },
+  better: { w: 0.5, label: 'a better version of something families already get, so it counts half', short: 'Better version' },
+  small: { w: 0.2, label: 'a small improvement to something families already get, so it counts one fifth', short: 'Small improvement' },
+};
 
 export const VOTE_TYPES = {
   'cash-transfer': 'Cash in hand',
@@ -62,10 +70,11 @@ export function voteEstimate(p, V) {
   const lost = sum((v.losers || []).map((l) => (Number.isFinite(l.voters) ? l.voters : 0)));
   const L = Math.min(1, lost / E);
   const k = V.credit?.[v.credit]?.value ?? V.credit?.unclear?.value ?? 0.5;
+  const w = INTENSITY[v.intensity]?.w ?? 1;
   const c = T.conversion;
-  const at = (x) => (B - L) * x * k;
+  const at = (x) => (B - L) * x * k * w;
   return {
-    B, L, k, type: v.type, typeLabel: VOTE_TYPES[v.type] || v.type, credit: v.credit,
+    B, L, k, w, intensity: v.intensity || 'new', type: v.type, typeLabel: VOTE_TYPES[v.type] || v.type, credit: v.credit,
     voters: v.beneficiary_voters, households: v.beneficiary_households, losers: v.losers || [],
     conv: c, positive: T.positive, total: T.total, byAnalogy: !!c.by_analogy || !!T.by_analogy,
     low: at(c.low), central: at(c.central), high: at(c.high),

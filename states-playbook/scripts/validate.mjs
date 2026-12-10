@@ -31,6 +31,7 @@ function checkVotes(at, v, ref) {
   if (!VOTE_TYPES.includes(v.type)) err(at, `votes.type "${v.type}" not in the list`);
   if (!['state', 'shared', 'unclear'].includes(v.credit)) err(at, `votes.credit "${v.credit}" (state, shared or unclear)`);
   if (v.felt_as && !['personal', 'household', 'shared'].includes(v.felt_as)) err(at, `votes.felt_as "${v.felt_as}"`);
+  if (v.intensity && !['new', 'better', 'small'].includes(v.intensity)) err(at, `votes.intensity "${v.intensity}" (new, better or small)`);
   for (const f of ['beneficiary_households', 'beneficiary_voters']) if (v[f] != null && !isNum(v[f])) err(at, `votes.${f} must be a number or null`);
   if (isNum(v.beneficiary_voters) && v.beneficiary_voters > ELECTORS) err(at, 'votes.beneficiary_voters is more than all voters');
   if (!isStr(v.basis)) err(at, 'votes.basis (the arithmetic) missing');
