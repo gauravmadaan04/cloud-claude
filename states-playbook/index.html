@@ -8,7 +8,7 @@
   <meta name="description" content="Proven ideas from India's states, with the evidence, the sources, and what each would do for every Indian if the whole country adopted it. Open source and open data.">
   <meta name="theme-color" content="#1d2668">
   <meta property="og:title" content="India States Playbook">
-  <meta property="og:description" content="Ideas that worked in one Indian state, with the evidence, the national impact and a step-by-step playbook. Open data, open source.">
+  <meta property="og:description" content="Ideas that worked in one Indian state, with the evidence, the national impact, how to pay for it and a step-by-step playbook. Open data, open source.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="img/og.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -31,6 +31,7 @@
       <nav id="site-nav" class="site-nav" aria-label="Main">
         <a href="#/ideas" data-nav="ideas">All ideas</a>
         <a href="#/states" data-nav="states">My state</a>
+        <a href="#/leaders" data-nav="leaders">For leaders</a>
         <a href="#/impact" data-nav="impact">Calculator</a>
         <a href="#/precedents" data-nav="precedents">Done before</a>
         <a href="#/method" data-nav="method">How we check</a>
@@ -50,8 +51,8 @@
       <p>Loading the playbook…</p>
       <noscript>
         <p>This site needs JavaScript for its interactive pages. All the data is open:
-        <a href="data/policies.json">data/policies.json</a>, <a href="data/precedents.json">data/precedents.json</a>
-        and <a href="data/context.json">data/context.json</a>.</p>
+        <a href="data/policies.json">data/policies.json</a>, <a href="data/precedents.json">data/precedents.json</a>, <a href="data/context.json">data/context.json</a>
+        and <a href="data/leaders.json">data/leaders.json</a>.</p>
       </noscript>
     </div>
   </main>
@@ -71,6 +72,7 @@
           <li><a href="#" data-action="csv">policies.csv</a></li>
           <li><a href="data/precedents.json" download>precedents.json</a></li>
           <li><a href="data/context.json" download>context.json</a></li>
+          <li><a href="data/leaders.json" download>leaders.json</a></li>
         </ul>
       </div>
       <div>
@@ -85,6 +87,7 @@
     <a href="#/" data-nav=""><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20h-5.5v-5.5h-5V20H4z"/></svg>Home</a>
     <a href="#/ideas" data-nav="ideas"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.6"/><rect x="13" y="13" width="7" height="7" rx="1.6"/></svg>Ideas</a>
     <a href="#/states" data-nav="states"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.2a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.5"/></svg>My state</a>
+    <a href="#/leaders" data-nav="leaders"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5h17M5.5 20.5V15h4.2v5.5M9.7 20.5V11h4.6v9.5M14.3 20.5V16.5h4.2v4"/><path d="m12 3 1 2.1 2.3.3-1.7 1.6.4 2.3-2-1.1-2 1.1.4-2.3-1.7-1.6 2.3-.3z"/></svg>Leaders</a>
     <a href="#/impact" data-nav="impact"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7h7M8.5 11.5h.1M12 11.5h.1M15.5 11.5h.1M8.5 15h.1M12 15h.1M15.5 15h.1M8.5 18h.1M12 18h3.5"/></svg>Calculator</a>
   </nav>
   <div class="tooltip" role="tooltip" hidden></div>

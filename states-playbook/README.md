@@ -3,7 +3,8 @@
 **Good ideas from one state can help every Indian.**
 
 An open-source, source-backed catalogue of policies that worked in one Indian state, the evidence behind them, what
-they would mean if every state adopted them, and a step-by-step playbook to make that happen.
+they would mean if every state adopted them, how to pay for them without straining the budget, why a leader would
+back them, and a step-by-step playbook to make that happen.
 
 India's states have run some of the country's most successful experiments: Maharashtra's employment guarantee
 (1972) came three decades before the national rural jobs law. Many more proven ideas still sit in one state. This
@@ -15,11 +16,12 @@ a proof meter instead of jargon, a "Listen" button on every idea, and pages that
 ## What is on the site
 | Page | What it does |
 |---|---|
-| **Home** (`#/`) | An animated tile map shows each idea travelling from the state that started it to the states that copied it, the gap between India's best and worst states, topics, the strongest-proof ideas, and lessons. |
-| **All ideas** (`#/ideas`) | Search and topic filters, plus "not yet in my state", origin, proof, all-India status and cost. |
-| **Idea pages** (`#/policy/<id>`) | "In one minute" summary with a Listen button, results with sources, why it worked, which states do it, "if all of India did this" with the arithmetic, numbered steps, numbers to track, risks, caveats, sources. Prints as a brief. |
-| **Calculator** (`#/impact`) | Ready-made packages or your own picks; a slider for how well other states copy it; yearly cost (₹ crore, per Indian, share of all government spending), reach and expected results. Shareable links and CSV. |
-| **My state** (`#/states`) | Choose a state: what it started, what it copied and the best ideas it could copy next. Full adoption matrix. |
+| **Home** (`#/`) | An animated tile map shows each idea travelling from the state that started it to the states that copied it, the gap between India's best and worst states, topics, the easy wins, and lessons. |
+| **All ideas** (`#/ideas`) | Search and topic filters; quick picks (easy wins, pays for itself, felt within a year); "not yet in my state", origin, proof, all-India status, cost, budget strain and funding source. |
+| **Idea pages** (`#/policy/<id>`) | "In one minute" summary with a Listen button, results with sources, what changes soon and later, why it worked, which states do it, "if all of India did this" with the arithmetic, **paying for it** (budget strain, new money needed, where the money can come from, how to start small), **why a leader would back it** (who feels it, how soon, any evidence on votes, what to watch out for), steps, numbers to track, risks, caveats, sources. Prints as a brief. |
+| **For leaders** (`#/leaders`) | For chief ministers, ministers, MLAs and officials: the easy wins, the money that already exists (central schemes, Finance Commission grants, District Mineral Foundation, CSR and more, with sizes and rules), rules for spending without strain, the states' fiscal position, what the evidence says about policies and votes, and a first-year plan. |
+| **Calculator** (`#/impact`) | Ready-made packages (easy wins, light on the budget and more) or your own picks; a slider for how well other states copy it; yearly cost (₹ crore, per Indian, share of all government spending), new money after existing funds, budget-strain mix, funding sources, reach and expected results. Shareable links and CSV. |
+| **My state** (`#/states`) | Choose a state: what it started, what it copied and the best ideas it could copy next, easy wins first. Full adoption matrix. |
 | **Done before** (`#/precedents`) | State ideas that later became all-India schemes, and how long India waited. |
 | **How we check** (`#/method`) | The proof meter, how estimates are made, limits. |
 
@@ -30,7 +32,11 @@ a proof meter instead of jargon, a "Listen" button on every idea, and pages that
 2. **Honest estimates.** National impact = reach × baseline × measured effect × a replication factor (50% by default,
    adjustable). The arithmetic is printed on every policy page. Costs are gross and dated.
 3. **Failures too.** "Lesson" entries document famous policies that did not work or had serious side effects.
-4. **Non-partisan.** Policies from governments of every party, judged by the same rules.
+4. **Money, honestly.** Each idea is rated by the *new* money all of India would need each year after funds that already
+   exist: pays for itself, light (under ₹5,000 crore), moderate, or heavy (over ₹25,000 crore). Heavy ideas are called heavy.
+5. **Votes, honestly.** Leaders need a reason to act, so each idea says who feels it and how soon. Evidence that a policy
+   won votes is shown only with a source and a strength label; most policies have never been studied this way.
+6. **Non-partisan.** Policies from governments of every party, judged by the same rules.
 
 ## Run locally
 No build step, no dependencies. Node 18+ for the helper scripts.
@@ -55,6 +61,7 @@ pre-filled GitHub issue.
 | `data/policies.json` | The policies (schema: `data/schema/policy.schema.json`) |
 | `data/precedents.json` | State-to-national precedents |
 | `data/context.json` | National reference figures: gaps between states, GDP and spending |
+| `data/leaders.json` | Funding sources with sizes and rules, central schemes, the states' fiscal position, spending principles, evidence on policies and votes, voter group sizes |
 | `data/states.json` | 28 states and 8 UTs with tile-map positions |
 | `data/schema/policy.schema.json` | Field-by-field description of a policy entry |
 

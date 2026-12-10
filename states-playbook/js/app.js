@@ -1,5 +1,5 @@
 // India States Playbook: a static, dependency-free single-page app.
-// Routes: #/  #/ideas  #/policy/<id>  #/impact  #/states[/<code>]  #/precedents  #/method  #/contribute
+// Routes: #/  #/ideas  #/policy/<id>  #/impact  #/leaders  #/states[/<code>]  #/precedents  #/method  #/contribute
 import {
   esc, safeUrl, fmtCount, fmtCrore, fmtRupees, fmtPct, median, uniq,
   parseHash, setQuery, download, toCsv, copyText, initTooltips,
@@ -33,7 +33,41 @@ const COST_BANDS = {
   unknown: { label: 'Cost not worked out', test: (c) => c == null },
 };
 
-const D = { policies: [], precedents: [], context: {}, states: [], byId: new Map(), byCode: new Map(), meta: {} };
+/* Budget strain: how much NEW money all of India would need each year, after funds that already exist. */
+const STRAIN = {
+  'pays-for-itself': { n: 0, short: 'Pays for itself', label: 'Pays for itself', long: 'Measured savings or new income cover the cost within about five years.' },
+  light: { n: 1, short: 'Light', label: 'Light on the budget', long: 'Under ₹5,000 crore a year of new money for all of India (about ₹35 a person), or mostly paid from a fund that already exists.' },
+  moderate: { n: 2, short: 'Moderate', label: 'Moderate cost', long: '₹5,000 to ₹25,000 crore a year of new money for all of India.' },
+  heavy: { n: 3, short: 'Heavy', label: 'Heavy on the budget', long: 'More than ₹25,000 crore a year of new money for all of India. It needs a firm source of money every year.' },
+};
+const STRAIN_ORDER = Object.keys(STRAIN);
+const SEEN = {
+  high: { n: 3, label: 'Seen every day or month', long: 'People use or see it often, and link it to the government.' },
+  medium: { n: 2, label: 'Noticed now and then', long: 'People notice it a few times a year, or once (a bicycle, a certificate, exam results).' },
+  low: { n: 1, label: 'Works in the background', long: 'Good policy that few people see. Leaders get credit only if they explain it, for example with a public dashboard.' },
+};
+const VOTE_EV = {
+  strong: { label: 'Strong evidence', long: 'A careful study of election results.' },
+  suggestive: { label: 'Suggestive', long: 'Survey data show a link, but do not prove the policy caused it.' },
+  mixed: { label: 'Mixed', long: 'The evidence points both ways.' },
+  commentary: { label: 'Commentary only', long: 'Journalists or politicians say so, without data.' },
+};
+const ROUTE_NAMES = {
+  'central-scheme': 'An existing central scheme', 'finance-commission': 'Finance Commission grants', 'disaster-funds': 'Disaster funds',
+  dmf: 'District Mineral Foundation', csr: 'Company CSR funds', 'welfare-cess': 'Construction workers’ welfare cess',
+  campa: 'Forest compensation fund (CAMPA)', 'nirbhaya-fund': 'Nirbhaya Fund', 'capex-loans': '50-year interest-free loans',
+  'own-revenue': 'New income it raises', 'user-fees': 'Small user fees', savings: 'Money it saves elsewhere',
+  reallocation: 'Money moved from a weaker scheme', 'bonds-ppp': 'Bonds or private partners', 'external-aid': 'Development bank loans',
+  'carbon-finance': 'Carbon credits', 'mla-funds': 'MP and MLA local funds', 'state-budget': 'New money from the state budget',
+};
+const GROUPS = {
+  women: 'Women', mothers: 'Mothers', girls: 'Girls', students: 'Students', parents: 'Parents', farmers: 'Farmers',
+  'rural-poor': 'Poor families in villages', 'urban-poor': 'Poor families in cities', workers: 'Workers', seniors: 'Older people',
+  youth: 'Young people', commuters: 'People who travel daily', patients: 'Patients and their families', 'city-residents': 'City residents',
+  tribal: 'Tribal communities', coastal: 'People on the coast', businesses: 'Businesses', everyone: 'Everyone',
+};
+
+const D = { policies: [], precedents: [], context: {}, states: [], leaders: {}, byId: new Map(), byCode: new Map(), meta: {} };
 const view = () => document.getElementById('view');
 
 /* ---------- data loading ---------- */
@@ -60,13 +94,15 @@ function buildStateResolver(states) {
 }
 
 async function load() {
-  const [pol, prec, ctx, st] = await Promise.all([
+  const [pol, prec, ctx, st, lead] = await Promise.all([
     loadJson('data/policies.json'),
     loadJson('data/precedents.json'),
     loadJson('data/context.json'),
     loadJson('data/states.json'),
+    loadJson('data/leaders.json').catch(() => ({})),
   ]);
   D.meta = pol.meta || {};
+  D.leaders = lead || {};
   D.states = st.states;
   for (const s of D.states) D.byCode.set(s.code, s);
   const resolve = buildStateResolver(D.states);
@@ -77,6 +113,8 @@ async function load() {
     q.ev_rank = { A: 0, B: 1, C: 2, Mixed: 3 }[q.evidence_level] ?? 9;
     q.reach = q.impact?.reach ?? q.scaling?.target_population ?? null;
     q.cost_cr = q.impact?.annual_cost_cr ?? null;
+    q.strain_n = STRAIN[q.funding?.strain]?.n ?? 9;
+    q.months = Number.isFinite(q.politics?.visible_months) ? q.politics.visible_months : null;
     return q;
   });
   for (const p of D.policies) D.byId.set(p.id, p);
@@ -106,6 +144,47 @@ const costText = (c) => (c == null ? 'Cost not worked out yet' : c < 0 ? `Saves 
 
 const long = (v) => String(v || '').length > 11;
 
+/* ---------- money and politics helpers ---------- */
+
+function strainChip(p) {
+  const key = p.funding?.strain;
+  const s = STRAIN[key];
+  if (!s) return '';
+  const mark = key === 'pays-for-itself' ? icon('check', { size: 16 })
+    : `<span class="sbars" aria-hidden="true">${[1, 2, 3].map((i) => `<i class="${i <= s.n ? 'on' : ''}"></i>`).join('')}</span>`;
+  return `<span class="strain" data-strain="${esc(key)}" data-tip="${esc(s.long)}" tabindex="0">${mark}${esc(s.label)}</span>`;
+}
+/** "within 3 months", "within a year", "after about 3 years" */
+function feltLabel(m) {
+  if (!Number.isFinite(m)) return '';
+  if (m <= 1) return 'Within a month';
+  if (m < 12) return `Within ${m} months`;
+  if (m === 12) return 'Within a year';
+  if (m < 24) return `Within ${m} months`;
+  return `After about ${Math.round(m / 12)} years`;
+}
+function feltChip(p) {
+  if (p.months == null || p.months > 12 || p.lesson) return '';
+  return `<span class="chip quick" data-tip="How soon most people who benefit notice it">${icon('bolt', { size: 16 })}Felt ${feltLabel(p.months).toLowerCase()}</span>`;
+}
+const isEasy = (p) => !p.lesson && (p.evidence_level === 'A' || p.evidence_level === 'B')
+  && (p.funding?.strain === 'pays-for-itself' || p.funding?.strain === 'light') && p.months != null && p.months <= 12;
+const easySort = (a, b) => a.strain_n - b.strain_n || a.ev_rank - b.ev_rank || (a.months ?? 99) - (b.months ?? 99) || (b.reach || 0) - (a.reach || 0);
+function easyWins() { return live().filter(isEasy).sort(easySort); }
+const routeInfo = (id) => (D.leaders.routes || []).find((r) => r.id === id) || null;
+const routeName = (id) => routeInfo(id)?.name || ROUTE_NAMES[id] || id;
+const groupLabel = (g) => D.leaders.voter_groups?.[g]?.label || GROUPS[g] || g;
+function groupSize(g) {
+  const v = D.leaders.voter_groups?.[g];
+  return v?.size_text ? `<small>${esc(v.size_text)}</small>` : '';
+}
+function seenMeter(key) {
+  const s = SEEN[key];
+  if (!s) return '';
+  return `<span class="proof seen" data-tip="${esc(s.long)}" tabindex="0"><span class="dots" aria-hidden="true">${[1, 2, 3].map((i) => `<i class="${i <= s.n ? 'on' : ''}"></i>`).join('')}</span>${esc(s.label)}</span>`;
+}
+const firstSentence = (t) => String(t || '').split(/(?<=\.)\s/)[0];
+
 function headlineResult(p) {
   const i = Number.isInteger(p.headline) ? p.headline : 0;
   return p.results?.[i] || p.results?.[0];
@@ -131,7 +210,7 @@ function card(p) {
       ${r ? `<div class="big"><b${long(r.value) ? ' class="long"' : ''}>${esc(r.value)}</b><span>${esc(r.label)}</span></div>` : ''}
       <div class="card-foot">
         <span class="chip">${icon('pin', { size: 16 })}${esc(p.state)}, ${esc(p.year)}</span>
-        ${p.lesson ? '<span class="chip red">Lesson: what went wrong</span>' : `${p.adopters.length ? `<span class="chip">Copied by ${p.adopters.length}</span>` : ''}${natChip(p)}`}
+        ${p.lesson ? '<span class="chip red">Lesson: what went wrong</span>' : `${strainChip(p)}${feltChip(p)}${p.funding ? '' : natChip(p)}`}
       </div>
     </article>`;
 }
@@ -224,14 +303,15 @@ function viewHome() {
   const precTeaser = [...D.precedents]
     .sort((a, b) => (b.link_strength === 'documented') - (a.link_strength === 'documented') || a.state_year - b.state_year).slice(0, 6);
   const origins = uniq(L.map((p) => p.state_code).filter(Boolean));
+  const easy = easyWins();
 
   return `
     <section class="band indigo hero">
       <div class="wrap">
         <div class="kicker">${icon('sparkle', { size: 20 })}Open source · every number has a source</div>
         <h1>Good ideas from one state can help every Indian.</h1>
-        <p class="lede">${L.length} policies that worked in one Indian state, with the proof, what they would do for all of India, and
-        the steps to copy them. Where the proof is weak, or a policy failed, we say so.</p>
+        <p class="lede">${L.length} policies that worked in one Indian state, with the proof, what they would do for all of India,
+        how to pay for them and the steps to copy them. Where the proof is weak, or a policy failed, we say so.</p>
         ${first ? `
         <div class="hero-grid">
           <div class="hero-map">
@@ -247,7 +327,7 @@ function viewHome() {
         <div class="hero-actions">
           <a class="btn gold" href="#/ideas">${icon('grid')}See all ${L.length} ideas</a>
           <a class="btn ghost-light" href="#/states">${icon('pin')}What is my state missing?</a>
-          <a class="btn ghost-light" href="#/impact">${icon('calc')}What would it cost India?</a>
+          <a class="btn ghost-light" href="#/leaders">${icon('podium')}For leaders: easy wins</a>
         </div>
       </div>
     </section>
@@ -292,6 +372,19 @@ function viewHome() {
       </div>
     </section>
 
+    ${easy.length >= 3 ? `
+    <section class="band tint">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="kicker">${icon('bolt', { size: 20 })}Easy wins</div><h2>Proven, light on the budget, and people notice within a year</h2></div>
+          <p>Ideas with strong or good proof that need little new money and that people feel quickly. The best place for any state to start.</p>
+        </div>
+        <div class="grid">${easy.slice(0, 6).map(card).join('')}</div>
+        <p style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn primary" href="#/ideas?pick=easy">See all ${plural(easy.length, 'easy win', 'easy wins')} ${icon('right', { size: 20 })}</a>
+          <a class="btn" href="#/leaders">${icon('podium', { size: 20 })}For leaders: paying for it, and what voters reward</a></p>
+      </div>
+    </section>` : `
     <section class="band tint">
       <div class="wrap">
         <div class="section-head">
@@ -301,7 +394,7 @@ function viewHome() {
         <div class="grid">${strong.map(card).join('')}</div>
         <p style="margin-top:22px"><a class="btn primary" href="#/ideas">See all ${L.length} ideas ${icon('right', { size: 20 })}</a></p>
       </div>
-    </section>
+    </section>`}
 
     ${precTeaser.length ? `
     <section class="band">
@@ -375,6 +468,9 @@ function filterPolicies(params) {
   const ev = params.get('proof') || '';
   const nat = params.get('nat') || '';
   const cost = params.get('cost') || '';
+  const strain = params.get('strain') || '';
+  const via = params.get('route') || '';
+  const pick = params.get('pick') || '';
   const showLessons = params.get('lessons') === '1';
   const sort = params.get('sort') || 'proof';
   let list = D.policies.filter((p) => (showLessons ? true : !p.lesson));
@@ -384,6 +480,9 @@ function filterPolicies(params) {
   if (ev) list = list.filter((p) => p.evidence_level === ev);
   if (nat) list = list.filter((p) => p.national_status === nat);
   if (cost && COST_BANDS[cost]) list = list.filter((p) => COST_BANDS[cost].test(p.cost_cr));
+  if (strain) list = list.filter((p) => p.funding?.strain === strain);
+  if (via) list = list.filter((p) => (p.funding?.routes || []).some((r) => r.route === via));
+  if (pick && PICKS[pick]) list = list.filter(PICKS[pick].test);
   if (q) {
     const words = q.split(/\s+/).filter(Boolean);
     list = list.filter((p) => {
@@ -396,6 +495,8 @@ function filterPolicies(params) {
     proof: (a, b) => a.ev_rank - b.ev_rank || (b.reach || 0) - (a.reach || 0),
     reach: (a, b) => (b.reach || 0) - (a.reach || 0),
     cost: (a, b) => (a.cost_cr ?? Infinity) - (b.cost_cr ?? Infinity),
+    budget: (a, b) => a.strain_n - b.strain_n || a.ev_rank - b.ev_rank,
+    quick: (a, b) => (a.months ?? 99) - (b.months ?? 99) || a.ev_rank - b.ev_rank,
     newest: (a, b) => b.year - a.year,
     oldest: (a, b) => a.year - b.year,
     name: (a, b) => a.name.localeCompare(b.name),
@@ -404,7 +505,13 @@ function filterPolicies(params) {
   return list;
 }
 
-const ADV = ['state', 'missing', 'proof', 'nat', 'cost', 'sort', 'lessons'];
+const PICKS = {
+  easy: { label: 'Easy wins', tip: 'Strong or good proof, light on the budget, and people notice within a year', test: isEasy },
+  pays: { label: 'Pays for itself', tip: STRAIN['pays-for-itself'].long, test: (p) => p.funding?.strain === 'pays-for-itself' },
+  light: { label: 'Light on the budget', tip: 'Pays for itself, or needs under ₹5,000 crore a year of new money for all of India', test: (p) => p.strain_n <= 1 },
+  quick: { label: 'Felt within a year', tip: 'Most people who benefit notice it within 12 months', test: (p) => p.months != null && p.months <= 12 },
+};
+const ADV = ['state', 'missing', 'proof', 'nat', 'cost', 'strain', 'route', 'sort', 'lessons'];
 
 function viewIdeas(params) {
   const sel = (name, opts, label, first = 'Any') => `
@@ -416,8 +523,11 @@ function viewIdeas(params) {
   const originCodes = uniq(D.policies.map((p) => p.state_code).filter(Boolean)).sort((a, b) => stateName(a).localeCompare(stateName(b)));
   const allStates = [...D.states].sort((a, b) => a.name.localeCompare(b.name)).map((s) => [s.code, s.name]);
   const topic = params.get('topic') || '';
+  const pick = params.get('pick') || '';
   const L = live();
   const advOpen = ADV.some((k) => params.get(k));
+  const hasMoney = L.some((p) => p.funding);
+  const routesUsed = uniq(L.flatMap((p) => (p.funding?.routes || []).map((r) => r.route))).sort((a, b) => routeName(a).localeCompare(routeName(b)));
   return `
     <section class="page-head">
       <div class="wrap">
@@ -429,6 +539,13 @@ function viewIdeas(params) {
             <label class="visually-hidden" for="f-q">Search ideas</label>
             <input id="f-q" type="search" name="q" autocomplete="off" placeholder="Try: girls, mothers, water, ration, buses" value="${esc(params.get('q') || '')}">
           </div>
+          ${hasMoney ? `<div class="chips-row picks" role="group" aria-label="Show only">
+            <button type="button" class="chip-btn" data-pick="" aria-pressed="${!pick}">Everything</button>
+            ${Object.entries(PICKS).map(([k, v]) => {
+              const n = L.filter(v.test).length;
+              return n ? `<button type="button" class="chip-btn ${k === 'easy' ? 'easy' : ''}" data-pick="${k}" aria-pressed="${pick === k}" data-tip="${esc(v.tip)}">${icon(k === 'easy' || k === 'quick' ? 'bolt' : 'wallet', { size: 18 })}${esc(v.label)} <span class="n">${n}</span></button>` : '';
+            }).join('')}
+          </div>` : ''}
           <div class="chips-row" role="group" aria-label="Topic">
             <button type="button" class="chip-btn" data-topic="" aria-pressed="${!topic}">All topics <span class="n">${L.length}</span></button>
             ${sectorsPresent().map((s) => {
@@ -444,7 +561,9 @@ function viewIdeas(params) {
               ${sel('proof', Object.entries(PROOF).map(([k, v]) => [k, v.label]), 'How sure are we?')}
               ${sel('nat', Object.entries(NAT).map(([k, v]) => [k, v.label]), 'All-India status')}
               ${sel('cost', Object.entries(COST_BANDS).map(([k, v]) => [k, v.label]), 'Cost for all of India')}
-              ${sel('sort', [['proof', 'Strongest proof first'], ['reach', 'Most people helped'], ['cost', 'Cheapest first'], ['newest', 'Newest first'], ['oldest', 'Oldest first'], ['name', 'A to Z']], 'Order', '')}
+              ${hasMoney ? sel('strain', STRAIN_ORDER.map((k) => [k, STRAIN[k].label]), 'Strain on the budget') : ''}
+              ${routesUsed.length ? sel('route', routesUsed.map((r) => [r, routeName(r)]), 'Can be paid for by') : ''}
+              ${sel('sort', [['proof', 'Strongest proof first'], ...(hasMoney ? [['budget', 'Easiest on the budget'], ['quick', 'Quickest to notice']] : []), ['reach', 'Most people helped'], ['cost', 'Cheapest first'], ['newest', 'Newest first'], ['oldest', 'Oldest first'], ['name', 'A to Z']], 'Order', '')}
               <label class="check"><input type="checkbox" name="lessons" ${params.get('lessons') === '1' ? 'checked' : ''}> Also show lessons (what did not work)</label>
             </div>
           </details>
@@ -468,22 +587,25 @@ function viewIdeas(params) {
 function bindIdeas() {
   const form = view().querySelector('.ideas-form');
   let topic = parseHash(location.hash).params.get('topic') || '';
+  let pick = parseHash(location.hash).params.get('pick') || '';
   const render = () => {
     const params = new URLSearchParams();
     const q = form.elements.q.value.trim();
     if (q) params.set('q', q);
     if (topic) params.set('topic', topic);
+    if (pick) params.set('pick', pick);
     for (const el of form.querySelectorAll('select, input[type=checkbox]')) {
       if (el.type === 'checkbox') { if (el.checked) params.set(el.name, '1'); } else if (el.value) params.set(el.name, el.value);
     }
     if (params.get('sort') === 'proof') params.delete('sort');
     setQuery('ideas', params);
     for (const b of form.querySelectorAll('[data-topic]')) b.setAttribute('aria-pressed', String(b.dataset.topic === topic));
+    for (const b of form.querySelectorAll('[data-pick]')) b.setAttribute('aria-pressed', String(b.dataset.pick === pick));
     const list = filterPolicies(params);
     const mine = params.get('missing');
     view().querySelector('#results').innerHTML = list.length ? list.map(card).join('')
       : '<div class="empty">No ideas match. <button class="btn small" type="button" data-action="reset">Clear the filters</button></div>';
-    view().querySelector('#count').textContent = `${plural(list.length, 'idea', 'ideas')}${mine ? ` not yet recorded in ${stateName(mine)}` : ''}`;
+    view().querySelector('#count').textContent = `${plural(list.length, pick === 'easy' ? 'easy win' : 'idea', pick === 'easy' ? 'easy wins' : 'ideas')}${mine ? ` not yet recorded in ${stateName(mine)}` : ''}`;
     return list;
   };
   let t;
@@ -491,10 +613,13 @@ function bindIdeas() {
   view().addEventListener('click', (e) => {
     const tb = e.target.closest('[data-topic]');
     if (tb) { topic = tb.dataset.topic; render(); return; }
+    const pb = e.target.closest('[data-pick]');
+    if (pb) { pick = pb.dataset.pick; render(); return; }
     const a = e.target.closest('[data-action]');
     if (!a) return;
     if (a.dataset.action === 'reset') {
       topic = '';
+      pick = '';
       form.elements.q.value = '';
       for (const el of form.querySelectorAll('select')) el.value = el.name === 'sort' ? 'proof' : '';
       for (const el of form.querySelectorAll('input[type=checkbox]')) el.checked = false;
@@ -519,6 +644,9 @@ function oneMinute(p) {
   if (!p.lesson) {
     rows.push(['flag', 'Does all of India have it?', `${n ? `<b>${esc(n.label)}.</b> ` : ''}${esc(nn)}`]);
     rows.push(['rupee', 'What would it cost India?', esc(costText(p.cost_cr))]);
+    const st = STRAIN[p.funding?.strain];
+    if (st) rows.push(['wallet', 'Will it strain the budget?', `<b>${esc(st.label)}.</b> ${esc(firstSentence(p.funding.strain_why))}`]);
+    if (p.politics?.visible_in) rows.push(['bolt', 'When will people notice?', `${p.months != null ? `<b>${esc(feltLabel(p.months))}.</b> ` : ''}${esc(p.politics.visible_in)}`]);
   }
   rows.push(['check', 'How sure are we?', `${proof(p.evidence_level)} <span class="muted">${esc(PROOF[p.evidence_level]?.long || '')}</span>`]);
   return rows;
@@ -535,6 +663,79 @@ function speakText(p) {
   return parts.join(' ').replace(/₹/g, ' rupees ').replace(/\s+/g, ' ');
 }
 
+const sectionHead = (ic, text, id = '') => `<h2${id ? ` id="${id}"` : ''}><span class="bubble">${icon(ic, { size: 24 })}</span>${text}</h2>`;
+
+function benefitsSection(p) {
+  const b = p.benefits;
+  if (!b || !((b.short_term || []).length || (b.long_term || []).length)) return '';
+  const item = (x) => `
+    <li><span class="when">${esc(x.when || '')}</span>
+      <span class="txt">${esc(x.text)}${x.basis === 'measured'
+        ? ` <span class="basis measured" data-tip="Measured in ${esc(p.state)} or in a study">Measured</span>${srcRef(p, x.source)}`
+        : ' <span class="basis" data-tip="Expected from the evidence, but not measured yet">Expected</span>'}</span></li>`;
+  return `<section>${sectionHead('clock', p.lesson ? 'What it did, soon and later' : 'What it does soon, and later')}
+    <div class="timeline">
+      <div class="tl now"><h3>${icon('bolt', { size: 22 })}Soon <small>within 2 years</small></h3><ul>${(b.short_term || []).map(item).join('')}</ul></div>
+      <div class="tl later"><h3>${icon('seed', { size: 22 })}Later <small>5 to 20 years</small></h3><ul>${(b.long_term || []).map(item).join('')}</ul></div>
+    </div></section>`;
+}
+
+function moneySection(p) {
+  const f = p.funding;
+  if (!f || !STRAIN[f.strain]) return '';
+  const fiscal = D.context.fiscal || {};
+  const nm = Number.isFinite(f.new_money_cr) ? f.new_money_cr : null;
+  const perHead = nm != null && nm > 0 && fiscal.population ? (nm * 1e7) / fiscal.population : null;
+  const pct = nm != null && nm > 0 && fiscal.gg_exp_cr ? (nm / fiscal.gg_exp_cr) * 100 : null;
+  const scale = `<div class="gauge" role="img" aria-label="Strain on the budget: ${esc(STRAIN[f.strain].label)}">${STRAIN_ORDER.map((k) => `<span class="seg" data-k="${k}" ${k === f.strain ? 'aria-current="true"' : ''}>${esc(STRAIN[k].short)}</span>`).join('')}</div>`;
+  return `<section>${sectionHead('wallet', 'Paying for it')}
+    <div class="money" data-strain="${esc(f.strain)}">
+      <div class="money-top">
+        <div><p class="kicker-sm">Strain on the budget</p><p class="verdict">${esc(STRAIN[f.strain].label)}</p>${scale}</div>
+        <div class="nums">
+          <div><b>${nm == null ? '?' : nm < 0 ? `saves ${fmtCrore(-nm)}` : fmtCrore(nm)}</b><span>${nm == null ? 'new money not worked out' : nm < 0 ? 'a year for all of India, after paying for itself' : 'new money a year for all of India, after existing funds'}</span></div>
+          ${perHead != null ? `<div><b>${fmtRupees(perHead)}</b><span>per Indian a year</span></div>` : ''}
+          ${pct != null ? `<div><b>${fmtPct(pct, 2)}</b><span>of what all governments spend</span></div>` : ''}
+        </div>
+      </div>
+      ${f.strain_why ? `<p class="why">${esc(f.strain_why)}</p>` : ''}
+      ${f.new_money_note ? `<details class="how"><summary>${icon('down', { size: 20 })}How we worked this out</summary><p>${esc(f.new_money_note)}</p>
+        <p class="small muted">${esc(STRAIN[f.strain].long)} The full scale is explained in <a href="#/method">How we check</a>.</p></details>` : ''}
+    </div>
+    ${(f.routes || []).length ? `<h3 class="sub-h">Where the money can come from</h3>
+    <ol class="routes">${f.routes.map((r) => `
+      <li><span class="route-name">${esc(routeName(r.route))}${r.scheme ? `<b>${esc(r.scheme)}</b>` : ''}</span>
+        <span class="route-how">${esc(r.how || '')}${srcRef(p, r.source)}</span></li>`).join('')}</ol>
+    <p class="small muted"><a href="#/leaders?s=money">See every source of money, its size and its rules</a>.</p>` : ''}
+    ${f.pays_back?.text ? `<div class="callout good">${icon('check', { size: 22 })}<p><strong>It pays back.</strong> ${esc(f.pays_back.text)}${srcRef(p, f.pays_back.source)}</p></div>` : ''}
+    ${f.start_small ? `<div class="callout">${icon('seed', { size: 22 })}<p><strong>Start small, without strain.</strong> ${esc(f.start_small)}</p></div>` : ''}
+  </section>`;
+}
+
+function politicsSection(p) {
+  const po = p.politics;
+  if (!po) return '';
+  const ev = po.evidence || [];
+  return `<section>${sectionHead('vote', p.lesson ? 'The political side' : 'Why a leader would back it')}
+    ${po.pitch && !p.lesson ? `<blockquote class="pitch"><p>${esc(po.pitch)}</p><cite>The promise, in people’s own words</cite></blockquote>` : ''}
+    <div class="two-col">
+      ${(po.who || []).length ? `<div class="panel"><h3>${icon('people', { size: 22 })}Who feels it</h3>
+        <ul class="groups">${po.who.map((g) => `<li><b>${esc(groupLabel(g.group))}</b>${groupSize(g.group)}<span>${esc(g.why || '')}</span></li>`).join('')}</ul></div>` : ''}
+      <div class="panel"><h3>${icon('bolt', { size: 22 })}When people notice</h3>
+        ${p.months != null ? `<p class="when-big">${esc(feltLabel(p.months))}</p>` : ''}
+        ${po.visible_in ? `<p>${esc(po.visible_in)}</p>` : ''}
+        ${seenMeter(po.visibility)}</div>
+    </div>
+    <h3 class="sub-h">Has it won votes before?</h3>
+    ${ev.length ? `<ul class="ev-list">${ev.map((e) => `
+      <li><span class="ev-badge" data-s="${esc(e.strength)}" data-tip="${esc(VOTE_EV[e.strength]?.long || '')}" tabindex="0">${esc(VOTE_EV[e.strength]?.label || e.strength)}</span>
+        <span>${e.election ? `<b>${esc(e.election)}.</b> ` : ''}${esc(e.text)}${srcRef(p, e.source)}</span></li>`).join('')}</ul>`
+      : '<p class="muted">We found no study or survey that links this policy to election results. Few policies are ever studied this way, so this is not proof that it does not help.</p>'}
+    ${po.watch_out ? `<div class="callout warn">${icon('alert', { size: 22 })}<p><strong>Watch out.</strong> ${esc(po.watch_out)}</p></div>` : ''}
+    <p class="small muted">Elections turn on many things, and no policy guarantees votes. <a href="#/leaders?s=votes">What the evidence says about policies and votes</a>.</p>
+  </section>`;
+}
+
 function viewPolicy(id) {
   const p = D.byId.get(id);
   if (!p) return viewNotFound();
@@ -546,7 +747,6 @@ function viewPolicy(id) {
   const adopters = p.replicated_in || [];
   const notYet = D.states.length - 1 - p.adopters.length;
   const canSpeak = 'speechSynthesis' in window;
-  const sectionHead = (ic, text) => `<h2><span class="bubble">${icon(ic, { size: 24 })}</span>${text}</h2>`;
 
   return `
     <section class="policy-hero">
@@ -589,6 +789,8 @@ function viewPolicy(id) {
           ${p.evidence_note ? `<div class="callout">${icon('check', { size: 22 })}<p><strong>${esc(PROOF[p.evidence_level]?.label || '')}.</strong> ${esc(p.evidence_note)}</p></div>` : ''}
         </section>
 
+        ${benefitsSection(p)}
+
         ${p.why_it_worked.length ? `<section>${sectionHead(p.lesson ? 'alert' : 'sparkle', p.lesson ? 'What went wrong, and why' : 'Why it worked')}<ul class="ticks ${p.lesson ? 'risks' : ''}">${p.why_it_worked.map((w) => `<li>${esc(w)}</li>`).join('')}</ul></section>` : ''}
 
         <section>
@@ -630,6 +832,9 @@ function viewPolicy(id) {
           </div>
         </section>
 
+        ${moneySection(p)}
+        ${politicsSection(p)}
+
         <section>
           ${sectionHead('steps', 'How to do it')}
           ${pb.owner || pb.vehicle || pb.time_to_impact ? `<dl class="kv" style="margin-bottom:22px">
@@ -643,6 +848,7 @@ function viewPolicy(id) {
             ${(pb.risks || []).length ? `<div class="panel"><h3>${icon('alert', { size: 22 })}Risks to plan for</h3><ul class="ticks risks">${pb.risks.map((s) => `<li>${esc(s)}</li>`).join('')}</ul></div>` : ''}
           </div>
         </section>`}
+        ${p.lesson ? `${moneySection(p)}${politicsSection(p)}` : ''}
 
         ${p.caveats.length ? `<section>${sectionHead('alert', 'Be careful about')}<div class="callout warn">${icon('alert', { size: 22 })}<ul class="ticks risks">${p.caveats.map((c) => `<li>${esc(c)}</li>`).join('')}</ul></div></section>` : ''}
 
@@ -664,6 +870,8 @@ function viewPolicy(id) {
             <dt>Proof</dt><dd>${esc(PROOF[p.evidence_level]?.label || '')}</dd>
             <dt>Copied by</dt><dd>${plural(p.adopters.length, 'state', 'states')}</dd>
             ${p.lesson ? '' : `<dt>Cost for India</dt><dd>${esc(costText(p.cost_cr))}</dd>`}
+            ${!p.lesson && STRAIN[p.funding?.strain] ? `<dt>Budget</dt><dd>${esc(STRAIN[p.funding.strain].label)}</dd>` : ''}
+            ${!p.lesson && p.months != null ? `<dt>People notice</dt><dd>${esc(feltLabel(p.months))}</dd>` : ''}
           </dl>
         </div>
       </aside>
@@ -730,11 +938,12 @@ function savePack(ids) {
 }
 
 const PRESETS = [
+  { key: 'easy', label: 'Easy wins', pick: isEasy },
   { key: 'strong', label: 'Strongest proof', pick: (p) => p.evidence_level === 'A' || p.evidence_level === 'B' },
+  { key: 'light', label: 'Light on the budget', pick: (p) => p.strain_n <= 1 },
   { key: 'women', label: 'Women and girls', pick: (p) => p.sector === 'Women & Safety' || /\b(girls?|women|woman|maternal|mothers?|widows?)\b/i.test(`${p.name} ${p.short}`) },
   { key: 'health', label: 'Health and food', pick: (p) => p.sector === 'Health' || p.sector === 'Nutrition & Food' },
-  { key: 'cheap', label: 'Low cost', pick: (p) => p.cost_cr != null && p.cost_cr >= 0 && p.cost_cr < 1000 },
-  { key: 'savers', label: 'Saves money', pick: (p) => p.cost_cr != null && p.cost_cr < 0 },
+  { key: 'savers', label: 'Saves money', pick: (p) => (p.cost_cr != null && p.cost_cr < 0) || p.funding?.strain === 'pays-for-itself' },
   { key: 'all', label: 'Everything', pick: () => true },
 ];
 
@@ -742,7 +951,8 @@ function viewImpact(params) {
   const L = live();
   const fromUrl = (params.get('p') || '').split(',').filter((id) => D.byId.has(id));
   const saved = (readPack() || []).filter((id) => D.byId.has(id));
-  const initial = fromUrl.length ? fromUrl : saved.length ? saved : L.filter(PRESETS[0].pick).map((p) => p.id);
+  const firstPreset = PRESETS.find((k) => L.filter(k.pick).length >= 3) || PRESETS[1];
+  const initial = fromUrl.length ? fromUrl : saved.length ? saved : L.filter(firstPreset.pick).map((p) => p.id);
   const repl = Math.min(100, Math.max(10, Number(params.get('r')) || DEFAULT_REPLICATION));
   const bySector = SECTOR_ORDER.map((s) => [s, L.filter((p) => p.sector === s)]).filter(([, l]) => l.length);
   return `
@@ -771,7 +981,7 @@ function viewImpact(params) {
             ${list.map((p) => `
               <label class="pick">
                 <input type="checkbox" value="${esc(p.id)}" ${initial.includes(p.id) ? 'checked' : ''}>
-                <span><span class="name">${esc(p.name)}</span><span class="sub">${esc(p.state)} · ${esc(PROOF[p.evidence_level]?.label || '')}</span></span>
+                <span><span class="name">${esc(p.name)}</span><span class="sub">${esc(p.state)} · ${esc(PROOF[p.evidence_level]?.label || '')}${STRAIN[p.funding?.strain] ? ` · ${esc(STRAIN[p.funding.strain].label)}` : ''}</span></span>
                 <span class="cost">${p.cost_cr == null ? 'not costed' : p.cost_cr < 0 ? `saves ${fmtCrore(-p.cost_cr)}` : fmtCrore(p.cost_cr)}</span>
               </label>`).join('')}`).join('')}
         </div>
@@ -824,6 +1034,13 @@ function bindImpact() {
     const pctExp = fiscal.gg_exp_cr ? (net / fiscal.gg_exp_cr) * 100 : null;
     const pctGdp = fiscal.gdp_cr ? (net / fiscal.gdp_cr) * 100 : null;
     const perHead = pop ? (Math.abs(net) * 1e7) / pop : null;
+    const withNew = sel.filter((p) => Number.isFinite(p.funding?.new_money_cr));
+    const newMoney = withNew.reduce((t, p) => t + p.funding.new_money_cr, 0);
+    const quickN = sel.filter((p) => p.months != null && p.months <= 12).length;
+    const mix = STRAIN_ORDER.map((k) => [k, sel.filter((p) => p.funding?.strain === k).length]).filter(([, n]) => n);
+    const routeCount = new Map();
+    for (const p of sel) for (const r of uniq((p.funding?.routes || []).map((x) => x.route))) routeCount.set(r, (routeCount.get(r) || 0) + 1);
+    const topRoutes = [...routeCount.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8);
     const bars = costed.filter((p) => p.cost_cr !== 0).sort((a, b) => Math.abs(b.cost_cr) - Math.abs(a.cost_cr))
       .map((p) => ({ label: p.name, value: p.cost_cr, href: `#/policy/${p.id}` }));
     view().querySelector('#ss-n').textContent = plural(sel.length, 'idea', 'ideas');
@@ -834,7 +1051,18 @@ function bindImpact() {
         <div><span class="l">${net < 0 ? 'Saves each year' : 'Cost each year'}</span><b>${fmtCrore(Math.abs(net))}</b>
           <div class="d">${perHead != null ? `About ${fmtRupees(perHead)} per Indian a year. ` : ''}${pctExp != null ? `${fmtPct(Math.abs(pctExp), 2)} of what all governments spend.` : ''}</div></div>
         <div><span class="l">People and places reached</span><b>${fmtCount(reach)}</b><div class="d">Added up across ideas, so one person can count more than once</div></div>
+        ${withNew.length ? `<div><span class="l">${newMoney < 0 ? 'Saves, after existing funds' : 'New money, after existing funds'}</span><b>${fmtCrore(Math.abs(newMoney))}</b>
+          <div class="d">A year, for the ${plural(withNew.length, 'idea', 'ideas')} with an estimate, after using money that already exists for the same purpose.</div></div>` : ''}
+        ${mix.length ? `<div><span class="l">People notice</span><b>${quickN} of ${sel.length}</b><div class="d">ideas are felt within a year</div></div>` : ''}
       </div>
+      ${mix.length ? `<div class="chart" style="margin-top:16px">
+        <h3>Strain on the budget</h3>
+        <p class="sub">How much new money each chosen idea needs. <a href="#/leaders?s=money">Where the money can come from</a>.</p>
+        <div class="mixbar" role="img" aria-label="${esc(mix.map(([k, n]) => `${STRAIN[k].label}: ${n}`).join(', '))}">${mix.map(([k, n]) => `<span data-k="${k}" style="flex:${n}">${n}</span>`).join('')}</div>
+        <div class="legend">${mix.map(([k, n]) => `<span><i class="sw" data-k="${k}"></i>${esc(STRAIN[k].label)}: <b>${n}</b></span>`).join('')}</div>
+        ${topRoutes.length ? `<h3 style="margin-top:18px">Money these ideas can draw on</h3>
+          <ul class="route-tally">${topRoutes.map(([r, n]) => `<li><a href="#/ideas?route=${esc(r)}">${esc(routeName(r))}</a><span>${plural(n, 'idea', 'ideas')}</span></li>`).join('')}</ul>` : ''}
+      </div>` : ''}
       <div class="chart" style="margin-top:16px">
         <h3>What to expect at ${repl}% of the first state’s result</h3>
         <p class="sub">Results are in different units, so they are listed, not added up.</p>
@@ -879,11 +1107,12 @@ function bindImpact() {
     }
     if (a.dataset.action === 'csv-pack') {
       const repl = Number(out.dataset.repl);
-      const rows = [['id', 'idea', 'started_in', 'proof', 'reach', 'reach_unit', 'annual_cost_inr_crore', `expected_result_at_${repl}pct`, 'result_unit']];
+      const rows = [['id', 'idea', 'started_in', 'proof', 'reach', 'reach_unit', 'annual_cost_inr_crore', 'budget_strain', 'new_money_inr_crore', 'months_to_notice', `expected_result_at_${repl}pct`, 'result_unit']];
       for (const id of out.dataset.ids.split(',').filter(Boolean)) {
         const p = D.byId.get(id);
         const i = p.impact || {};
         rows.push([p.id, p.name, p.state, PROOF[p.evidence_level]?.label || p.evidence_level, i.reach ?? '', i.reach_unit ?? '', p.cost_cr ?? '',
+          p.funding?.strain ?? '', p.funding?.new_money_cr ?? '', p.months ?? '',
           i.outcome_value != null ? Math.round(i.outcome_value * repl / 100) : '', i.outcome_unit ?? '']);
       }
       download('national-package.csv', toCsv(rows), 'text/csv');
@@ -899,7 +1128,7 @@ function stateRecord(code) {
   const origin = L.filter((p) => p.state_code === code);
   const adopted = L.filter((p) => p.adopters.includes(code));
   const opps = L.filter((p) => p.state_code !== code && !p.adopters.includes(code))
-    .sort((a, b) => a.ev_rank - b.ev_rank || (b.reach || 0) - (a.reach || 0));
+    .sort((a, b) => isEasy(b) - isEasy(a) || a.ev_rank - b.ev_rank || a.strain_n - b.strain_n || (b.reach || 0) - (a.reach || 0));
   return { origin, adopted, opps };
 }
 
@@ -966,7 +1195,8 @@ function statePanel(code) {
   const r = stateRecord(code);
   const name = stateName(code);
   const top = r.opps.filter((p) => p.evidence_level !== 'Mixed').slice(0, 8);
-  const li = (p) => `<li><a href="#/policy/${esc(p.id)}"><span><b>${esc(p.name)}</b><small>${p.state_code === code ? `Since ${esc(p.year)}` : `From ${esc(p.state)}`} · ${esc(PROOF[p.evidence_level]?.label || '')}</small></span>${icon('right')}</a></li>`;
+  const li = (p) => `<li><a href="#/policy/${esc(p.id)}"><span><b>${isEasy(p) && p.state_code !== code ? `<span class="tag-easy">${icon('bolt', { size: 14 })}Easy win</span> ` : ''}${esc(p.name)}</b><small>${p.state_code === code ? `Since ${esc(p.year)}` : `From ${esc(p.state)}`} · ${esc(PROOF[p.evidence_level]?.label || '')}${STRAIN[p.funding?.strain] ? ` · ${esc(STRAIN[p.funding.strain].label)}` : ''}</small></span>${icon('right')}</a></li>`;
+  const easyN = r.opps.filter(isEasy).length;
   return `
     <div class="state-panel">
       <h2>${esc(name)}</h2>
@@ -976,11 +1206,12 @@ function statePanel(code) {
         <div><b>${r.opps.length}</b><span>ideas proven elsewhere, not yet here</span></div>
       </div>
       ${top.length ? `<h3>Best ideas ${esc(name)} could copy next</h3>
-        <p class="small muted">Strongest proof first, from our sources. ${esc(name)} may already run something similar: <a href="#/contribute">tell us</a> if so.</p>
+        <p class="small muted">${easyN ? `${plural(easyN, 'easy win', 'easy wins')} first (proven, light on the budget, felt within a year), then strongest proof.` : 'Strongest proof first.'} From our sources. ${esc(name)} may already run something similar: <a href="#/contribute">tell us</a> if so.</p>
         <ul class="opp-list">${top.map(li).join('')}</ul>
         <p style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
           <a class="btn primary small" href="#/impact?p=${top.map((p) => p.id).join(',')}">${icon('calc', { size: 18 })}Cost these for all of India</a>
-          <a class="btn small" href="#/ideas?missing=${code}">See all ${r.opps.length}</a></p>` : ''}
+          <a class="btn small" href="#/ideas?missing=${code}">See all ${r.opps.length}</a>
+          ${easyN ? `<a class="btn small" href="#/ideas?missing=${code}&pick=easy">${icon('bolt', { size: 18 })}Easy wins only</a>` : ''}</p>` : ''}
       ${r.origin.length ? `<h3>Started in ${esc(name)}</h3><ul class="opp-list">${r.origin.map(li).join('')}</ul>` : ''}
       ${r.adopted.length ? `<h3>Copied by ${esc(name)}</h3><ul class="opp-list">${r.adopted.map(li).join('')}</ul>` : ''}
     </div>`;
@@ -1004,6 +1235,158 @@ function bindStates() {
     if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(e.target.closest('.tile-g')?.dataset.code, true); }
   });
   selEl.addEventListener('change', () => pick(selEl.value, true));
+}
+
+/* ---------- For leaders ---------- */
+
+function poolBars(items) {
+  const max = Math.max(...items.map((d) => d.value));
+  return `<div class="bars pools">${items.map((d) => `
+    <div class="bar-row" data-tip="${esc(`${d.label}: ${d.text}`)}">
+      <div class="bar-label"><a href="#/leaders?s=route-${esc(d.id)}">${esc(d.label)}</a></div>
+      <div class="bar-track"><div class="bar" style="width:${Math.max((d.value / max) * 100, 1).toFixed(1)}%"></div></div>
+      <div class="bar-value">${esc(fmtCrore(d.value))}</div>
+    </div>`).join('')}</div>`;
+}
+
+function leaderSource(src) {
+  const list = (Array.isArray(src) ? src : [src]).filter((x) => x && safeUrl(x.url));
+  return list.map((x) => `<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.publisher || x.title || 'Source')}${x.year ? ` (${esc(x.year)})` : ''}</a>`).join(' · ');
+}
+
+function viewLeaders(params) {
+  const Ld = D.leaders || {};
+  const L = live();
+  const easy = easyWins();
+  const pays = L.filter((p) => p.funding?.strain === 'pays-for-itself');
+  const light = L.filter((p) => p.funding?.strain === 'light');
+  const quickN = L.filter((p) => p.months != null && p.months <= 12).length;
+  const routes = Ld.routes || [];
+  const usedBy = (id) => L.filter((p) => (p.funding?.routes || []).some((r) => r.route === id)).length;
+  const yearly = routes.filter((r) => Number.isFinite(r.size_cr) && r.size_cr > 0 && r.recurring !== false && r.size_kind !== 'unspent balance')
+    .map((r) => ({ id: r.id, label: r.name, value: r.size_cr, text: r.size_text || '' })).sort((a, b) => b.value - a.value);
+  const stock = routes.filter((r) => Number.isFinite(r.size_cr) && r.size_cr > 0 && (r.recurring === false || r.size_kind === 'unspent balance'))
+    .map((r) => ({ id: r.id, label: r.name, value: r.size_cr, text: r.size_text || '' })).sort((a, b) => b.value - a.value);
+  const lessonsV = Ld.lessons || [];
+  const groups = Object.entries(Ld.voter_groups || {}).filter(([, g]) => g && g.size_text);
+  setTimeout(() => {
+    const f = params.get('s');
+    const el = f && document.getElementById(f);
+    if (el) { el.scrollIntoView({ block: 'start' }); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1800); }
+  }, 0);
+  const row = (p) => `<tr>
+      <td><a href="#/policy/${esc(p.id)}"><b>${esc(p.name)}</b></a><br><span class="small muted">${esc(p.state)} · ${esc(p.sector)}</span></td>
+      <td data-l="Proof">${proof(p.evidence_level)}</td>
+      <td data-l="Budget">${strainChip(p)}</td>
+      <td data-l="People notice">${esc(feltLabel(p.months))}</td>
+      <td data-l="Who feels it">${esc((p.politics?.who || []).map((g) => groupLabel(g.group)).join(', '))}</td></tr>`;
+  const head = (ic, kick, title, id, lede) => `<div class="section-head" id="${id}">
+      <div><div class="kicker">${icon(ic, { size: 20 })}${kick}</div><h2>${title}</h2></div><p>${lede}</p></div>`;
+  return `
+    <section class="band indigo leaders-hero">
+      <div class="wrap">
+        <div class="kicker">${icon('podium', { size: 20 })}For chief ministers, ministers, MLAs and officials</div>
+        <h1>Proven ideas that are easy to pay for, and that people notice.</h1>
+        <p class="lede">Start with ideas that have good proof, need little new money and show results within a year. Pay for them from money
+        that already exists for the same purpose. Then build the bigger reforms. Everything here is sourced, and we say plainly what is heavy.</p>
+        <div class="stats on-band">
+          <div class="stat"><b>${easy.length}</b><span>easy wins: good proof, light on the budget, felt within a year</span></div>
+          <div class="stat"><b>${pays.length}</b><span>ideas that pay for themselves</span></div>
+          <div class="stat"><b>${light.length}</b><span>more that are light on the budget</span></div>
+          <div class="stat"><b>${quickN}</b><span>ideas people feel within a year</span></div>
+        </div>
+        <nav class="jump" aria-label="On this page">
+          <a href="#/leaders?s=easy">${icon('bolt', { size: 18 })}Easy wins</a>
+          <a href="#/leaders?s=money">${icon('wallet', { size: 18 })}Paying for it</a>
+          <a href="#/leaders?s=rules">${icon('check', { size: 18 })}Spending without strain</a>
+          <a href="#/leaders?s=votes">${icon('vote', { size: 18 })}What voters reward</a>
+          <a href="#/leaders?s=plan">${icon('steps', { size: 18 })}A first-year plan</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        ${head('bolt', 'Easy wins', 'Start here', 'easy', 'Each has strong or good proof, needs little or no new money, and most people who benefit notice it within a year. Sorted with the lightest on the budget first.')}
+        ${easy.length ? `<div class="table-wrap"><table class="stack leaders-table">
+          <thead><tr><th>Idea</th><th>Proof</th><th>Budget</th><th>People notice</th><th>Who feels it</th></tr></thead>
+          <tbody>${easy.map(row).join('')}</tbody></table></div>
+          <p style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn primary" href="#/impact?p=${easy.map((p) => p.id).join(',')}">${icon('calc', { size: 20 })}Cost all ${easy.length} for India</a>
+          <a class="btn" href="#/states">${icon('pin', { size: 20 })}Easy wins my state does not have yet</a></p>`
+          : '<p class="muted">The money and timing details are still being added to each idea.</p>'}
+      </div>
+    </section>
+
+    <section class="band tint">
+      <div class="wrap">
+        ${head('wallet', 'Paying for it', 'Much of the money already exists', 'money', 'Most ideas here can be paid for, at least in part, from funds that are already set aside for the same purpose. Each pot has rules, so check them before you plan.')}
+        ${yearly.length ? `<div class="chart"><h3>Money available every year</h3><p class="sub">Yearly budgets or spending, all of India. Bigger pots are not always easier to use.</p>${poolBars(yearly)}</div>` : ''}
+        ${stock.length ? `<div class="chart" style="margin-top:16px"><h3>Money built up and not yet spent</h3><p class="sub">Balances sitting in funds, at the date shown. One-time money: good for buildings and equipment, not salaries.</p>${poolBars(stock)}</div>` : ''}
+        ${routes.length ? `<div class="route-cards">${routes.map((r) => {
+          const n = usedBy(r.id);
+          return `<article class="route-card" id="route-${esc(r.id)}">
+            <h3>${esc(r.name)}</h3>
+            ${r.size_text ? `<p class="size">${esc(r.size_text)}</p>` : ''}
+            ${r.what ? `<p>${esc(r.what)}</p>` : ''}
+            ${r.pays_for ? `<p><strong>Pays for:</strong> ${esc(r.pays_for)}</p>` : ''}
+            ${r.catch ? `<p><strong>The catch:</strong> ${esc(r.catch)}</p>` : ''}
+            ${r.example ? `<p><strong>Example:</strong> ${esc(r.example)}</p>` : ''}
+            <p class="small">${n ? `<a href="#/ideas?route=${esc(r.id)}">${plural(n, 'idea here can', 'ideas here can')} use this</a> · ` : ''}${leaderSource(r.sources)}</p>
+          </article>`;
+        }).join('')}</div>` : '<p class="muted">The catalogue of funding sources is being compiled.</p>'}
+        ${(Ld.central_schemes || []).length ? `<details class="more" style="margin-top:22px">
+          <summary>${icon('down', { size: 20 })}Central schemes a state can use (${Ld.central_schemes.length})</summary>
+          <div class="table-wrap" style="margin-top:12px"><table class="stack">
+            <thead><tr><th>Scheme</th><th class="num">Budget 2026–27</th><th>Centre : state</th><th>Pays for</th></tr></thead>
+            <tbody>${Ld.central_schemes.map((c) => `<tr><td><b>${esc(c.name)}</b>${c.ministry ? `<br><span class="small muted">${esc(c.ministry)}</span>` : ''}</td>
+              <td class="num" data-l="Budget 2026–27">${Number.isFinite(c.be_2026_27_cr) ? esc(fmtCrore(c.be_2026_27_cr)) : '–'}</td>
+              <td data-l="Centre : state">${esc(c.share || '–')}</td>
+              <td data-l="Pays for">${esc(c.pays_for || '')} ${leaderSource(c.source)}</td></tr>`).join('')}</tbody></table></div>
+        </details>` : ''}
+      </div>
+    </section>
+
+    ${(Ld.principles || []).length || (Ld.fiscal_context || []).length ? `
+    <section class="band">
+      <div class="wrap">
+        ${head('check', 'Spending without strain', 'Rules that keep a good idea affordable', 'rules', 'States have little room in their budgets. These rules come from what has worked, and from the warnings of the RBI and Finance Commissions.')}
+        ${(Ld.principles || []).length ? `<ol class="principles">${Ld.principles.map((x) => `<li><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p>${x.example ? `<p class="small"><strong>Example:</strong> ${esc(x.example)}</p>` : ''}${x.source ? `<p class="small">${leaderSource(x.source)}</p>` : ''}</li>`).join('')}</ol>` : ''}
+        ${(Ld.fiscal_context || []).length ? `<h3 class="sub-h" style="margin-top:28px">The money situation in the states</h3>
+          <div class="facts">${Ld.fiscal_context.map((x) => `<div class="fact"><b>${esc(x.value)}</b><span>${esc(x.label)}</span>${x.detail ? `<p>${esc(x.detail)}</p>` : ''}<p class="small">${leaderSource(x.source)}</p></div>`).join('')}</div>` : ''}
+      </div>
+    </section>` : ''}
+
+    <section class="band tint">
+      <div class="wrap">
+        ${head('vote', 'What voters reward', 'Good policy and votes: what the evidence says', 'votes', 'Leaders need a reason to act. Here is what studies and post-poll surveys show, including when large schemes did not save a government. No policy guarantees votes.')}
+        ${lessonsV.length ? `<div class="vote-lessons">${lessonsV.map((x) => `
+          <article class="vote-lesson">
+            <div class="vl-top"><span class="ev-badge" data-s="${esc(x.strength)}" data-tip="${esc(VOTE_EV[x.strength]?.long || '')}" tabindex="0">${esc(VOTE_EV[x.strength]?.label || x.strength)}</span></div>
+            <h3>${esc(x.title)}</h3>
+            <p>${esc(x.text)}</p>
+            ${(x.examples || []).length ? `<ul class="ticks">${x.examples.map((e) => `<li>${esc(e)}</li>`).join('')}</ul>` : ''}
+            <p class="small">${leaderSource(x.sources)}</p>
+          </article>`).join('')}</div>` : '<p class="muted">The evidence review is being compiled.</p>'}
+        ${groups.length ? `<h3 class="sub-h" style="margin-top:28px">Large groups of voters these ideas reach</h3>
+          <div class="facts">${groups.map(([id, g]) => `<div class="fact"><b>${esc(g.size_text)}</b><span>${esc(g.label || GROUPS[id] || id)}${g.year ? ` (${esc(g.year)})` : ''}</span><p class="small">${leaderSource(g.source)}</p></div>`).join('')}</div>` : ''}
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        ${head('steps', 'Our suggestion', 'A simple first-year plan', 'plan', 'This is our advice, drawn from the evidence above. It is not a study result.')}
+        <ol class="steps">
+          <li><strong>Pick three easy wins from different departments</strong>, so results show up in several places at once. Use the list above, or <a href="#/states">see what your state is missing</a>.</li>
+          <li><strong>Pay from money that already exists first:</strong> central scheme funds for the same purpose, Finance Commission grants, District Mineral Foundation money in mining districts. Ask each department what it leaves unspent.</li>
+          <li><strong>Start in the districts with the worst numbers.</strong> The gains are biggest there, the cost is small, and you learn before going statewide.</li>
+          <li><strong>Make the results visible.</strong> A public monthly dashboard and a named helpline turn quiet improvements into something people can see and credit.</li>
+          <li><strong>Build in an independent check from day one</strong>, with a comparison group if you can. It protects good schemes when governments change.</li>
+          <li><strong>Launch well before an election.</strong> Once polls are announced, the Model Code of Conduct stops new schemes. People reward services that already work, more than promises.</li>
+          <li><strong>Be honest about the heavy ideas.</strong> Cash transfers and big subsidies are popular but cost a lot every year, and they did not save several governments. If you choose one, name the money that pays for it.</li>
+        </ol>
+        <p class="small muted">This playbook is non-partisan. It includes schemes from governments of every party and judges them only on evidence.</p>
+      </div>
+    </section>`;
 }
 
 /* ---------- Done before ---------- */
@@ -1089,6 +1472,25 @@ function viewMethod() {
       set-up costs, and knock-on effects across the economy. Results in different units are never added together. People reached are
       added across ideas, so one person can be counted more than once.</p>
 
+      <h2>Money: will it strain the budget?</h2>
+      <p>Each idea gets a budget rating, based on the <em>new</em> money all of India would need each year after using funds that already
+      exist for the same purpose (for example a central scheme, Finance Commission grants or District Mineral Foundation money):</p>
+      <div class="grade-list">${STRAIN_ORDER.map((k) => `<div><span>${strainChip({ funding: { strain: k } })}</span><span>${esc(STRAIN[k].long)}</span></div>`).join('')}</div>
+      ${(() => {
+        const F = D.context.fiscal || {};
+        if (!F.population || !F.gg_exp_cr) return '';
+        return `<p>For scale: there are about ${esc(fmtCount(F.population))} Indians, and all governments together spend about ${esc(fmtCrore(F.gg_exp_cr))}
+        a year (${esc(F.gg_exp_year || '')}). So ₹5,000 crore is about ${esc(fmtRupees(5000 * 1e7 / F.population))} a person, or ${esc(fmtPct(5000 / F.gg_exp_cr * 100, 2))} of all government spending.</p>`;
+      })()}
+      <p>Each idea page shows the working, the funds it can draw on, any measured savings, and a way to start small.
+      <a href="#/leaders?s=money">See every source of money, its size and its rules</a>.</p>
+
+      <h2>Votes: why would a leader back it?</h2>
+      <p>Each idea says who feels it, how soon people notice it and how visible it is. Where a study or a post-poll survey links the policy
+      to election results, we show it with a label: <em>Strong evidence</em> (a careful study of election results), <em>Suggestive</em>
+      (survey data, not proof of cause), <em>Mixed</em>, or <em>Commentary only</em>. Most policies have never been studied this way. Elections
+      turn on many things, and no policy guarantees votes. We include schemes from governments of every party and do not take sides.</p>
+
       <h2>The state map</h2>
       <p>“Copied by” lists states our sources show running a version of an idea. A blank does not prove a state does nothing; it means we
       have no source for it yet. The map gives every state and union territory one equal square, placed roughly where it lies. It is not a
@@ -1164,12 +1566,15 @@ function viewNotFound() {
 
 function policiesCsv(list = D.policies) {
   const rows = [['id', 'name', 'official_name', 'origin_state', 'year', 'sector', 'lesson', 'evidence_level', 'national_status', 'headline_metric', 'headline_value',
-    'reach', 'reach_unit', 'annual_cost_inr_crore', 'expected_outcome_full_effect', 'outcome_unit', 'copied_by', 'source_urls']];
+    'reach', 'reach_unit', 'annual_cost_inr_crore', 'expected_outcome_full_effect', 'outcome_unit', 'budget_strain', 'new_money_inr_crore', 'funding_routes',
+    'months_to_notice', 'visibility', 'who_feels_it', 'copied_by', 'source_urls']];
   for (const p of list) {
     const r = headlineResult(p) || {};
     const i = p.impact || {};
     rows.push([p.id, p.name, p.official_name || '', p.state, p.year, p.sector, p.lesson ? 'yes' : 'no', p.evidence_level, p.national_status || '', r.metric || '', r.value || '',
       i.reach ?? '', i.reach_unit ?? '', i.annual_cost_cr ?? '', i.outcome_value ?? '', i.outcome_unit ?? '',
+      p.funding?.strain ?? '', p.funding?.new_money_cr ?? '', (p.funding?.routes || []).map((x) => x.route).join('; '),
+      p.months ?? '', p.politics?.visibility ?? '', (p.politics?.who || []).map((x) => x.group).join('; '),
       (p.replicated_in || []).map((x) => x.state).join('; '), p.sources.map((s) => s.url).join(' ')]);
   }
   return toCsv(rows);
@@ -1181,6 +1586,7 @@ const TITLES = {
   '': 'India States Playbook: good ideas from one state, for every state',
   ideas: 'All ideas · India States Playbook',
   impact: 'Impact calculator · India States Playbook',
+  leaders: 'For leaders: easy wins, paying for it, what voters reward · India States Playbook',
   states: 'My state · India States Playbook',
   precedents: 'Done before · India States Playbook',
   method: 'How we check · India States Playbook',
@@ -1204,6 +1610,7 @@ function route() {
     case 'ideas': html = viewIdeas(params); break;
     case 'policy': html = viewPolicy(arg); break;
     case 'impact': html = viewImpact(params); break;
+    case 'leaders': html = viewLeaders(params); break;
     case 'states': html = viewStates(arg); break;
     case 'precedents': html = viewPrecedents(params); break;
     case 'method': html = viewMethod(); break;
