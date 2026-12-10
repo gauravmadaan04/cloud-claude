@@ -131,3 +131,24 @@ independent fact-check pass; "the brief" means the research instructions.
 - The lesson 'Women now vote as much as men' is marked strong because turnout is measured Election Commission data; it makes no claim that schemes caused the rise.
 - Only the 26 priority policies (plus Rythu Bandhu phone checks and Delhi odd-even) were researched; the other policies in the list have no by_policy entries and should be read as 'not checked', not 'no evidence'.
 - Results for Gujarat 2007, Chhattisgarh 2013 and Haryana 2019 were not sourced separately and are not stated as facts.
+
+## Funding research
+
+- All central budget figures are from Union Budget 2026-27 documents (Expenditure Profile statements 4A, 4B, 18, 19, 4AA; Budget at a Glance): BE = budget estimate (allocation), RE = revised estimate, Actuals = spent.
+- Finance Commission grants: Statement 18 shows ₹1,29,397 crore for states with legislature in 2026-27, while the Budget speech says ₹1.4 lakh crore; the gap is probably UTs (J&K, Delhi, Puducherry) and rounding. Health-sector and revenue-deficit grants end from 2026-27.
+- 16th FC local body grants: 50% of the basic grant is untied, plus the whole performance grant, so about 60% of the total is untied (paras 10.107-10.108). PRS summarises this as '50% of the basic grant will be untied'.
+- SASCI 2026-27: Statement 18 shows ₹1,85,000 crore for states plus capital transfers of ₹15,380 crore to Delhi, Puducherry and J&K; a news report said ₹2 lakh crore. The DoE guidelines link returned 404, so tied/untied split for 2026-27 is not verified.
+- DMF unspent figure (about ₹47,000 crore, Nov 2024) is our arithmetic: ₹1,02,083 crore collected minus ₹54,892 crore spent. The CAG report on PMKKKY (Report 7 of 2026) could not be opened.
+- BOCW cess figures are from November 2022 (minister's reply as reported by Business Standard); no newer national figure was found. The Ministry of Labour site was not checked directly.
+- CAMPA transfers are 2019-20 to 2021-22; current balances in state CAMPA accounts were not found.
+- Nirbhaya Fund: PIB says ₹7,712.85 crore allocated to 2024-25; a secondary source (IMPRI) gives ₹8,212.85 crore and says Safe City projects are 60:40. Not verified; we did not use it.
+- MPLADS: ₹5 crore per MP per year is commonly cited; ₹3,952 crore ÷ about 788 MPs ≈ ₹5 crore is our arithmetic, not a quoted figure.
+- Women's cash transfers in 2026-27 (about ₹1.98 lakh crore in 18 states/UTs) is our sum of the 'Women' column of PRS Table 14; PRS's own total for all UCTs is 'about four lakh crore rupees'.
+- Savings figures: the DBT 'estimated gains' of ₹5,14,202 crore are a government claim; the ₹10,000 crore subsidy cut for MSKVY 2.0 is a projection in ADB event slides; the 82% median saving is for cancer drugs bought by the National Cancer Grid. A study of Tamil Nadu's drug procurement could not be opened.
+- Funding shares that are older or second-hand: NHM 60:40 is from a 2017-18 budget brief (still widely cited); RKVY 60:40 from a 2021 PIB reply; SBM-U 2.0 shares from 2021; PM POSHAN and Poshan 2.0 from 2023 CPR briefs. The 16th Finance Commission period may bring new scheme guidelines, so shares should be rechecked in 2026-31 guidelines.
+- Shares not verified from an opened source: DAY-NRLM (PIB only says the Centre and states 'jointly fund'), DJAY-S, PMKSY, AMRUT 2.0 by city size, Mission Shakti's Samarthya part, PMAY-U 2.0 state share, Nirbhaya projects. Parliament answer sites (eparlib, rsdebate) and wcd.nic.in were blocked from this machine.
+- PMKSY figure (₹9,087 crore) adds two lines in Statement 4A: Water Resources ₹6,587 crore and the watershed component ₹2,500 crore. Micro-irrigation ('Per Drop More Crop') now sits under RKVY and is not included.
+- Mining: an August 2026 amendment to the MMDR Act bars states from their own mining levies; states had budgeted ₹26,683 crore from them in 2026-27. This affects own-revenue plans in mineral states (PRS).
+- Externally aided projects: Statement 18 (₹47,753 crore loans + ₹15,745 crore grants to states, BE 2026-27) is wider than Statement 19's list of major state-sector projects (₹54,410 crore BE 2026-27).
+- Examples from news sources (Mo School 2022, Keonjhar ragi laddoos 2022, Kerala schools 2018, Indore user fees 2019, BOCW 2023) are older and should be checked for current status before publishing.
+- The ADB MSKVY 2.0 slides carry an 'internal' footer but are posted publicly on ADB's events site.

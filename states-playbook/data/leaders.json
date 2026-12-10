@@ -1,9 +1,1478 @@
 {
  "updated": "2026-12-10",
- "routes": [],
- "central_schemes": [],
- "fiscal_context": [],
- "principles": [],
+ "routes": [
+  {
+   "id": "central-scheme",
+   "name": "Centrally sponsored schemes",
+   "what": "The Union government pays most of the cost of national schemes for health, schools, nutrition, water, housing and jobs, and the state runs them and adds its own share. A state idea that fits a scheme's rules can often be paid for from money that is already set aside.",
+   "size_cr": 548798,
+   "size_text": "₹5,48,798 crore for all centrally sponsored schemes in 2026-27 (budget estimate). Warning: in 2025-26 the estimate of ₹5,41,850 crore was cut to ₹4,20,078 crore (revised). On 31 December 2025 states were sitting on ₹68,960 crore of scheme money already released but not spent.",
+   "size_kind": "allocation",
+   "year": "2026-27",
+   "pays_for": "Whatever the scheme guidelines allow: health workers and clinics (NHM), hospital care (PM-JAY), schools and midday meals, anganwadis, tap water, toilets and waste, rural and urban houses, self-help groups, farm projects, solar pumps, electric buses.",
+   "catch": "The state must add its share (usually 40%, 10% in north-eastern and Himalayan states, 50% in Jal Jeevan Mission, up to 75% in big cities under SBM-Urban). Money only comes for items in an approved annual plan, in instalments, and since 2023-25 only 'just in time' through SNA-SPARSH when bills are raised. Budgets are often cut mid-year (Jal Jeevan Mission: ₹67,000 crore estimate in 2025-26, ₹17,000 crore revised). The 16th Finance Commission wants unproductive schemes reviewed and closed.",
+   "recurring": true,
+   "example": "States may run their own health cover alongside PM-JAY, using its treatment packages, IT system and hospital network, and pay only for the extra cover themselves.",
+   "sources": [
+    {
+     "title": "Budget at a Glance 2026-27: Expenditure of Government of India",
+     "publisher": "Ministry of Finance, Union Budget 2026-27",
+     "year": 2026,
+     "url": "https://www.indiabudget.gov.in/doc/Budget_at_Glance/bag6.pdf",
+     "type": "government"
+    },
+    {
+     "title": "Expenditure Profile 2026-27, Statement 4AA: Fund balances under Single Nodal Agency (SNA) accounts and status of SNA SPARSH",
+     "publisher": "Ministry of Finance, Union Budget 2026-27",
+     "year": 2026,
+     "url": "https://www.indiabudget.gov.in/doc/eb/stat4aa.pdf",
+     "type": "government"
+    },
+    {
+     "title": "Amalgamation of Ayushman Bharat Yojana with State Health Schemes",
+     "publisher": "Press Information Bureau, Ministry of Health and Family Welfare",
+     "year": 2021,
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1694437",
+     "type": "government"
+    },
+    {
+     "title": "Demand for Grants 2026-27 Analysis: Jal Shakti",
+     "publisher": "PRS Legislative Research",
+     "year": 2026,
+     "url": "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Jal_Shakti.pdf",
+     "type": "report"
+    }
+   ]
+  },
+  {
+   "id": "finance-commission",
+   "name": "Finance Commission grants",
+   "what": "Every five years the Finance Commission fixes grants that the Centre must pass to states, mainly for panchayats and city councils and for disasters. The 16th Finance Commission covers 2026-27 to 2030-31.",
+   "size_cr": 129397,
+   "size_text": "₹1,29,397 crore in 2026-27 (budget estimate), of which ₹55,909 crore for rural local bodies and ₹45,272 crore for urban local bodies (₹37,272 crore basic + ₹6,000 crore special infrastructure + ₹2,000 crore urbanisation premium). Over 2026-31 the 16th Finance Commission recommends ₹7,91,493 crore for local bodies, 121% more than the 15th.",
+   "size_kind": "allocation",
+   "year": "2026-27 (award 2026-31)",
+   "pays_for": "Local works chosen by the panchayat or city: the tied half of the basic grant must go to sanitation and solid waste and/or water; the untied part can go to any local need, but at most 20% on roads, and never on salaries.",
+   "catch": "The money goes to local bodies, not to the state government. It is released only if local bodies are elected, publish audited accounts and the State Finance Commission is set up on time; past releases were only 82-95% of what was recommended. Works need Gram Sabha resolutions. Revenue-deficit grants and health-sector grants end from 2026-27.",
+   "recurring": true,
+   "example": "Swachh Bharat Mission (Gramin) Phase II planned ₹1,40,881 crore, but only ₹52,497 crore came from the scheme budget; the rest was to be 'dovetailed' from 15th Finance Commission grants to panchayats, MGNREGS and other funds.",
+   "sources": [
+    {
+     "title": "Expenditure Profile 2026-27, Statement 18: Finance Commission grants to States",
+     "publisher": "Ministry of Finance, Union Budget 2026-27",
+     "year": 2026,
+     "url": "https://www.indiabudget.gov.in/doc/eb/stat18.pdf",
+     "type": "government"
+    },
+    {
+     "title": "Report Summary: Report of the 16th Finance Commission for 2026-31",
+     "publisher": "PRS Legislative Research",
+     "year": 2026,
+     "url": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31",
+     "type": "report"
+    },
+    {
+     "title": "Report Summary: Report of the 16th Finance Commission for 2026-31 (local body grants)",
+     "publisher": "PRS Legislative Research",
+     "year": 2026,
+     "url": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31",
+     "type": "report"
+    },
+    {
+     "title": "Report of the Sixteenth Finance Commission, Volume I, paras 10.108-10.109",
+     "publisher": "Sixteenth Finance Commission",
+     "year": 2026,
+     "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf",
+     "type": "government"
+    },
+    {
+     "title": "State of State Finances 2026-27 (local body grants)",
+     "publisher": "PRS Legislative Research",
+     "year": 2026,
+     "url": "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf",
+     "type": "report"
+    },
+    {
+     "title": "Cabinet approves Swachh Bharat Mission (Grameen) Phase-II",
+     "publisher": "Press Information Bureau, Cabinet",
+     "year": 2020,
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1603628",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "id": "disaster-funds",
+   "name": "Disaster response and mitigation funds",
+   "what": "Each state has a State Disaster Response Fund for relief and a State Disaster Mitigation Fund for work that reduces future damage, both mostly paid by the Centre. National funds (NDRF and NDMF) top them up in severe disasters.",
+   "size_cr": 28216,
+   "size_text": "₹28,216 crore of central grants to states in 2026-27 (budget estimate): ₹22,574 crore for response (SDRF) and ₹5,642 crore for mitigation (SDMF); plus ₹11,496 crore from NDRF and ₹2,874 crore from NDMF. For 2026-31 the 16th Finance Commission sets the state disaster pool at ₹2,04,401 crore, 27.6% more than before, split 80:20 between response and mitigation.",
+   "size_kind": "allocation",
+   "year": "2026-27 (award 2026-31)",
+   "pays_for": "Relief after notified disasters (up to 10% of SDRF can go to locally notified disasters). Mitigation money has paid for flood walls, fire-fighting systems, storm-water drains, alarm systems, lightning arresters and groundwater recharge, and may be spent on heatwave and lightning.",
+   "catch": "Only for disasters and disaster-risk reduction, under central norms; not for ordinary welfare. States pay 25% (10% in north-eastern and Himalayan states). The Home Ministry has complained of 'huge opening balances' left unspent, and releases can be withheld when balances pile up. Only ₹10,385 crore of ₹68,463 crore recommended from the national funds was released in 2022-24.",
+   "recurring": true,
+   "example": "States have used mitigation money for flood walls, fire-fighting systems, storm-water drains, alarm systems, lightning arresters and groundwater recharge; current rules also allow heatwave and lightning work, so heat action plans can draw on it.",
+   "sources": [
+    {
+     "title": "Expenditure Profile 2026-27, Statement 18: disaster funds",
+     "publisher": "Ministry of Finance, Union Budget 2026-27",
+     "year": 2026,
+     "url": "https://www.indiabudget.gov.in/doc/eb/stat18.pdf",
+     "type": "government"
+    },
+    {
+     "title": "Demand for Grants 2026-27 Analysis: Home Affairs",
+     "publisher": "PRS Legislative Research",
+     "year": 2026,
+     "url": "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Home_Affairs.pdf",
+     "type": "report"
+    },
+    {
+     "title": "Report of the Sixteenth Finance Commission, Volume I, chapter 11 (disaster management)",
+     "publisher": "Sixteenth Finance Commission",
+     "year": 2026,
+     "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "id": "dmf",
+   "name": "District Mineral Foundation (DMF)",
+   "what": "Mining companies pay an extra 10% (newer leases) or 30% (older leases) of their royalty into a trust in each mining district. The trust must spend it on people and places hurt by mining.",
+   "size_cr": 102083,
+   "size_text": "₹1,02,083 crore collected up to November 2024 (cumulative, actual); ₹87,357 crore sanctioned and ₹54,892 crore spent, so about ₹47,000 crore collected was not yet spent (our arithmetic). By July 2026, works worth over ₹1 lakh crore had been sanctioned, with ₹30,512 crore committed to works under way.",
+   "size_kind": "actual",
+   "year": "cumulative to Nov 2024 (update to July 2026)",
+   "pays_for": "At least 70% on high-priority needs: drinking water, health, education, women and children, the elderly and disabled, skills and livelihoods, sanitation, housing, farming, environment. Up to 30% on roads and other infrastructure, irrigation, energy and watersheds.",
+   "catch": "Only in the 656 mining districts (23 states) and mainly for mining-affected areas. The district trust (led by the Collector) decides, under state rules. Best for one-time assets or time-bound programmes; a recurring programme needs a plan for when it ends. CAG audited the scheme in Report 7 of 2026 (we could not open it).",
+   "recurring": false,
+   "example": "Keonjhar, Odisha: with the Odisha Millets Mission and DMF money, ragi laddoos were given as a morning snack to over 86,000 pre-school children in 3,257 anganwadis (reported 2022).",
+   "sources": [
+    {
+     "title": "District Mineral Foundation (DMF) (Lok Sabha reply)",
+     "publisher": "Press Information Bureau, Ministry of Mines",
+     "year": 2025,
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2099731",
+     "type": "government"
+    },
+    {
+     "title": "Factsheet: Pradhan Mantri Khanij Kshetra Kalyan Yojana (PMKKKY)",
+     "publisher": "Press Information Bureau",
+     "year": 2026,
+     "url": "https://pib.gov.in/FactsheetDetails.aspx?Id=151020",
+     "type": "government"
+    },
+    {
+     "title": "Factsheet: Pradhan Mantri Khanij Kshetra Kalyan Yojana (PMKKKY): funding rules",
+     "publisher": "Press Information Bureau",
+     "year": 2026,
+     "url": "https://pib.gov.in/FactsheetDetails.aspx?Id=151020",
+     "type": "government"
+    },
+    {
+     "title": "In photos: Millet laddoos help fight malnutrition in rural Odisha",
+     "publisher": "Down To Earth",
+     "year": 2022,
+     "url": "https://www.downtoearth.org.in/health/in-photos-millet-laddoos-help-fight-malnutrition-in-rural-odisha-81603",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "id": "csr",
+   "name": "Company CSR money",
+   "what": "Larger companies must spend at least 2% of their average profit on social causes listed in the law. They choose the projects, but often partner with state programmes.",
+   "size_cr": 34909,
+   "size_text": "₹34,909 crore spent by companies in 2023-24 (actual, from company filings); ₹1,44,159 crore over the five years 2019-20 to 2023-24. Education got ₹12,135 crore and health ₹7,151 crore in 2023-24.",
+   "size_kind": "actual",
+   "year": "2023-24",
+   "pays_for": "Anything in Schedule VII: schools, health, nutrition, water, sanitation, women, skills, environment and more. Best for buildings, equipment and pilots.",
+   "catch": "The state cannot order it; companies decide where and how much, and most give one-off grants. Money is concentrated where big companies are. Use it for one-time assets or to match a state fund, not for salaries or long-term running costs.",
+   "recurring": false,
+   "example": "Odisha's Mo School: ₹36.24 crore from CSR, plus a 2-for-1 state matching grant on alumni and CSR money, got school proposals worth ₹128.32 crore approved (2022).",
+   "sources": [
+    {
+     "title": "Annual filings by companies on development CSR expenditure totals over 1,44,159 crores in last five FYs (2019-20 to 2023-24)",
+     "publisher": "Press Information Bureau, Ministry of Corporate Affairs",
+     "year": 2026,
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226018",
+     "type": "government"
+    },
+    {
+     "title": "Welfare Schemes under CSR for Tribals (Rajya Sabha reply, with sector-wise CSR spending)",
+     "publisher": "Press Information Bureau, Ministry of Tribal Affairs",
+     "year": 2026,
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2244948",
+     "type": "government"
+    },
+    {
+     "title": "Alumni & Mo School Volunteers To Strengthen School Development Programme In Odisha",
+     "publisher": "OdishaBytes",
+     "year": 2022,
+     "url": "https://odishabytes.com/alumni-mo-school-volunteers-to-strengthen-school-development-programme-in-odisha/",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "id": "welfare-cess",
+   "name": "Construction workers' welfare cess",
+   "what": "A cess on building costs goes to each state's Building and Other Construction Workers' Welfare Board. It is meant for registered construction workers and their families.",
+   "size_cr": 38209,
+   "size_text": "₹38,209 crore unspent (44% of ₹87,478 crore collected; ₹49,269 crore spent), as of November 2022, as told to Parliament. We found no newer national figure.",
+   "size_kind": "unspent balance",
+   "year": "as of Nov 2022",
+   "pays_for": "Welfare of registered construction workers and their families, as each state board decides (for example pensions, accident and maternity help, children's education).",
+   "catch": "Only for registered building workers, through the welfare board, not for the general public. Many boards spend very little: in Delhi, CAG found welfare spending was only 9.53-11.33% of receipts. Registration drives are needed before money can flow.",
+   "recurring": true,
+   "example": "Karnataka spent only 11% of its collection before the pandemic but more than half afterwards (2023 report); a state idea that serves construction workers' families (creches, scholarships, health checks) can draw on this pool.",
+   "sources": [
+    {
+     "title": "Construction workers: ₹38,000 crore cess funds for welfare unused",
+     "publisher": "Business Standard",
+     "year": 2023,
+     "url": "https://www.business-standard.com/india-news/welfare-boards-coffers-remain-full-construction-workers-woes-continues-123040301104_1.html",
+     "type": "news"
+    },
+    {
+     "title": "Construction workers: ₹38,000 crore cess funds for welfare unused (Karnataka)",
+     "publisher": "Business Standard",
+     "year": 2023,
+     "url": "https://www.business-standard.com/india-news/welfare-boards-coffers-remain-full-construction-workers-woes-continues-123040301104_1.html",
+     "type": "news"
+    },
+    {
+     "title": "Press release: CAG's audit report on 'Welfare of Building and Other Construction Workers' of NCT of Delhi (Report No. 2 of 2025)",
+     "publisher": "Comptroller and Auditor General of India",
+     "year": 2025,
+     "url": "https://cag.gov.in/uploads/PressRelease/PR-Press-brief-Report-2-of-2025-English-068918b81434e28-30498826.pdf",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "id": "campa",
+   "name": "CAMPA forest fund",
+   "what": "Companies that divert forest land for projects pay compensation into the CAMPA fund. Each state's share sits in its Public Account and is spent through yearly plans approved by the National CAMPA.",
+   "size_cr": 47856,
+   "size_text": "₹47,856 crore transferred to state CAMPAs in 2019-20 (one-time bulk transfer), then ₹622 crore in 2020-21 and ₹2,847 crore in 2021-22 (actual). Under the Nagar Van Yojana, ₹571.50 crore has been released for 652 urban forests (2026).",
+   "size_kind": "actual",
+   "year": "2019-20 to 2021-22; Nagar Van to 2026",
+   "pays_for": "Planting and protecting forests, wildlife habitats, soil and water conservation in forests, and city forests (Nagar Van).",
+   "catch": "Only for forest and green-cover work, through the forest department and an approved annual plan; not for general welfare or salaries of other departments.",
+   "recurring": false,
+   "example": "Nagar Van Yojana: 652 city forests and gardens developed with ₹571.50 crore released (2026).",
+   "sources": [
+    {
+     "title": "CAMPA funds utilized for compensating the loss of forest land and ecosystem services (Lok Sabha reply)",
+     "publisher": "Press Information Bureau, Ministry of Environment, Forest and Climate Change",
+     "year": 2023,
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1906384",
+     "type": "government"
+    },
+    {
+     "title": "7th Meeting of Governing Body of National CAMPA",
+     "publisher": "Press Information Bureau, Ministry of Environment, Forest and Climate Change",
+     "year": 2026,
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2283233",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "id": "nirbhaya-fund",
+   "name": "Nirbhaya Fund (women's safety)",
+   "what": "A central fund for projects that make women safer. Ministries and states propose projects, and an Empowered Committee of officers appraises and recommends them.",
+   "size_cr": 7713,
+   "size_text": "₹7,712.85 crore allocated up to 2024-25 (cumulative); ₹5,846.08 crore (about 76%) released and used. Safe City projects have ₹125 crore in 2026-27 (budget estimate).",
+   "size_kind": "allocation",
+   "year": "cumulative to 2024-25",
+   "pays_for": "Women Help Desks in police stations, One Stop Centres, Safe City projects, cyber forensic labs, the 112 emergency system and the 181 women helpline, fast-track special courts.",
+   "catch": "Project-by-project approval, and projects are 'demand driven' with staggered timelines; about a quarter of the money allocated was still unused in March 2025. Running costs after the project ends usually fall on the state.",
+   "recurring": false,
+   "example": "14,658 Women Help Desks set up in police stations, 13,743 of them led by women officers (2025).",
+   "sources": [
+    {
+     "title": "Government Implements Schemes under Nirbhaya Fund to Enhance Women's Safety and Security, utilizes nearly 76% of Nirbhaya Fund",
+     "publisher": "Press Information Bureau, Ministry of Women and Child Development",
+     "year": 2025,
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2110881",
+     "type": "government"
+    },
+    {
+     "title": "Government implements schemes under Nirbhaya Fund (appraisal)",
+     "publisher": "Press Information Bureau, Ministry of Women and Child Development",
+     "year": 2025,
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2110881",
+     "type": "government"
+    },
+    {
+     "title": "Government implements schemes under Nirbhaya Fund (Women Help Desks)",
+     "publisher": "Press Information Bureau, Ministry of Women and Child Development",
+     "year": 2025,
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2110881",
+     "type": "government"
+    },
+    {
+     "title": "Expenditure Profile 2026-27, Statement 4A: Centrally Sponsored Schemes",
+     "publisher": "Ministry of Finance, Union Budget 2026-27",
+     "year": 2026,
+     "url": "https://www.indiabudget.gov.in/doc/eb/stat4a.pdf",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "id": "capex-loans",
+   "name": "50-year interest-free capex loans",
+   "what": "Under SASCI the Centre lends states money for building assets, interest-free, to be repaid after 50 years. These loans are allowed over and above the state's normal borrowing limit.",
+   "size_cr": 185000,
+   "size_text": "₹1,85,000 crore for states in 2026-27 (budget estimate), up from ₹1,44,000 crore (revised) in 2025-26; in 2024-25, ₹1,49,484 crore (99.7% of the allocation) was actually given out. States plan to fund ₹1,44,900 crore of their 2026-27 capital spending this way.",
+   "size_kind": "allocation",
+   "year": "2026-27",
+   "pays_for": "Capital assets only: buildings, roads, water and power works, equipment. Part of the money is untied and part is tied to reforms the Centre sets each year.",
+   "catch": "It is still a loan and still counts in the deficit (states' deficit is 3.2% of GDP with it, 2.9% without). It cannot pay salaries or running costs, and the tied part needs reforms first. It does not add a new tax or interest bill, so it is the cheapest borrowing a state has.",
+   "recurring": false,
+   "example": "In 2024-25 nearly the whole ₹1.5 lakh crore was used and most states met the reform conditions for the tied part (RBI).",
+   "sources": [
+    {
+     "title": "Expenditure Profile 2026-27, Statement 18: Total transfer of resources to States and UTs with legislature",
+     "publisher": "Ministry of Finance, Union Budget 2026-27",
+     "year": 2026,
+     "url": "https://www.indiabudget.gov.in/doc/eb/stat18.pdf",
+     "type": "government"
+    },
+    {
+     "title": "State Finances: A Study of Budgets of 2025-26, Chapter II (SASCI)",
+     "publisher": "Reserve Bank of India",
+     "year": 2026,
+     "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23692",
+     "type": "report"
+    },
+    {
+     "title": "State of State Finances 2026-27, Table 1 (capital expenditure funded by SASCI loans)",
+     "publisher": "PRS Legislative Research",
+     "year": 2026,
+     "url": "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf",
+     "type": "report"
+    },
+    {
+     "title": "State of State Finances 2026-27 (fiscal deficit)",
+     "publisher": "PRS Legislative Research",
+     "year": 2026,
+     "url": "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf",
+     "type": "report"
+    }
+   ]
+  },
+  {
+   "id": "own-revenue",
+   "name": "Collecting more of the state's own dues",
+   "what": "States and cities can raise more without new taxes by collecting existing taxes properly: property tax, stamp duty, mining royalties and auctions. In India these are well below what similar countries collect.",
+   "size_cr": 32450,
+   "size_text": "Property tax of 232 big city corporations: ₹32,450 crore (2023-24 budget estimate). All their revenue (own taxes, fees and transfers) is only 0.6% of GDP (2023-24); property tax is less than 0.5% of GDP, 'much lower' than in OECD countries (RBI). States' stamp duty rose from 0.66% to 0.79% of GDP (2018-19 to 2025-26).",
+   "size_kind": "allocation",
+   "year": "2023-24 (property tax); 2025-26 (stamp duty)",
+   "pays_for": "Anything; own revenue is untied money and is the most reliable source for recurring costs.",
+   "catch": "Slow to build and needs good records (GIS maps, updated valuations). A 2026 change to the mining law bars states from new mining levies of their own; states had budgeted ₹26,683 crore from such levies in 2026-27.",
+   "recurring": true,
+   "example": "Cities such as Nagpur, Greater Hyderabad, Jhansi and Meerut are using GIS mapping to find properties missing from the tax register (RBI 2024).",
+   "sources": [
+    {
+     "title": "Report on Municipal Finances (2024), Chapter II: property tax",
+     "publisher": "Reserve Bank of India",
+     "year": 2024,
+     "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=22741",
+     "type": "report"
+    },
+    {
+     "title": "Report on Municipal Finances (2024), Chapter II: Fiscal Position of Municipal Corporations",
+     "publisher": "Reserve Bank of India",
+     "year": 2024,
+     "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=22741",
+     "type": "report"
+    },
+    {
+     "title": "Report on Municipal Finances (2024), Chapter III: Own Sources of Revenue Generation in Municipal Corporations",
+     "publisher": "Reserve Bank of India",
+     "year": 2024,
+     "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=22742",
+     "type": "report"
+    },
+    {
+     "title": "Report on Municipal Finances (2022), Chapter II",
+     "publisher": "Reserve Bank of India",
+     "year": 2022,
+     "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=21361",
+     "type": "report"
+    },
+    {
+     "title": "State of State Finances 2026-27 (stamp duty and mining levies)",
+     "publisher": "PRS Legislative Research",
+     "year": 2026,
+     "url": "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf",
+     "type": "report"
+    }
+   ]
+  },
+  {
+   "id": "user-fees",
+   "name": "Fair user fees",
+   "what": "Small, regular charges for a service people can see, such as door-to-door garbage collection, water or parking. Fees and user charges already make up about a third of big cities' own income.",
+   "size_cr": null,
+   "size_text": "Fees and user charges were 35.2% of city corporations' own revenue in 2020-23. Indore collected ₹27 crore in garbage user fees in 2017-18 against running costs of about ₹155 crore.",
+   "size_kind": "actual",
+   "year": "2020-23; Indore 2017-18",
+   "pays_for": "Running costs of the service the fee is for: garbage collection, water supply, parking, bus services.",
+   "catch": "Usually covers only part of the cost. People pay only when the service is visibly good, and the poor need exemptions or lower rates. Politically hard to start or raise.",
+   "recurring": true,
+   "example": "Indore: households pay ₹60-150 a month for garbage collection depending on how much they produce; the rest of the cost comes from property tax.",
+   "sources": [
+    {
+     "title": "Report on Municipal Finances (2024), Chapter III: Own Sources of Revenue Generation in Municipal Corporations",
+     "publisher": "Reserve Bank of India",
+     "year": 2024,
+     "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=22742",
+     "type": "report"
+    },
+    {
+     "title": "How Indore became India's cleanest city with 100% waste segregation and management",
+     "publisher": "Scroll.in",
+     "year": 2019,
+     "url": "https://scroll.in/article/939210/scroll_in",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "id": "savings",
+   "name": "Savings from doing things better",
+   "what": "Some ideas pay for themselves by cutting waste: removing fake beneficiaries, buying medicines in bulk, or replacing costly grid power with cheap solar. The money saved can fund the new idea.",
+   "size_cr": null,
+   "size_text": "Government claim: ₹5,14,202 crore 'estimated gains' from direct benefit transfer, cumulative (DBT Bharat portal, 2026). Bulk buying of cancer medicines saved 23% to 99% (median 82%). Maharashtra's new solar feeders buy farm power at about ₹3.05 a unit (2024), against a 2020 average supply cost of ₹6.83 a unit.",
+   "size_kind": "estimate",
+   "year": "various (claims and studies)",
+   "pays_for": "Whatever the saving is moved to, once the saving is real and shows up in the budget.",
+   "catch": "Savings claims are often estimates by the department itself. A saving must be booked in the budget (a lower subsidy line) before it can be spent again. Some savings come only after an up-front cost.",
+   "recurring": true,
+   "example": "Maharashtra's Mukhyamantri Saur Krishi Vahini Yojana 2.0 buys solar power for farm feeders at about ₹3.05 a unit; ADB material claims it can cut power subsidy by about ₹10,000 crore (a projection, not an audited figure).",
+   "sources": [
+    {
+     "title": "DBT Bharat portal (home page dashboard)",
+     "publisher": "Direct Benefit Transfer Mission, Cabinet Secretariat",
+     "year": 2026,
+     "url": "https://dbtbharat.gov.in/",
+     "type": "data"
+    },
+    {
+     "title": "A National Cancer Grid pooled procurement initiative, India",
+     "publisher": "Bulletin of the World Health Organization",
+     "year": 2023,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10452934/",
+     "type": "study"
+    },
+    {
+     "title": "A Quick Assessment of the Mukhyamantri Saur Krishi Vahini Yojana (MSKVY) in Maharashtra",
+     "publisher": "Institute of Rural Management Anand for IWMI",
+     "year": 2023,
+     "url": "https://weadapt.org/wp-content/uploads/2024/06/A-Quick-Assessment-of-the-Mukhyamantri-Saur-Krishi-Vahini-Yojana-MSKVY-in-Maharashtra-IRMA-1.pdf",
+     "type": "study"
+    },
+    {
+     "title": "Maharashtra Power Distribution Enhancement Program: facilitating agriculture solarization (MSKVY 2.0 presentation)",
+     "publisher": "Asian Development Bank event material",
+     "year": 2024,
+     "url": "https://events.development.asia/sites/default/files/materials/2024/12/202412-maharashtra-power-distribution-enhancement-program-facilitating-agriculture-solarization.pdf",
+     "type": "report"
+    }
+   ]
+  },
+  {
+   "id": "reallocation",
+   "name": "Moving money from weaker spending",
+   "what": "Shift money from schemes that are poorly targeted or not working into ones with proof. This is the hardest route politically, but it adds nothing to the deficit.",
+   "size_cr": 400000,
+   "size_text": "States plan to spend about ₹4 lakh crore (about 1% of GDP) on unconditional cash transfers in 2026-27 (budget). States also underspend their budgets by about 9% each year on average (2021-22 to 2024-25), so some allocated money is never used.",
+   "size_kind": "estimate",
+   "year": "2026-27",
+   "pays_for": "Anything in the state budget.",
+   "catch": "Every scheme has beneficiaries who will object. Needs checks of who is eligible, clear exclusion rules and end dates. Cutting a scheme people rely on can do harm; start with duplicates and ineligible names.",
+   "recurring": true,
+   "example": "Maharashtra (April 2025) cut Ladki Bahin payments from ₹1,500 to ₹500 a month for women already getting ₹1,000 from another state scheme. In Andhra Pradesh a field check found 9% of pension beneficiaries ineligible and 0.6% dead.",
+   "sources": [
+    {
+     "title": "State of State Finances 2026-27 (unconditional cash transfers)",
+     "publisher": "PRS Legislative Research",
+     "year": 2026,
+     "url": "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf",
+     "type": "report"
+    },
+    {
+     "title": "State of State Finances 2026-27 (budget accuracy)",
+     "publisher": "PRS Legislative Research",
+     "year": 2026,
+     "url": "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf",
+     "type": "report"
+    },
+    {
+     "title": "State of State Finances 2025 (Maharashtra Ladki Bahin change)",
+     "publisher": "PRS Legislative Research",
+     "year": 2025,
+     "url": "https://prsindia.org/files/budget/budget_state_finance_report/2025/SOSF_2025.pdf",
+     "type": "report"
+    },
+    {
+     "title": "Report of the Sixteenth Finance Commission, Volume I, para 14.34",
+     "publisher": "Sixteenth Finance Commission",
+     "year": 2026,
+     "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "id": "bonds-ppp",
+   "name": "City bonds and private partners (PPP)",
+   "what": "Cities can raise money by selling bonds to investors, or let a private company build and run a facility and recover its money from users. Both need a project that earns or saves money.",
+   "size_cr": 4204,
+   "size_text": "Only ₹4,204 crore of city bonds were outstanding on 31 March 2024 (0.01% of GDP). Budget 2026-27 offers ₹100 crore to a city that issues a single bond above ₹1,000 crore; AMRUT keeps rewarding issues up to ₹200 crore.",
+   "size_kind": "actual",
+   "year": "31 Mar 2024; incentive 2026-27",
+   "pays_for": "Revenue-earning assets: waste-to-energy and bio-CNG plants, water and sewage works, bus depots, parking, markets.",
+   "catch": "A bond is borrowing and must be repaid with interest; it needs audited accounts and a credit rating. PPP needs a project that earns money; badly written contracts can leave hidden liabilities. Not suitable for pure welfare.",
+   "recurring": false,
+   "example": "Indore's ₹150 crore bio-CNG plant was built entirely by a private partner; the city put in no capital and earns a premium of ₹2.52 crore a year.",
+   "sources": [
+    {
+     "title": "Report on Municipal Finances (2024), Chapter II: Fiscal Position of Municipal Corporations",
+     "publisher": "Reserve Bank of India",
+     "year": 2024,
+     "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=22741",
+     "type": "report"
+    },
+    {
+     "title": "Budget 2026-2027: Speech of the Finance Minister",
+     "publisher": "Ministry of Finance",
+     "year": 2026,
+     "url": "https://www.indiabudget.gov.in/doc/budget_speech.pdf",
+     "type": "government"
+    },
+    {
+     "title": "Gobardhan Bio-CNG Plant, Indore (best practice)",
+     "publisher": "PPP in India portal, Department of Economic Affairs",
+     "year": 2024,
+     "url": "https://www.pppinindia.gov.in/bestpractices/best-practice-detail/gobardhan-bio-cng-plant",
+     "type": "government"
+    },
+    {
+     "title": "Cabinet approves AMRUT 2.0 till 2025-26",
+     "publisher": "Press Information Bureau, Ministry of Housing and Urban Affairs",
+     "year": 2021,
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1763351",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "id": "external-aid",
+   "name": "World Bank, ADB and other aid",
+   "what": "Lenders such as the World Bank, ADB, AIIB and JICA fund large state programmes, routed through the Centre. Most of it is a loan; a small part is grant.",
+   "size_cr": 63498,
+   "size_text": "₹63,498 crore passed to states for externally aided projects in 2026-27 (budget estimate): ₹47,753 crore as loans and ₹15,745 crore as grants.",
+   "size_kind": "allocation",
+   "year": "2026-27",
+   "pays_for": "Big multi-year reforms and assets: health systems, schools, roads, waste management, disability rights programmes.",
+   "catch": "Mostly borrowing, counted in the state's debt; needs Central approval and years of preparation; spending is often slow. Best for reforms that also bring technical help.",
+   "recurring": false,
+   "example": "Gujarat's SRESTHA-G health reform, a $350 million World Bank loan: ₹899.53 crore budgeted for 2026-27, but only 26.37% of the loan used by March 2025.",
+   "sources": [
+    {
+     "title": "Expenditure Profile 2026-27, Statement 18: Transfers to States (externally aided projects)",
+     "publisher": "Ministry of Finance, Union Budget 2026-27",
+     "year": 2026,
+     "url": "https://www.indiabudget.gov.in/doc/eb/stat18.pdf",
+     "type": "government"
+    },
+    {
+     "title": "Expenditure Profile 2026-27, Statement 19, Part II(ii): Major externally aided projects, State sector",
+     "publisher": "Ministry of Finance, Union Budget 2026-27",
+     "year": 2026,
+     "url": "https://www.indiabudget.gov.in/doc/eb/stat19.pdf",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "id": "carbon-finance",
+   "name": "Carbon credits",
+   "what": "Projects that cut greenhouse gases can earn carbon credits and sell them. India notified its own Carbon Credit Trading Scheme with targets for seven heavy industries and an offset route for projects.",
+   "size_cr": 9,
+   "size_text": "Small: Indore city earned about ₹9 crore in the first two years of carbon-credit trading from its bio-CNG plant. No national figure for states yet.",
+   "size_kind": "actual",
+   "year": "first two years of the Indore plant",
+   "pays_for": "A small top-up for projects that cut emissions: waste-to-energy, solar, forests, efficient pumps.",
+   "catch": "Uncertain and small; prices go up and down, verification costs money, and India's offset market is just starting. Never plan a programme's running cost on it.",
+   "recurring": false,
+   "example": "Indore's bio-CNG plant: about ₹9 crore for the city from carbon credits in two years.",
+   "sources": [
+    {
+     "title": "Carbon Credit Trading Scheme (Parliament reply)",
+     "publisher": "Press Information Bureau, Ministry of Power",
+     "year": 2026,
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2223703",
+     "type": "government"
+    },
+    {
+     "title": "Gobardhan Bio-CNG Plant, Indore (best practice)",
+     "publisher": "PPP in India portal, Department of Economic Affairs",
+     "year": 2024,
+     "url": "https://www.pppinindia.gov.in/bestpractices/best-practice-detail/gobardhan-bio-cng-plant",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "id": "mla-funds",
+   "name": "MP and MLA local area funds",
+   "what": "Each MP (and in most states each MLA) can recommend local works up to a fixed amount each year. Money is spent through the district administration.",
+   "size_cr": 3952,
+   "size_text": "MPLADS: ₹3,952 crore in 2026-27 (budget estimate); ₹2,602 crore actually spent in 2024-25. MLA funds are set by each state and are not added up nationally.",
+   "size_kind": "allocation",
+   "year": "2026-27",
+   "pays_for": "Durable community assets chosen locally, such as school rooms, water points, health and library buildings.",
+   "catch": "Each legislator chooses; the money is small and scattered. Only for assets, not running costs.",
+   "recurring": false,
+   "example": "Kerala gave ₹5 crore to one school in each assembly seat to make it a centre of excellence and asked the school to raise another ₹5 crore from MP and MLA funds.",
+   "sources": [
+    {
+     "title": "Expenditure Profile 2026-27, Statement 4B: MPLADS",
+     "publisher": "Ministry of Finance, Union Budget 2026-27",
+     "year": 2026,
+     "url": "https://www.indiabudget.gov.in/doc/eb/stat4b.pdf",
+     "type": "government"
+    },
+    {
+     "title": "Revised Guidelines on MPLADS, 2023 released",
+     "publisher": "Press Information Bureau, Ministry of Statistics and Programme Implementation",
+     "year": 2023,
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1901474",
+     "type": "government"
+    },
+    {
+     "title": "Education reform: Kerala's public schools see rise in student enrolments for first time in 25 years",
+     "publisher": "Scroll.in",
+     "year": 2018,
+     "url": "https://scroll.in/article/884082/scroll_in",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "id": "state-budget",
+   "name": "The state's own budget",
+   "what": "The normal way: a line in the state budget, paid from taxes and central tax shares. It is the only route that reliably pays recurring costs such as staff and stipends year after year.",
+   "size_cr": 6878780,
+   "size_text": "States together plan to spend ₹68,78,780 crore in 2026-27 (budget estimate), 62% more than the Centre. But 52% of their revenue receipts already go on interest, salaries and pensions.",
+   "size_kind": "allocation",
+   "year": "2026-27",
+   "pays_for": "Anything, including salaries and recurring benefits.",
+   "catch": "Little room: the deficit is 3.2% of GDP and nine states are above the 3% limit even without SASCI loans. A new recurring cost must be matched by a saving or new income, or it adds to debt.",
+   "recurring": true,
+   "example": "When a scheme's central share ends or is capped, the state budget carries the rest: under VB-G RAM G states pay 40% and any cost above the central allocation, about six times what they paid under MGNREGA.",
+   "sources": [
+    {
+     "title": "State of State Finances 2026-27 (total spending)",
+     "publisher": "PRS Legislative Research",
+     "year": 2026,
+     "url": "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf",
+     "type": "report"
+    },
+    {
+     "title": "State of State Finances 2026-27",
+     "publisher": "PRS Legislative Research",
+     "year": 2026,
+     "url": "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf",
+     "type": "report"
+    },
+    {
+     "title": "State of State Finances 2026-27 (fiscal deficit)",
+     "publisher": "PRS Legislative Research",
+     "year": 2026,
+     "url": "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf",
+     "type": "report"
+    },
+    {
+     "title": "State of State Finances 2026-27 (VB-G RAM G)",
+     "publisher": "PRS Legislative Research",
+     "year": 2026,
+     "url": "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf",
+     "type": "report"
+    }
+   ]
+  }
+ ],
+ "central_schemes": [
+  {
+   "name": "National Health Mission (flexible pool for RCH and health systems, NHP and NUHM)",
+   "short": "NHM",
+   "ministry": "Health and Family Welfare",
+   "be_2026_27_cr": 31820,
+   "share": "60:40 (90:10 NE and Himalayan states)",
+   "pays_for": "Primary health care: health workers including ASHAs, sub-centres and PHCs, mother and child health, disease programmes; states ask through a yearly plan. A separate ₹7,350 crore line for infrastructure maintenance exists.",
+   "share_source": {
+    "title": "Budget Briefs: National Health Mission (NHM), GoI 2017-18",
+    "publisher": "Accountability Initiative, Centre for Policy Research",
+    "year": 2018,
+    "url": "https://accountabilityindia.in/sites/default/files/pdf_files/National%20Health%20Mission.pdf",
+    "type": "report",
+    "quote": "For FY 2017-18, the funding pattern between GoI and the states is in the ratio of 60:40 for all states except the Northeastern and three Himalayan states which is 90:10."
+   },
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4A: Centrally Sponsored Schemes",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4a.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "name": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana",
+   "short": "PM-JAY",
+   "ministry": "Health and Family Welfare",
+   "be_2026_27_cr": 9500,
+   "share": "60:40 (90:10 NE states, HP, Uttarakhand, J&K; 100% central in UTs without legislature)",
+   "pays_for": "Cashless hospital treatment for eligible families in empanelled hospitals; states may add their own cover on the same system at their own cost.",
+   "share_source": {
+    "title": "Amalgamation of Ayushman Bharat Yojana with State Health Schemes",
+    "publisher": "Press Information Bureau, Ministry of Health and Family Welfare",
+    "year": 2021,
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1694437",
+    "type": "government",
+    "quote": "States/UTs implementing AB-PMJAY have the flexibility to run their own Health Protection Schemes in alliance with AB-PMJAY at their own cost. Under this arrangement, the States/UTs may use Health Benefit Packages, common IT platform and empaneled hospital network of PMJAY."
+   },
+   "source": {
+    "title": "PIB Backgrounder: Progressing Towards Universal Health Coverage (AB PM-JAY)",
+    "publisher": "Press Information Bureau",
+    "year": 2026,
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2313393",
+    "type": "government"
+   }
+  },
+  {
+   "name": "Samagra Shiksha",
+   "short": "Samagra Shiksha",
+   "ministry": "Education (School Education and Literacy)",
+   "be_2026_27_cr": 42100,
+   "share": "60:40 (90:10 NE and Himalayan states)",
+   "pays_for": "Running and improving government schools: classrooms, teachers, uniforms and books, children with special needs, vocational and digital learning.",
+   "share_source": {
+    "title": "Demand for Grants 2026-27 Analysis: Education",
+    "publisher": "PRS Legislative Research",
+    "year": 2026,
+    "url": "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Education.pdf",
+    "type": "report",
+    "quote": "The centre and states share funds in the ratio of 60:40 in most states, and 90:10 in Himalayan and north-eastern states. In 2026-27, ₹42,100 crore has been allocated to the scheme (30% of the Ministry's budget)."
+   },
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4A: Centrally Sponsored Schemes",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4a.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "name": "PM POSHAN (school meals)",
+   "short": "PM POSHAN",
+   "ministry": "Education (School Education and Literacy)",
+   "be_2026_27_cr": 12750,
+   "share": "60:40 for cooking costs and cooks' pay; Centre pays all food grains and some other items (90:10 NE and Himalayan states)",
+   "pays_for": "Hot cooked midday meals in government and aided schools; cooks' honorarium; kitchens.",
+   "share_source": {
+    "title": "Budget Briefs: Pradhan Mantri Poshan Shakti Nirman (PM POSHAN), GoI 2023-24",
+    "publisher": "Accountability Initiative, Centre for Policy Research",
+    "year": 2023,
+    "url": "https://cprindia.org/wp-content/uploads/2023/02/Pradhan-Mantri-Poshan-Shakti-Nirman-2023-24.pdf",
+    "type": "report",
+    "quote": "Funds are shared between GoI and the state governments in a 60:40 ratio for cooking costs and honorarium for Cooks-cum-Helpers (CCH). For other recurring components, GoI bears the entire cost. For Himalayan and North Eastern Region (NER) states, the sharing ratio is 90:10."
+   },
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4A: Centrally Sponsored Schemes",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4a.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "name": "Saksham Anganwadi and Poshan 2.0",
+   "short": "Poshan 2.0",
+   "ministry": "Women and Child Development",
+   "be_2026_27_cr": 23100,
+   "share": "Food 50:50; other parts 60:40; salaries 25:75 (90:10 NE and Himalayan states)",
+   "pays_for": "Anganwadi meals and take-home rations for young children, pregnant and nursing women; anganwadi workers' honorarium; upgrading centres.",
+   "share_source": {
+    "title": "Budget Briefs: Mission Saksham Anganwadi and Poshan 2.0, GoI 2023-24",
+    "publisher": "Accountability Initiative, Centre for Policy Research",
+    "year": 2023,
+    "url": "https://cprindia.org/wp-content/uploads/2023/02/Mission-Saksham-Anganwadi-and-Poshan-2.0-2023-24.pdf",
+    "type": "report",
+    "quote": "For the Supplementary Nutrition Programme (SNP), funds are shared equally between GoI and state governments. For other components, funds are shared in a 60:40 ratio, and salaries are shared in a 25:75 ratio. For Himalayan and North Eastern Region (NER) states, the ratio is 90:10."
+   },
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4A: Centrally Sponsored Schemes",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4a.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "name": "Mission Shakti (Sambal and Samarthya)",
+   "short": "Mission Shakti",
+   "ministry": "Women and Child Development",
+   "be_2026_27_cr": 3605,
+   "share": "One Stop Centres: 100% central for staff; other parts not verified (news reports say 60:40)",
+   "pays_for": "One Stop Centres for women facing violence, Women Helpline, Beti Bachao Beti Padhao, Nari Adalat, shelter homes, working women's hostels, creches, maternity benefit (PMMVY).",
+   "share_source": {
+    "title": "Over 10 lakh women assisted by 802 One Stop Centres operational across the country",
+    "publisher": "Press Information Bureau, Ministry of Women and Child Development",
+    "year": 2024,
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2083272",
+    "type": "government",
+    "quote": "As per the Mission Shakti guidelines, the Central Government provides 100% financial assistance to States/ UTs for appointment/hiring 13 manpower resources per OSC."
+   },
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4A: Centrally Sponsored Schemes",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4a.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "name": "Nirbhaya Fund",
+   "short": "Nirbhaya Fund",
+   "ministry": "Women and Child Development (nodal); projects in Home Affairs and others",
+   "be_2026_27_cr": null,
+   "share": "Varies by project (not verified)",
+   "pays_for": "Women's safety projects: Women Help Desks, One Stop Centres, Safe City projects, forensic and cyber labs. ₹7,712.85 crore allocated to 2024-25 in total; Safe City has ₹125 crore in 2026-27.",
+   "source": {
+    "title": "Government Implements Schemes under Nirbhaya Fund to Enhance Women's Safety and Security, utilizes nearly 76% of Nirbhaya Fund",
+    "publisher": "Press Information Bureau, Ministry of Women and Child Development",
+    "year": 2025,
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2110881",
+    "type": "government"
+   }
+  },
+  {
+   "name": "Swachh Bharat Mission (Gramin)",
+   "short": "SBM-G",
+   "ministry": "Jal Shakti (Drinking Water and Sanitation)",
+   "be_2026_27_cr": 7192,
+   "share": "60:40 (90:10 NE states, HP, Uttarakhand, J&K; 100% other UTs)",
+   "pays_for": "Village toilets and keeping villages open-defecation-free; solid and liquid waste management (ODF Plus).",
+   "share_source": {
+    "title": "Parliament question: Objectives achieved under Swachh Bharat Mission",
+    "publisher": "Press Information Bureau, Ministry of Jal Shakti",
+    "year": 2025,
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2114291",
+    "type": "government",
+    "quote": "Fund sharing under SBM(G) between the Centre and the States is in the ratio of 60:40 for all components for the normal States; 90:10 in case of 8 North Eastern States (including Sikkim) and Himachal Pradesh, Uttarakhand and UT of Jammu & Kashmir."
+   },
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4A: Centrally Sponsored Schemes",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4a.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "name": "Swachh Bharat Mission (Urban) 2.0",
+   "short": "SBM-U 2.0",
+   "ministry": "Housing and Urban Affairs",
+   "be_2026_27_cr": 2500,
+   "share": "Varies by city size: million-plus 25:75, 1-10 lakh 33:67, under 1 lakh 50:50 (Centre:State); UTs with legislature 80:20",
+   "pays_for": "City waste collection and processing, clearing old dumpsites, toilets, used-water management.",
+   "share_source": {
+    "title": "Cabinet approves continuation of Swachh Bharat Mission (Urban) till 2025-26",
+    "publisher": "Press Information Bureau, Ministry of Housing and Urban Affairs",
+    "year": 2021,
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1763355",
+    "type": "government",
+    "quote": "Fund sharing pattern between Centre and States is as follows: Cities with million plus population: 25:75; Cities with population between 1-10 lakhs: 33:67; Cities with less than one lakh population: 50:50; Union territories without legislature: 100:0; Union territories with legislature: 80:20"
+   },
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4A: Centrally Sponsored Schemes",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4a.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "name": "AMRUT 2.0",
+   "short": "AMRUT 2.0",
+   "ministry": "Housing and Urban Affairs",
+   "be_2026_27_cr": 8000,
+   "share": "Varies by city size (not verified); Centre's share was ₹76,760 crore of the ₹2,77,000 crore plan for 2021-26",
+   "pays_for": "Tap water and sewerage in cities, reviving water bodies, green spaces; tied to property-tax and user-charge reforms; rewards for city bonds.",
+   "share_source": {
+    "title": "Cabinet approves AMRUT 2.0 till 2025-26",
+    "publisher": "Press Information Bureau, Ministry of Housing and Urban Affairs",
+    "year": 2021,
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1763351",
+    "type": "government",
+    "quote": "Total indicative outlay for AMRUT 2.0 is ₹2,77,000 crore including central share of ₹76,760 crore for five years from FY 2021-22 to FY 2025-26. ... mandating implementation of 10% of worth of projects in cities with population above ten lakh through Public Private Participation."
+   },
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4A: Centrally Sponsored Schemes",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4a.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "name": "Jal Jeevan Mission",
+   "short": "JJM",
+   "ministry": "Jal Shakti (Drinking Water and Sanitation)",
+   "be_2026_27_cr": 67670,
+   "share": "50:50 (90:10 NE and Himalayan states and UTs with legislature; 100% UTs without legislature)",
+   "pays_for": "Tap water connections to rural homes, village water schemes, water-quality testing.",
+   "share_source": {
+    "title": "Jal Jeevan Mission fund sharing (Lok Sabha reply)",
+    "publisher": "Press Information Bureau, Ministry of Jal Shakti",
+    "year": 2022,
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1807827",
+    "type": "government",
+    "quote": "Under JJM, the fund sharing pattern between Centre and States/ UTs is 100% for Union Territories without legislature, 90:10 for North Eastern & Himalayan States and UTs with legislature and 50:50 for rest of the States."
+   },
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4A: Centrally Sponsored Schemes",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4a.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "name": "Pradhan Mantri Krishi Sinchai Yojana",
+   "short": "PMKSY",
+   "ministry": "Jal Shakti (Water Resources) and Rural Development (Land Resources)",
+   "be_2026_27_cr": 9087,
+   "share": "Varies by component (not verified)",
+   "pays_for": "Irrigation projects and field channels (₹6,587 crore) and watershed development (₹2,500 crore).",
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4A: Centrally Sponsored Schemes",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4a.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "name": "PM Kisan Urja Suraksha evam Utthaan Mahabhiyan",
+   "short": "PM-KUSUM",
+   "ministry": "New and Renewable Energy",
+   "be_2026_27_cr": 5000,
+   "share": "Solar pumps: Centre 30% (50% NE/hill), state at least 30%, farmer the rest; feeder solarisation ₹1.05 crore per MW from the Centre (₹1.75 crore NE/hill)",
+   "pays_for": "Solar pumps for farmers, small solar plants on farm land, solarising farm feeders (cheaper daytime farm power).",
+   "share_source": {
+    "title": "PM-KUSUM Benefits Reach Over 21.77 Lakh Farmers Across the Country (Rajya Sabha reply)",
+    "publisher": "Press Information Bureau, Ministry of New and Renewable Energy",
+    "year": 2026,
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244667",
+    "type": "government",
+    "quote": "CFA of 30% of the benchmark cost ... In addition, the respective state/UT has to provide at least 30% financial support. Balance cost is to be contributed by beneficiary. ... For agriculture feeder solarization, CFA of ₹1.05 Crore per MW (1.75 Cr. per MW for NER/ Hilly/ Islands) is provided."
+   },
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4B: PM-KUSUM",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4b.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "name": "Revamped Distribution Sector Scheme (Reform Linked Distribution Scheme)",
+   "short": "RDSS",
+   "ministry": "Power",
+   "be_2026_27_cr": 18000,
+   "share": "Central grant; smart meters 15% of cost (22.5% special category), up to ₹900 per meter (₹1,350)",
+   "pays_for": "Smart prepaid meters, network upgrades and loss reduction for power distribution companies, tied to reform targets.",
+   "share_source": {
+    "title": "Demand for Grants 2026-27 Analysis: Power",
+    "publisher": "PRS Legislative Research",
+    "year": 2026,
+    "url": "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Power.pdf",
+    "type": "report",
+    "quote": "This grant is at the rate of 15% of the cost per smart meter (or 22.5% for special category states). The grant is subject to a maximum of ₹900 per smart meter (or ₹1,350 for special category states)."
+   },
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4B: RDSS",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4b.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "name": "PM-eBus Sewa",
+   "short": "PM-eBus Sewa",
+   "ministry": "Housing and Urban Affairs",
+   "be_2026_27_cr": 500,
+   "share": "Depots and power links: 60% central for states (90% for capitals of hill/NE states); operating support ₹24, ₹22, ₹20 per km by bus size",
+   "pays_for": "Electric city buses on a per-km support model, bus depots and charging links. A separate ₹12 crore payment-security fund is in 2026-27.",
+   "share_source": {
+    "title": "Implementation of e-buses scheme (Lok Sabha reply)",
+    "publisher": "Press Information Bureau, Ministry of Heavy Industries",
+    "year": 2024,
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2081560",
+    "type": "government",
+    "quote": "The total outlay under the scheme is ₹10,900 crores with ₹4,391 crores allocated for supporting deployment of 14,028 e-buses. ... For Civil Depot Infrastructure, 60% CA is provided to cities of States, 90% to capital cities of Hilly States/North-East States/UTs with legislature ... Operation support of ₹24, 22, 20 per km is provided for standard (12m), midi (9m) and mini (7m) buses respectively."
+   },
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4A: Centrally Sponsored Schemes",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4a.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "name": "PM E-DRIVE",
+   "short": "PM E-DRIVE",
+   "ministry": "Heavy Industries",
+   "be_2026_27_cr": 1500,
+   "share": "100% central (central sector scheme)",
+   "pays_for": "Purchase subsidies for electric vehicles and charging; ₹4,391 crore of the ₹10,900 crore total is for 14,028 e-buses for cities.",
+   "share_source": {
+    "title": "Implementation of e-buses scheme (Lok Sabha reply)",
+    "publisher": "Press Information Bureau, Ministry of Heavy Industries",
+    "year": 2024,
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2081560",
+    "type": "government",
+    "quote": "The total outlay under the scheme is ₹10,900 crores with ₹4,391 crores allocated for supporting deployment of 14,028 e-buses. ... For Civil Depot Infrastructure, 60% CA is provided to cities of States, 90% to capital cities of Hilly States/North-East States/UTs with legislature ... Operation support of ₹24, 22, 20 per km is provided for standard (12m), midi (9m) and mini (7m) buses respectively."
+   },
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4B: PM E-DRIVE",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4b.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "name": "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission",
+   "short": "DAY-NRLM",
+   "ministry": "Rural Development",
+   "be_2026_27_cr": 19200,
+   "share": "Centre and states jointly fund (exact ratio not verified)",
+   "pays_for": "Women's self-help groups: training, revolving and community funds, bank loans, livelihoods (Lakhpati Didi).",
+   "share_source": {
+    "title": "Backgrounder: Deendayal Antyodaya Yojana - National Rural Livelihood Mission",
+    "publisher": "Press Information Bureau",
+    "year": 2021,
+    "url": "https://static.pib.gov.in/WriteReadData/userfiles/file/DeendayalAntyodayaYojana-NationalRuralLivelihoodMissionMGPN.pdf",
+    "type": "government",
+    "quote": "It is a centrally sponsored scheme and the Central and State Governments jointly fund the projects."
+   },
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4A: Centrally Sponsored Schemes",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4a.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "name": "Deendayal Jan Aajeevika Yojana - Shehari (successor to DAY-NULM)",
+   "short": "DJAY-S",
+   "ministry": "Housing and Urban Affairs",
+   "be_2026_27_cr": 536.51,
+   "share": "Not verified",
+   "pays_for": "Livelihoods for the urban poor, focused on construction, transport, gig, domestic, waste and care workers (design as proposed in 2024).",
+   "share_source": {
+    "title": "Ministry of Housing and Urban Affairs: year-end document (December 2024)",
+    "publisher": "Press Information Bureau",
+    "year": 2024,
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/dec/doc20241210468601.pdf",
+    "type": "government",
+    "quote": "Based on the success of DAY-NULM, the Ministry of Housing and Urban Affairs (MoHUA) is proposing to launch a new scheme called 'Deendayal Jan Aajeevika Yojana' on Urban Poverty Alleviation"
+   },
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4A: Centrally Sponsored Schemes",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4a.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "name": "Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin)",
+   "short": "VB-G RAM G",
+   "ministry": "Rural Development",
+   "be_2026_27_cr": 95692.31,
+   "share": "60:40 (90:10 NE and Himalayan states); the state pays any spending above its allocation",
+   "pays_for": "125 days of guaranteed wage work for rural households from 1 July 2026, building village assets. A further ₹30,000 crore is for old MGNREGA dues in 2026-27.",
+   "share_source": {
+    "title": "Bill Summary: The Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission (Gramin): VB-G RAM G Bill, 2025",
+    "publisher": "PRS Legislative Research",
+    "year": 2025,
+    "url": "https://prsindia.org/files/bills_acts/bills_parliament/2025/Summary-Viksit_Bharat_GRamG_Bill_2025.pdf",
+    "type": "report",
+    "quote": "The fund-sharing pattern between the central government and state governments will be 60:40 for all states other than the North-eastern and the Himalayan states (90:10)."
+   },
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4A: Centrally Sponsored Schemes",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4a.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "name": "Rashtriya Krishi Vikas Yojana",
+   "short": "RKVY",
+   "ministry": "Agriculture and Farmers Welfare",
+   "be_2026_27_cr": 8550,
+   "share": "60:40 (90:10 NE and Himalayan states; 100% UTs)",
+   "pays_for": "Farm projects the state chooses: infrastructure, post-harvest, allied sectors such as dairy and fisheries.",
+   "share_source": {
+    "title": "Role of Agricultural Infrastructure (Parliament reply)",
+    "publisher": "Press Information Bureau, Ministry of Agriculture and Farmers Welfare",
+    "year": 2021,
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1783870",
+    "type": "government",
+    "quote": "RKVY: From 2015-16, the funding pattern of RKVY changed from 100:0 to 60:40 between Centre and States whereas 90:10 for the North Eastern and Himalayan States. For UTs, it remains 100% as Central share."
+   },
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4A: Centrally Sponsored Schemes",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4a.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "name": "National Mission on Natural Farming",
+   "short": "NMNF",
+   "ministry": "Agriculture and Farmers Welfare",
+   "be_2026_27_cr": 750,
+   "share": "60:40 (90:10 hilly and NE states)",
+   "pays_for": "Training, demonstration and support for farmers switching to natural farming.",
+   "share_source": {
+    "title": "Promotion of Natural Farming under National Mission on Natural Farming",
+    "publisher": "Press Information Bureau, Ministry of Agriculture and Farmers Welfare",
+    "year": 2025,
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2116215",
+    "type": "government",
+    "quote": "The scheme has a total outlay of ₹2481.00 crore (in Centre: State share - 90:10 for Hilly & North Eastern States and 60:40 for all other States)."
+   },
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4A: Centrally Sponsored Schemes",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4a.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "name": "PM Kisan Samman Nidhi (context only)",
+   "short": "PM-KISAN",
+   "ministry": "Agriculture and Farmers Welfare",
+   "be_2026_27_cr": 63500,
+   "share": "100% central (central sector scheme)",
+   "pays_for": "Direct income support to farmer families; states cannot redirect it, but it shows the scale of central cash transfers.",
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4B: Central Sector Schemes",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4b.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "name": "Pradhan Mantri Awas Yojana - Gramin",
+   "short": "PMAY-G",
+   "ministry": "Rural Development",
+   "be_2026_27_cr": 54916.7,
+   "share": "60:40 (90:10 NE and Himalayan states; 100% UTs without legislature)",
+   "pays_for": "Pucca houses for poor rural families: ₹1.20 lakh per house in plains, ₹1.30 lakh in hill states.",
+   "share_source": {
+    "title": "PIB Backgrounder: Sapno Ka Ghar: Realizing the Dream of Housing for All in Rural India",
+    "publisher": "Press Information Bureau",
+    "year": 2025,
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2170447",
+    "type": "government",
+    "quote": "Unit Assistance: ₹1.20 lakh in plain areas and ₹1.30 lakh in hilly states ... The ratio is 60:40 for plain areas and 90:10 for North Eastern and Himalayan states. For Union Territories without a legislature, the Centre provides 100% of the funding."
+   },
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4A: Centrally Sponsored Schemes",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4a.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "name": "Pradhan Mantri Awas Yojana - Urban 2.0",
+   "short": "PMAY-U 2.0",
+   "ministry": "Housing and Urban Affairs",
+   "be_2026_27_cr": 3000,
+   "share": "Central assistance ₹1.5 lakh per house under the build-your-own component (state share not verified)",
+   "pays_for": "Houses for poor urban families: own construction, partnership housing, rental housing, interest subsidy. The older PMAY-U has another ₹18,625 crore in 2026-27 to finish earlier houses.",
+   "share_source": {
+    "title": "Demand for Grants 2026-27 Analysis: Housing and Urban Affairs",
+    "publisher": "PRS Legislative Research",
+    "year": 2026,
+    "url": "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Housing.pdf",
+    "type": "report",
+    "quote": "Beneficiary-led Individual House Construction or Enhancement (BLC): Under this component, central assistance of ₹1.5 lakh is being provided to eligible families belonging to the EWS category."
+   },
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4A: Centrally Sponsored Schemes",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4a.pdf",
+    "type": "government"
+   }
+  }
+ ],
+ "fiscal_context": [
+  {
+   "id": "fiscal-deficit",
+   "label": "How much states borrow each year",
+   "value": "3.2% of GDP (2026-27 budget)",
+   "detail": "₹12,71,275 crore. Leaving out the Centre's 50-year loans it is 2.9%, but nine states are still above the 3% limit. RBI put it at 3.3% in 2024-25.",
+   "source": {
+    "title": "State of State Finances 2026-27 (fiscal deficit)",
+    "publisher": "PRS Legislative Research",
+    "year": 2026,
+    "url": "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf",
+    "type": "report"
+   }
+  },
+  {
+   "id": "deficit-limit",
+   "label": "The borrowing limit",
+   "value": "3% of state GDP a year (16th Finance Commission, 2026-31)",
+   "detail": "The Commission also asks states to stop borrowing through off-budget companies and bring all such loans onto the budget.",
+   "source": {
+    "title": "Report Summary: Report of the 16th Finance Commission for 2026-31",
+    "publisher": "PRS Legislative Research",
+    "year": 2026,
+    "url": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31",
+    "type": "report"
+   }
+  },
+  {
+   "id": "debt",
+   "label": "States' total debt",
+   "value": "28.1% of GDP (end-March 2024)",
+   "detail": "Budgeted to rise again to 29.2% of GDP by end-March 2026. Interest is a fixed bill every year.",
+   "source": {
+    "title": "State Finances: A Study of Budgets of 2025-26, Chapter II (debt)",
+    "publisher": "Reserve Bank of India",
+    "year": 2026,
+    "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23692",
+    "type": "report"
+   }
+  },
+  {
+   "id": "committed",
+   "label": "Fixed costs take half the income",
+   "value": "52% of revenue receipts (2026-27 budget)",
+   "detail": "Interest, salaries and pensions; these cannot be cut in the short term, which leaves little room for new recurring schemes.",
+   "source": {
+    "title": "State of State Finances 2026-27",
+    "publisher": "PRS Legislative Research",
+    "year": 2026,
+    "url": "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf",
+    "type": "report"
+   }
+  },
+  {
+   "id": "women-transfers",
+   "label": "Cash transfers to women",
+   "value": "12 states, ₹1,68,040 crore (2025-26)",
+   "detail": "Up from 2 states in 2022-23 (0.5% of GDP in 2025-26). In 2026-27 budgets, 18 states and UTs set aside about ₹1.98 lakh crore for such transfers (our sum of PRS Table 14; largest: West Bengal ₹36,000 crore, Karnataka ₹28,608 crore, Maharashtra ₹26,500 crore).",
+   "source": {
+    "title": "State of State Finances 2025",
+    "publisher": "PRS Legislative Research",
+    "year": 2025,
+    "url": "https://prsindia.org/files/budget/budget_state_finance_report/2025/SOSF_2025.pdf",
+    "type": "report"
+   }
+  },
+  {
+   "id": "all-transfers",
+   "label": "All unconditional cash transfers",
+   "value": "About ₹4 lakh crore, about 1% of GDP (2026-27 budget)",
+   "detail": "Up from 0.6% of GDP in 2022-23, across 128 schemes for women, farmers, youth and pensioners. Nine states spend over 10% of their revenue receipts on them.",
+   "source": {
+    "title": "State of State Finances 2026-27 (unconditional cash transfers)",
+    "publisher": "PRS Legislative Research",
+    "year": 2026,
+    "url": "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf",
+    "type": "report"
+   }
+  },
+  {
+   "id": "fc-warning",
+   "label": "Finance Commission warning",
+   "value": "Most states pay for cash transfers by borrowing or cutting capital spending",
+   "detail": "Unconditional transfers grew from ₹73,099 crore (2018-19) to ₹4.14 lakh crore (2025-26 budget). The Commission asks for end dates (sunset clauses) and clear exclusion rules.",
+   "source": {
+    "title": "Report of the Sixteenth Finance Commission, Volume I, chapter 14",
+    "publisher": "Sixteenth Finance Commission",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "id": "rbi-warning",
+   "label": "RBI warning",
+   "value": "Welfare spending risks crowding out investment",
+   "detail": "RBI says these welfare expenditures 'run the risk of crowding out critical investments in physical and social infrastructure' and asks for impact checks.",
+   "source": {
+    "title": "State Finances: A Study of Budgets of 2025-26, Chapter IV: The Way Forward",
+    "publisher": "Reserve Bank of India",
+    "year": 2026,
+    "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23694",
+    "type": "report"
+   }
+  },
+  {
+   "id": "unspent-central",
+   "label": "Central scheme money lying unspent",
+   "value": "₹68,960 crore (31 December 2025)",
+   "detail": "₹43,636 crore in scheme bank accounts of states plus ₹25,324 crore not yet passed on from state treasuries, for major schemes with 2025-26 budgets over ₹500 crore. Jal Jeevan Mission alone: ₹5,517 crore.",
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4AA: Fund balances under Single Nodal Agency (SNA) accounts and status of SNA SPARSH",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4aa.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "id": "vbg-cost",
+   "label": "New rural jobs law costs states more",
+   "value": "About 6 times the old cost",
+   "detail": "Had VB-G RAM G applied in 2025-26, states would have paid about ₹33,000 crore against ₹5,261 crore under MGNREGA. Large states face ₹2,000-3,000 crore extra a year.",
+   "source": {
+    "title": "State of State Finances 2026-27 (VB-G RAM G)",
+    "publisher": "PRS Legislative Research",
+    "year": 2026,
+    "url": "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf",
+    "type": "report"
+   }
+  }
+ ],
+ "principles": [
+  {
+   "title": "Use money already set aside for the same purpose",
+   "text": "Before asking for new money, check whether a central scheme, Finance Commission grant or district fund already pays for this kind of work. Fitting the idea into an existing budget line costs the state least.",
+   "example": "On 31 December 2025 states held ₹68,960 crore of central scheme money released but not yet spent.",
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4AA: Fund balances under Single Nodal Agency (SNA) accounts and status of SNA SPARSH",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4aa.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "title": "Pilot in a few districts first",
+   "text": "Start small, measure, then scale. A pilot keeps the cost low and gives proof before the full bill arrives.",
+   "example": "SNA-SPARSH, the new just-in-time fund system, began in 2023 in six states and two schemes before rolling out to all.",
+   "source": {
+    "title": "Expenditure Profile 2026-27, Statement 4AA, Part B: SNA SPARSH",
+    "publisher": "Ministry of Finance, Union Budget 2026-27",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/eb/stat4aa.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "title": "Prefer ideas that save money",
+   "text": "An idea that lowers an existing cost (a subsidy, a purchase, a leak) can pay for itself and needs no new source.",
+   "example": "Maharashtra's solar farm feeders: in 2020 grid power cost the utility ₹6.83 a unit while farms paid back only ₹0.63; solar feeders need no state capital and cut future subsidy.",
+   "source": {
+    "title": "A Quick Assessment of the Mukhyamantri Saur Krishi Vahini Yojana (MSKVY) in Maharashtra",
+    "publisher": "Institute of Rural Management Anand for IWMI",
+    "year": 2023,
+    "url": "https://weadapt.org/wp-content/uploads/2024/06/A-Quick-Assessment-of-the-Mukhyamantri-Saur-Krishi-Vahini-Yojana-MSKVY-in-Maharashtra-IRMA-1.pdf",
+    "type": "study"
+   }
+  },
+  {
+   "title": "Pay for buildings with 50-year interest-free loans",
+   "text": "One-time capital costs (buildings, equipment, pipes) can use the Centre's SASCI loans, which carry no interest and sit outside the normal borrowing limit.",
+   "example": "In 2024-25 states drew ₹1,49,484 crore, 99.7% of the allocation.",
+   "source": {
+    "title": "State Finances: A Study of Budgets of 2025-26, Chapter II (SASCI)",
+    "publisher": "Reserve Bank of India",
+    "year": 2026,
+    "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23692",
+    "type": "report"
+   }
+  },
+  {
+   "title": "Recurring costs need a recurring source",
+   "text": "Salaries, stipends and running costs must come from the state budget, own revenue or a long-running scheme, not from one-time money such as CSR, DMF or loans.",
+   "example": "Even Finance Commission untied grants to panchayats cannot be used for salaries.",
+   "source": {
+    "title": "Report of the Sixteenth Finance Commission, Volume I, paras 10.108-10.109",
+    "publisher": "Sixteenth Finance Commission",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf",
+    "type": "government"
+   }
+  },
+  {
+   "title": "Charge fair user fees, with exemptions for the poor",
+   "text": "Where people get a visible service, a small fee can cover part of the running cost; keep it low or free for poor households.",
+   "example": "Indore households pay ₹60-150 a month for garbage collection, based on how much they produce.",
+   "source": {
+    "title": "How Indore became India's cleanest city with 100% waste segregation and management",
+    "publisher": "Scroll.in",
+    "year": 2019,
+    "url": "https://scroll.in/article/939210/scroll_in",
+    "type": "news"
+   }
+  },
+  {
+   "title": "Use CSR and DMF for one-time assets, not salaries",
+   "text": "Company CSR and mining-district funds are best for buildings, equipment and time-bound programmes, ideally matched by the state so more gets done.",
+   "example": "Odisha's Mo School matched CSR and alumni money 2-for-1; ₹36.24 crore of CSR helped get ₹128.32 crore of school proposals approved.",
+   "source": {
+    "title": "Alumni & Mo School Volunteers To Strengthen School Development Programme In Odisha",
+    "publisher": "OdishaBytes",
+    "year": 2022,
+    "url": "https://odishabytes.com/alumni-mo-school-volunteers-to-strengthen-school-development-programme-in-odisha/",
+    "type": "news"
+   }
+  },
+  {
+   "title": "Give every new handout an end date and exclusion rules",
+   "text": "New cash schemes should say who is not eligible, be checked regularly and lapse unless renewed; never fund them by off-budget borrowing.",
+   "example": "The 16th Finance Commission asks for sunset clauses; an Andhra Pradesh check found 9% of pension beneficiaries ineligible.",
+   "source": {
+    "title": "Report of the Sixteenth Finance Commission, Volume I, para 14.54",
+    "publisher": "Sixteenth Finance Commission",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf",
+    "type": "government"
+   }
+  }
+ ],
  "lessons": [
   {
    "id": "incumbency-is-a-hurdle",
@@ -656,5 +2125,70 @@
     "type": "data"
    }
   }
+ },
+ "charts": {
+  "yearly": [
+   {
+    "route": "central-scheme",
+    "value": 548798,
+    "when": "2026-27 budget"
+   },
+   {
+    "route": "capex-loans",
+    "value": 185000,
+    "when": "2026-27 budget"
+   },
+   {
+    "route": "finance-commission",
+    "value": 129397,
+    "when": "2026-27 budget"
+   },
+   {
+    "route": "external-aid",
+    "value": 63498,
+    "when": "2026-27 budget"
+   },
+   {
+    "route": "csr",
+    "value": 34909,
+    "when": "spent in 2023-24"
+   },
+   {
+    "route": "disaster-funds",
+    "value": 28216,
+    "when": "2026-27 budget"
+   },
+   {
+    "route": "mla-funds",
+    "value": 3952,
+    "when": "MPLADS, 2026-27 budget"
+   }
+  ],
+  "unspent": [
+   {
+    "route": "central-scheme",
+    "value": 68960,
+    "when": "31 Dec 2025",
+    "label": "Central scheme money released to states but not spent"
+   },
+   {
+    "route": "dmf",
+    "value": 47000,
+    "when": "Nov 2024, our arithmetic",
+    "label": "District Mineral Foundation"
+   },
+   {
+    "route": "welfare-cess",
+    "value": 38209,
+    "when": "Nov 2022",
+    "label": "Construction workers' welfare cess"
+   },
+   {
+    "route": "nirbhaya-fund",
+    "value": 1867,
+    "when": "to 2024-25, our arithmetic",
+    "label": "Nirbhaya Fund (allocated, not yet used)"
+   }
+  ]
  }
 }

@@ -679,7 +679,16 @@ a.db-row:hover { background: var(--bg-2); }
 .leaders-table .strain { white-space: nowrap; }
 .route-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 16px; margin-top: 22px; }
 .route-card { border-radius: 16px; border: 1.5px solid var(--line); background: var(--bg); padding: 18px 20px; }
-.route-card .size { font-family: var(--display); font-weight: 700; font-size: 1.3rem; color: var(--indigo); margin: 0 0 8px; line-height: 1.2; }
+.route-card .size { font-family: var(--display); font-weight: 800; font-size: 1.6rem; color: var(--indigo); margin: 0 0 8px; line-height: 1.15; }
+.route-card .size small { display: block; font-family: var(--text); font-weight: 600; font-size: .85rem; color: var(--ink-3); letter-spacing: 0; }
+.route-card .rc-more { margin: 4px 0 8px; }
+.pools .bar-label small { display: block; font-size: .8rem; color: var(--ink-3); }
+.fact b.long { font-size: 1.15rem; line-height: 1.2; }
+.fact .fact-when { display: block; font-size: .82rem; font-weight: 700; color: var(--ink-3); margin: -2px 0 6px; }
+@media (max-width: 560px) {
+  .pools .bar-row { grid-template-columns: minmax(0, 1fr) auto; row-gap: 4px; }
+  .pools .bar-label { grid-column: 1 / -1; }
+}
 .route-card p { margin: 0 0 8px; }
 .route-card.flash, .section-head.flash { animation: flash 1.8s ease; }
 @keyframes flash { 0%, 40% { box-shadow: 0 0 0 4px var(--turmeric); } 100% { box-shadow: 0 0 0 0 transparent; } }

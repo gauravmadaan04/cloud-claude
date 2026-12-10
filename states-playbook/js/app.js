@@ -1254,10 +1254,17 @@ function poolBars(items) {
   const max = Math.max(...items.map((d) => d.value));
   return `<div class="bars pools">${items.map((d) => `
     <div class="bar-row" data-tip="${esc(`${d.label}: ${d.text}`)}">
-      <div class="bar-label"><a href="#/leaders?s=route-${esc(d.id)}">${esc(d.label)}</a></div>
+      <div class="bar-label"><a href="#/leaders?s=route-${esc(d.id)}">${esc(d.label)}</a>${d.when ? `<small>${esc(d.when)}</small>` : ''}</div>
       <div class="bar-track"><div class="bar" style="width:${Math.max((d.value / max) * 100, 1).toFixed(1)}%"></div></div>
       <div class="bar-value">${esc(fmtCrore(d.value))}</div>
     </div>`).join('')}</div>`;
+}
+
+/** A fact's headline: short part big, a trailing "(year or basis)" small, long phrases at a smaller size. */
+function factValue(v) {
+  const m = /^(.*?)\s*\(([^()]*)\)\s*$/.exec(String(v || ''));
+  const main = m ? m[1] : String(v || '');
+  return `<b${main.length > 28 ? ' class="long"' : ''}>${esc(main)}</b>${m ? `<small class="fact-when">${esc(m[2])}</small>` : ''}`;
 }
 
 function leaderSource(src) {
@@ -1274,9 +1281,13 @@ function viewLeaders(params) {
   const quickN = L.filter((p) => p.months != null && p.months <= 12).length;
   const routes = Ld.routes || [];
   const usedBy = (id) => L.filter((p) => (p.funding?.routes || []).some((r) => r.route === id)).length;
-  const yearly = routes.filter((r) => Number.isFinite(r.size_cr) && r.size_cr > 0 && r.recurring !== false && r.size_kind !== 'unspent balance')
+  const rName = (id) => routes.find((r) => r.id === id)?.name || ROUTE_NAMES[id] || id;
+  const fromChart = (rows) => (rows || []).filter((x) => Number.isFinite(x.value) && x.value > 0)
+    .map((x) => ({ id: x.route, label: x.label || rName(x.route), value: x.value, when: x.when || '', text: x.when || '' })).sort((a, b) => b.value - a.value);
+  const stateBudget = routes.find((r) => r.id === 'state-budget' && Number.isFinite(r.size_cr));
+  const yearly = Ld.charts ? fromChart(Ld.charts.yearly) : routes.filter((r) => Number.isFinite(r.size_cr) && r.size_cr > 0 && r.recurring !== false && r.size_kind !== 'unspent balance')
     .map((r) => ({ id: r.id, label: r.name, value: r.size_cr, text: r.size_text || '' })).sort((a, b) => b.value - a.value);
-  const stock = routes.filter((r) => Number.isFinite(r.size_cr) && r.size_cr > 0 && (r.recurring === false || r.size_kind === 'unspent balance'))
+  const stock = Ld.charts ? fromChart(Ld.charts.unspent) : routes.filter((r) => Number.isFinite(r.size_cr) && r.size_cr > 0 && (r.recurring === false || r.size_kind === 'unspent balance'))
     .map((r) => ({ id: r.id, label: r.name, value: r.size_cr, text: r.size_text || '' })).sort((a, b) => b.value - a.value);
   const lessonsV = Ld.lessons || [];
   const groups = Object.entries(Ld.voter_groups || {}).filter(([, g]) => g && g.size && g.size_text).sort((a, b) => b[1].size - a[1].size);
@@ -1331,17 +1342,18 @@ function viewLeaders(params) {
     <section class="band tint">
       <div class="wrap">
         ${head('wallet', 'Paying for it', 'Much of the money already exists', 'money', 'Most ideas here can be paid for, at least in part, from funds that are already set aside for the same purpose. Each pot has rules, so check them before you plan.')}
-        ${yearly.length ? `<div class="chart"><h3>Money available every year</h3><p class="sub">Yearly budgets or spending, all of India. Bigger pots are not always easier to use.</p>${poolBars(yearly)}</div>` : ''}
-        ${stock.length ? `<div class="chart" style="margin-top:16px"><h3>Money built up and not yet spent</h3><p class="sub">Balances sitting in funds, at the date shown. One-time money: good for buildings and equipment, not salaries.</p>${poolBars(stock)}</div>` : ''}
+        ${yearly.length ? `<div class="chart"><h3>Money that flows every year</h3><p class="sub">Yearly budgets or spending for all of India, in ₹ crore. A big pot is not always easy to use: each has rules (see the cards below).${stateBudget ? ` Not shown, because it dwarfs the rest: the states’ own budgets, ${esc(fmtCrore(stateBudget.size_cr))} in ${esc(stateBudget.year || '')}, much of it already committed (<a href="#/leaders?s=route-state-budget">see its card</a>).` : ''}</p>${poolBars(yearly)}</div>` : ''}
+        ${stock.length ? `<div class="chart" style="margin-top:16px"><h3>Money already set aside but not yet spent</h3><p class="sub">Balances at the date shown, all of India. Best for one-time costs like buildings and equipment, not salaries.</p>${poolBars(stock)}</div>` : ''}
         ${routes.length ? `<div class="route-cards">${routes.map((r) => {
           const n = usedBy(r.id);
           return `<article class="route-card" id="route-${esc(r.id)}">
             <h3>${esc(r.name)}</h3>
-            ${r.size_text ? `<p class="size">${esc(r.size_text)}</p>` : ''}
+            ${Number.isFinite(r.size_cr) && r.size_kind !== 'estimate' ? `<p class="size">${esc(fmtCrore(r.size_cr))}<small>${esc(r.year || '')}</small></p>` : ''}
             ${r.what ? `<p>${esc(r.what)}</p>` : ''}
             ${r.pays_for ? `<p><strong>Pays for:</strong> ${esc(r.pays_for)}</p>` : ''}
             ${r.catch ? `<p><strong>The catch:</strong> ${esc(r.catch)}</p>` : ''}
-            ${r.example ? `<p><strong>Example:</strong> ${esc(r.example)}</p>` : ''}
+            ${r.size_text || r.example ? `<details class="more rc-more"><summary>${icon('down', { size: 18 })}The numbers${r.example ? ' and an example' : ''}</summary>
+              ${r.size_text ? `<p>${esc(r.size_text)}</p>` : ''}${r.example ? `<p><strong>Example:</strong> ${esc(r.example)}</p>` : ''}</details>` : ''}
             <p class="small">${n ? `<a href="#/ideas?route=${esc(r.id)}">${plural(n, 'idea here can', 'ideas here can')} use this</a> · ` : ''}${leaderSource(r.sources)}</p>
           </article>`;
         }).join('')}</div>` : '<p class="muted">The catalogue of funding sources is being compiled.</p>'}
@@ -1363,7 +1375,7 @@ function viewLeaders(params) {
         ${head('check', 'Spending without strain', 'Rules that keep a good idea affordable', 'rules', 'States have little room in their budgets. These rules come from what has worked, and from the warnings of the RBI and Finance Commissions.')}
         ${(Ld.principles || []).length ? `<ol class="principles">${Ld.principles.map((x) => `<li><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p>${x.example ? `<p class="small"><strong>Example:</strong> ${esc(x.example)}</p>` : ''}${x.source ? `<p class="small">${leaderSource(x.source)}</p>` : ''}</li>`).join('')}</ol>` : ''}
         ${(Ld.fiscal_context || []).length ? `<h3 class="sub-h" style="margin-top:28px">The money situation in the states</h3>
-          <div class="facts">${Ld.fiscal_context.map((x) => `<div class="fact"><b>${esc(x.value)}</b><span>${esc(x.label)}</span>${x.detail ? `<p>${esc(x.detail)}</p>` : ''}<p class="small">${leaderSource(x.source)}</p></div>`).join('')}</div>` : ''}
+          <div class="facts">${Ld.fiscal_context.map((x) => `<div class="fact">${factValue(x.value)}<span>${esc(x.label)}</span>${x.detail ? `<p>${esc(x.detail)}</p>` : ''}<p class="small">${leaderSource(x.source)}</p></div>`).join('')}</div>` : ''}
       </div>
     </section>` : ''}
 
