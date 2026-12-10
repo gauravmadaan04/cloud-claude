@@ -69,6 +69,8 @@ The site also exports `policies.csv` from the footer.
 
 [OPEN-CHECKS.md](OPEN-CHECKS.md) lists the points the research could not settle (dates, assumptions, sources that
 could not be opened). It is regenerated with the data, and each item is a good first contribution.
+[RESEARCH-LOG.md](RESEARCH-LOG.md) records how each group of entries was compiled: what was kept, dropped, regraded
+or corrected, and why.
 
 ## Design
 Self-hosted typefaces Anek Latin and Mukta (Ek Type, SIL Open Font Licence) in `fonts/`, chosen because they also cover

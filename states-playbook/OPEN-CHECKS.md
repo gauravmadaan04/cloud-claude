@@ -2,7 +2,8 @@
 
 Points the research and fact-check passes could not settle, kept close to how the researchers wrote them.
 Each is a good first contribution: confirm or correct it against a primary source, then edit `data/` and open a pull request.
-Amounts written "Rs" mean rupees. "I" or "my" means the research pass that wrote the note.
+Amounts written "Rs" mean rupees. "I" or "my" means the research pass that wrote the note; "the checker" means the
+independent fact-check pass; "the brief" means the research instructions.
 
 ## Found in the final review
 
@@ -84,6 +85,18 @@ Amounts written "Rs" mean rupees. "I" or "my" means the research pass that wrote
 - gujarat-chiranjeevi-yojana: no source on political fallout was found or researched (per brief); the JSY route has no source in this entry (the fact-check flagged JSY as unsourced). The ₹128 crore total is our arithmetic (8 lakh × ₹1,600).
 - For the politics agent: TNMSC source s4 (The Quint, 'Rajasthan elections and the politics involved in healthcare', 2018) may hold election-related claims about Rajasthan's free medicine scheme; Aardram source s1 (Public Health Action 2023) records interviewees saying local governments saw better FHC buildings as having 'political utility'. Neither is election evidence; politics.evidence was left empty for all ids.
 - kerala-confidential-review-maternal-deaths and tamil-nadu-public-health-cadre: maternal death rates (Kerala 30, TN 35, India 88; SRS 2021-23) are cited to The News Minute per the fact-check; neither programme can be credited alone for them, which the benefit texts say.
+
+## Money, timing and politics: health and edu
+
+- Ids covered: all 7. Strain: TaRL light, Mohalla clinics light, MTM light, Innuyir Kappom light, KCR Kit moderate, Kerala KITE moderate, Meghalaya light.
+- Strain for TaRL, MTM, Kerala and Meghalaya is a judgement: no budget or unit cost was found for any of them (new_money_cr null). MTM 'light' rests on NHM's NP-NCD already funding screening and free medicines; Kerala 'moderate' because equipping all government classrooms would be large even if phased.
+- Mohalla new_money_cr 2,100 is an upper bound from the compiled impact (8,700 clinics × ₹23.71 lakh, 2019-20 prices). PIB (Dec 2025) shows NHM approved ₹3,051 crore for Arogya Mandirs in 2024-25 but states spent ₹1,211 crore; that underspend is why it is rated light.
+- Innuyir new_money_cr set to 0 because the national scheme (PM-RAHAT) has paid since May 2025 from the Motor Vehicle Accident Fund; the size and adequacy of that fund were not checked.
+- KCR Kit new_money_cr 21,000 is an upper bound (cash ₹18,000 crore + kits ₹3,000 crore); the part already covered by PMMVY and JSY was not worked out. It sits near the 'heavy' line (₹25,000 crore).
+- The 16th Finance Commission (2026-31) dropped the 15th FC's sector-specific health grants (PRS summary), so the finance-commission route now means untied basic grants to local bodies only; used only for Mohalla clinics.
+- Routes with source_url null (JSY, Samagra Shiksha ICT, capex loans, CSR, NHM maternal health) are standard purposes of those schemes but their guidelines were not opened.
+- politics.evidence is empty for every id: the research file contains no electoral evidence. The watch_out notes for Mohalla clinics and KCR Kit mention, without naming parties, that both schemes were stopped or renamed after a change of government (sourced in the compiled entries).
+- Search use: 7 WebSearch calls in total across both jobs (UDISE+ enrolment, road injuries 2023, Telangana KCR Kit status, NIPUN Bharat guidelines, CRS births, NP-NCD screening, 16th Finance Commission).
 
 ## Money, timing and politics: urban
 

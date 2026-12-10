@@ -5,6 +5,7 @@
   "featured": [
    "bihar-balika-cycle-yojana",
    "gujarat-surat-emissions-trading-scheme",
+   "tarl-haryana-up-teaching-at-right-level",
    "ahmedabad-heat-action-plan",
    "all-women-police-stations",
    "bihar-sjy-graduation-ultra-poor",
@@ -1713,6 +1714,298 @@
     "visibility": "high",
     "evidence": [],
     "watch_out": "Patrols can slide into moral policing of couples or bullying of young men, which brings backlash; set clear rules and a complaint line. Undercover-only teams did not cut harassment, so keep teams in uniform and visible."
+   }
+  },
+  {
+   "id": "tarl-haryana-up-teaching-at-right-level",
+   "name": "One daily hour teaching children at their own reading level",
+   "official_name": "Teaching at the Right Level (TaRL), with Pratham: Haryana's dedicated daily hour (2012-13) and Uttar Pradesh's in-school Learning Camps (2013-14)",
+   "short": "Children in Classes 3-5 regrouped by reading level, not class, for one hour each school day",
+   "state": "Haryana",
+   "state_code": "HR",
+   "year": 2012,
+   "sector": "Education",
+   "lesson": false,
+   "summary": "Each child in Classes 3 to 5 takes a one- or two-minute reading test. Then, for one fixed hour every school day, children from different classes are grouped by what they can actually read and taught basic Hindi with simple activities. In Haryana (2012-13) the state's own teachers did this in a new extra school hour, guided by block-level mentors trained by the NGO Pratham. In Uttar Pradesh (2013-14) Pratham volunteers instead ran short, intensive 'learning camps' inside government schools during school hours.",
+   "tags": [
+    "reading",
+    "learning levels",
+    "primary school",
+    "Hindi",
+    "remedial classes",
+    "Pratham",
+    "ASER",
+    "FLN",
+    "NIPUN Bharat",
+    "sarkari school"
+   ],
+   "hero": {
+    "value": "49% vs 24%",
+    "label": "children reading a story after in-school camps, vs 24% without them (UP trial)",
+    "source": "s2"
+   },
+   "headline": 3,
+   "evidence_level": "A",
+   "evidence_note": "Two large randomised trials in government schools: 400 schools in Haryana and about 480 in Uttar Pradesh. The source used here is the 2016 working paper; the study was later published in the Journal of Economic Perspectives (2017). Main weakness: effects were measured over only one or two school years, and earlier teacher-led versions in Bihar and Uttarakhand had no effect. Pratham's chief executive co-authored the study; the paper discloses this and says she was not involved in data collection or analysis.",
+   "results": [
+    {
+     "metric": "Haryana: language test scores",
+     "value": "+0.15 SD in language",
+     "detail": "Teacher-led daily hour in 400 randomly chosen government schools in Mahendragarh and Kurukshetra (start of 2011-12 to end of 2012-13). SD (standard deviation) is the usual unit for test-score gains; 0.15 is a modest gain. Significant at the 1% level. No effect on maths, which the hour did not teach.",
+     "source": "s1",
+     "verified": true
+    },
+    {
+     "metric": "Haryana: children reading a Class 2 text",
+     "value": "53% vs 47.5%",
+     "detail": "Share of Class 3-5 children who could read a Class 2 text at the end of the year: 53% in programme schools and 47.5% in comparison schools. In comparison schools the share rose from 34% to 47% without the programme, so the extra gain was about 5.5 percentage points.",
+     "source": "s1",
+     "verified": true
+    },
+    {
+     "metric": "Uttar Pradesh camps: test scores",
+     "value": "+0.6 to +0.7 SD",
+     "detail": "In Sitapur and Unnao (2013-14), schools with four 10-day camp rounds gained 0.7 SD in both language and maths; schools with 20-day rounds gained 0.6 SD. All significant at the 1% level. Giving schools the materials alone added only 0.04 SD in maths.",
+     "source": "s1",
+     "verified": true
+    },
+    {
+     "metric": "Uttar Pradesh camps: children reading a paragraph or story",
+     "value": "15% → 49% vs 24%",
+     "detail": "At the start 15% of children could read a paragraph or story. At the end, 49% could in camp schools against 24% in comparison schools. Children who could not recognise letters fell to 8% in camp schools, against 24% in comparison schools.",
+     "source": "s2",
+     "verified": true
+    },
+    {
+     "metric": "Haryana: did schools actually regroup children?",
+     "value": "90%+ of schools regrouped",
+     "detail": "During the reserved hour, over 90% of programme schools were seen grouping children by level, and Pratham materials were used in 74% of these classes. There was almost no grouping at other times or in comparison schools.",
+     "source": "s1",
+     "verified": true
+    },
+    {
+     "metric": "Earlier teacher-led versions (Bihar, Uttarakhand, 2008-10)",
+     "value": "No effect",
+     "detail": "Programmes that relied on teacher training and materials during the normal school year did not raise scores; children were grouped by level in 10% of cases or fewer. Only volunteer-run classes (Bihar, +0.13 SD in language) and teacher-run summer camps (+0.07 to +0.09 SD) worked.",
+     "source": "s1",
+     "verified": true
+    },
+    {
+     "metric": "Spread of the in-school camp model",
+     "value": "4,210 schools by 2017",
+     "detail": "J-PAL reports that by 2017 the in-school learning-camp model had been run in 4,210 schools across India, reaching over 2 lakh (200,000) children.",
+     "source": "s2",
+     "verified": true
+    }
+   ],
+   "why_it_worked": [
+    "A protected, government-mandated hour at the same time in every school: signalled official backing, broke the habit of finishing the syllabus, and made compliance easy to observe",
+    "Children regrouped across grades 3-5 by tested level, not by age or grade",
+    "A 1-2 minute oral test at the start (ASER-style) so teachers knew each child's level",
+    "Government academic mentors (ABRCs) trained by doing: 4 days of training plus 15-20 days teaching in schools before training teachers, then on-site monitoring",
+    "Where teachers would not change practice, short intensive camps run by trained volunteers created a separate space (Uttar Pradesh)"
+   ],
+   "replicated_in": [
+    {
+     "state": "Uttar Pradesh",
+     "scheme": "In-school Learning Camps run with Pratham volunteers (a second randomised trial of TaRL)",
+     "year": 2013,
+     "source": "s1"
+    }
+   ],
+   "status_2026": "Pratham says TaRL now runs in several Indian states, either as Pratham-run Learning Camps (30-50 days) or with state governments, where teachers use 1-2 hours a day for four to six months. Which states run it today, and since when, was not checked for this entry.",
+   "national_status": "partial",
+   "national_note": "The national mission for basic reading and maths (NIPUN Bharat, 2021, under Samagra Shiksha) aims for every child to read and do basic sums by the end of Class 3 by 2026-27. Its guidelines say children in Classes 4 and 5 who lag behind should get teacher guidance and graded learning materials, and Samagra Shiksha funds remedial teaching. There is no national rule that schools regroup children by tested level for a fixed hour every day, which is the feature the trials show matters.",
+   "scaling": {
+    "target_group": "Children in Classes 3-5 in government schools who cannot yet read a Class 2 text",
+    "target_population": 32000000,
+    "target_unit": "children in Classes 3-5 in government schools",
+    "target_source": "s7,s8",
+    "unit_cost_inr": null,
+    "unit_cost_basis": "Not available from sources opened",
+    "effect": "Teacher-led version (Haryana): +0.15 SD in language; 53% vs 47.5% reading a Class 2 text at the end of the year (+5.5 percentage points). Volunteer camps (Uttar Pradesh): 49% vs 24% able to read a paragraph or story (+25 points) from a much lower start.",
+    "effect_pct": null,
+    "national_estimate": "About 3.2 crore government-school children in Classes 3-5 × 5.5 percentage points ≈ 18 lakh more children reading a Class 2 text each year at the full Haryana effect. The effect could be zero where the hour is not protected (Bihar, Uttarakhand) and larger where volunteer camps are used."
+   },
+   "impact": {
+    "reach": 32000000,
+    "reach_unit": "children in Classes 3-5 in government schools",
+    "reach_source": "s7,s8",
+    "annual_cost_cr": null,
+    "cost_note": "Not estimated. No cost per child was found in the trial paper or J-PAL pages. Haryana used its existing teachers in an extra school hour, so the main added costs are mentor training, simple materials and mentor visits, which were not priced.",
+    "outcome_value": 1800000,
+    "outcome_unit": "more children in Classes 3-5 able to read a Class 2 text each year",
+    "outcome_note": "Classes 3-5 enrolment of 6.61 crore (UDISE+ 2024-25) × 49% in government schools ≈ 3.2 crore children; 3.2 crore × 5.5 percentage points (Haryana: 53% vs 47.5%) ≈ 18 lakh. We use the teacher-led Haryana effect, not the much larger volunteer-camp effect from Uttar Pradesh, because it is the version run by government staff. Haryana's comparison schools ended at 47.5%, close to today's level (ASER 2024: 48.8% of Class 5 children read a Class 2 text), so the base is similar. The 49% government share is for all classes; the share in Classes 3-5 may differ."
+   },
+   "playbook": {
+    "owner": "State School Education Department and SCERT (the state teacher-training council), with Union Ministry of Education funding through Samagra Shiksha and NIPUN Bharat",
+    "vehicle": "A state government order reserving a daily period, funded through Samagra Shiksha learning-enhancement and foundational-learning budget lines, with an NGO partner to train mentors",
+    "steps": [
+     "Issue a government order reserving the same daily hour in all primary schools for level-based teaching of Classes 3-5 (Haryana used the extra hour it added to the school day in 2011-12).",
+     "Train block and cluster academic mentors first: in Haryana, 4 days of training, then 15-20 days teaching in schools in groups of three, so they can show teachers how it is done.",
+     "Mentors train teachers. Teachers give every child a one- or two-minute oral reading (and maths) test at the start of the year.",
+     "In the reserved hour, move children into groups by level across classes, give each group a teacher, and use simple activities and materials for that level.",
+     "Mentors visit schools often, record whether children are actually grouped, and review the data at block and district meetings.",
+     "Test children again mid-year and at the end of the year, and move them up a group as they improve.",
+     "Where teachers do not take it up, run short in-school camps with trained volunteers (Uttar Pradesh: 10-day rounds, 40 days in all, plus a 10-day summer camp).",
+     "Pay for an independent evaluation with comparison schools in the first year."
+    ],
+    "kpis": [
+     "Share of Class 3 and Class 5 children who can read a Class 2 text (ASER rural survey; PARAKH Rashtriya Sarvekshan)",
+     "Share of children who cannot recognise letters, in the programme's own start-of-year and end-of-year tests",
+     "Share of visited schools seen grouping children by level during the reserved hour (mentor visit records)",
+     "Teacher training completed and mentor visits made (state education MIS)"
+    ],
+    "time_to_impact": "One school year",
+    "risks": [
+     "Teachers keep teaching the class syllabus. In Bihar and Uttarakhand fewer than 10% of classes were regrouped and there was no effect; Haryana fixed this with a mandated, easy-to-check hour.",
+     "Volunteers get used as teaching assistants instead of running level groups (Uttarakhand).",
+     "Mentor posts lie vacant or mentors are pulled into office work.",
+     "Reliance on an NGO: the Uttar Pradesh camps were run by Pratham staff and volunteers."
+    ]
+   },
+   "caveats": [
+    "Haryana's gains were modest (0.15 SD) and only in language; maths was not taught in the hour.",
+    "Effects were measured within one or two school years; whether they last under government-only delivery is not shown in these papers.",
+    "The trials ran in 2012-14; learning levels and school systems have changed since.",
+    "Pratham's chief executive co-authored the evaluation (disclosed in the paper).",
+    "No cost per child was found."
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "Mainstreaming an Effective Intervention: Evidence from Randomized Evaluations of 'Teaching at the Right Level' in India (Banerjee, Banerji, Berry, Duflo, Kannan, Mukerji, Shotland, Walton), HKS Faculty Research Working Paper RWP16-043 / NBER w22746",
+     "publisher": "Harvard Kennedy School",
+     "year": 2016,
+     "url": "https://research.hks.harvard.edu/publications/getFile.aspx?Id=1450",
+     "type": "evaluation"
+    },
+    {
+     "id": "s2",
+     "title": "Using Learning Camps to Improve Basic Learning Outcomes of Primary School Children in India (evaluation summary)",
+     "publisher": "J-PAL",
+     "year": 2017,
+     "url": "https://www.povertyactionlab.org/print/pdf/node/2224",
+     "type": "evaluation"
+    },
+    {
+     "id": "s3",
+     "title": "Teaching at the Right Level to improve learning (case study)",
+     "publisher": "J-PAL",
+     "year": 2022,
+     "url": "https://www.povertyactionlab.org/case-study/teaching-right-level-improve-learning",
+     "type": "evaluation"
+    },
+    {
+     "id": "s5",
+     "title": "Teaching at the Right Level",
+     "publisher": "Pratham",
+     "year": 2026,
+     "url": "https://www.pratham.org/about/teaching-at-the-right-level/",
+     "type": "report"
+    },
+    {
+     "id": "s6",
+     "title": "NIPUN Bharat: Guidelines for Implementation",
+     "publisher": "Ministry of Education (DoSEL)",
+     "year": 2021,
+     "url": "https://diksha.gov.in/assets/docs/NIPUN-BHARAT-GUIDELINES-EN.pdf",
+     "type": "government"
+    },
+    {
+     "id": "s7",
+     "title": "UDISE+ 2024-25: SC enrolment falls; government schools lose 5.9 lakh students (enrolment by stage: Preparatory, Classes 3-5, 6.61 crore)",
+     "publisher": "Careers360",
+     "year": 2025,
+     "url": "https://news.careers360.com/udise-plus-2024-2025-report-sharp-drop-sc-st-obc-enrolment-government-schools-5.9-lakh-education-ministry-data",
+     "type": "news"
+    },
+    {
+     "id": "s8",
+     "title": "Government Schools Account for 70% of All Schools but Less Than 50% Enrolments (UDISE+ 2024-25)",
+     "publisher": "Factly",
+     "year": 2025,
+     "url": "https://factly.in/government-schools-account-for-70-of-all-schools-but-less-than-50-enrolments",
+     "type": "news"
+    }
+   ],
+   "benefits": {
+    "short_term": [
+     {
+      "text": "More children in Classes 3-5 can read a simple Class 2 text by the end of one school year",
+      "when": "within one school year",
+      "basis": "measured",
+      "source": "s1"
+     },
+     {
+      "text": "With short in-school camps, twice as many children could read a story (49% vs 24%)",
+      "when": "within one school year",
+      "basis": "measured",
+      "source": "s2"
+     },
+     {
+      "text": "Teachers know each child's real reading level from a two-minute test at the start of the year",
+      "when": "from the first month",
+      "basis": "expected"
+     }
+    ],
+    "long_term": [
+     {
+      "text": "Children who can read by Class 5 can follow later lessons; ASER shows those who miss out rarely catch up",
+      "when": "over 5-10 years",
+      "basis": "expected",
+      "source": "s5"
+     },
+     {
+      "text": "More learning from teacher salaries and school hours the state already pays for",
+      "when": "every year it runs",
+      "basis": "expected"
+     }
+    ]
+   },
+   "funding": {
+    "strain": "light",
+    "strain_why": "It uses teachers and school time already paid for; the extra is mentor training, simple tests and materials. Samagra Shiksha already funds remedial teaching and foundational learning, so most of the cost fits an existing fund.",
+    "new_money_cr": null,
+    "new_money_note": "Cost not known: no cost per child was found. Teachers and school hours are already paid for, and the added items (mentor training, tests, materials) fit Samagra Shiksha budget lines.",
+    "routes": [
+     {
+      "route": "central-scheme",
+      "scheme": "Samagra Shiksha (NIPUN Bharat)",
+      "how": "Use Samagra Shiksha's learning-enhancement and foundational-learning lines for mentor training, reading tests and graded materials.",
+      "source": "s6"
+     },
+     {
+      "route": "state-budget",
+      "scheme": null,
+      "how": "Small state money for mentor travel and school visits, and for volunteer camps where teachers do not take up the hour."
+     },
+     {
+      "route": "csr",
+      "scheme": null,
+      "how": "Companies can fund NGO partners that train mentors and run camps (education is a CSR area)."
+     }
+    ],
+    "pays_back": null,
+    "start_small": "Start in a few districts with the lowest reading scores, only in Classes 3-5, using teachers and block mentors already in place. Cost not known, but mainly training and materials."
+   },
+   "politics": {
+    "pitch": "Every child in our government schools will read by Class 5",
+    "who": [
+     {
+      "group": "parents",
+      "why": "They see their child start to read within one school year"
+     },
+     {
+      "group": "students",
+      "why": "Children who were lost in class catch up and can follow lessons"
+     }
+    ],
+    "visible_in": "Within a school year; share each school's reading results with parents",
+    "visible_months": 10,
+    "visibility": "medium",
+    "evidence": [],
+    "watch_out": "Teachers and their unions may see tests and regrouping as extra work or blame, so present it as support and keep results from shaming schools or children. It fails quietly if the hour is not protected, as in Bihar and Uttarakhand."
    }
   },
   {
@@ -9803,6 +10096,248 @@
    }
   },
   {
+   "id": "meghalaya-rescue-mission-maternal-health",
+   "name": "Departments work together to make childbirth safer",
+   "official_name": "Rescue Mission for maternal health, with the MOTHER app and the Chief Minister's Safe Motherhood Scheme (2022), Meghalaya",
+   "short": "Health, rural development and welfare staff meet monthly to track every pregnancy and fix local gaps",
+   "state": "Meghalaya",
+   "year": 2021,
+   "sector": "Health",
+   "lesson": false,
+   "summary": "Meghalaya had far more mothers dying in childbirth than India as a whole. From about 2021 it made this the job of three departments, Health, Rural Development and Social Welfare, whose staff meet every month at each health centre, district and state to review data and fix problems. Women from self-help groups (SHGs) were hired as community health activists to work alongside ASHAs, the village health workers, and every pregnancy is tracked in the MOTHER app. A 2022 Chief Minister's scheme added maternity vehicles, about 94 waiting homes near hospitals run by SHGs, and pay for people who escort pregnant women.",
+   "tags": [
+    "maternal health",
+    "pregnancy",
+    "safe delivery",
+    "ASHA",
+    "self-help group",
+    "SHG",
+    "maternal death",
+    "hospital delivery",
+    "transit home",
+    "North East"
+   ],
+   "hero": {
+    "value": "58% → 66%",
+    "label": "facility births, 2019-21 to 2023-24; Nagaland rose faster (cause not proven)",
+    "source": "s2"
+   },
+   "headline": 2,
+   "evidence_level": "C",
+   "evidence_note": "The evidence is an 18-month study in six districts, mostly interviews and observation, plus the state's own data; there is no comparison group. The national survey (NFHS-6) confirms more births in health facilities, but neighbouring Nagaland, without this programme, rose even faster, so the credit due to the mission is unclear.",
+   "results": [
+    {
+     "metric": "Births in health facilities (state app data)",
+     "value": "59% → 69%",
+     "detail": "September 2021 to June 2023, monthly data from the state's MOTHER app as reported in the study.",
+     "source": "s1",
+     "verified": true
+    },
+    {
+     "metric": "Maternal deaths in the state register",
+     "value": "204 → 121 a year",
+     "detail": "Reported maternal deaths fell from 204 (September 2021 to August 2022) to 121 (September 2022 to August 2023), from the state register as cited in the study. These are register counts, not a survey-based death rate, and can fall if deaths go unreported.",
+     "source": "s1",
+     "verified": true
+    },
+    {
+     "metric": "Births in health facilities (NFHS)",
+     "value": "58.1% → 65.6%",
+     "detail": "NFHS-5 (2019-21) to NFHS-6 (2023-24). Births with a skilled health worker present rose from 64.0% to 70.9%; births in public facilities from 49.1% to 55.7%.",
+     "source": "s2",
+     "verified": true
+    },
+    {
+     "metric": "Comparison: Nagaland (no such mission)",
+     "value": "45.7% → 62.2%",
+     "detail": "Neighbouring Nagaland's hospital births rose 16.5 points over the same period, more than Meghalaya's 7.5 points, so a region-wide trend explains part of the change. India: 88.6% to 90.6%.",
+     "source": "s2",
+     "verified": true
+    },
+    {
+     "metric": "Waiting homes near hospitals",
+     "value": "About 94, run by SHGs",
+     "detail": "Maternity waiting homes in or next to health facilities for high-risk women, used mainly by women from areas without roads that vehicles can use.",
+     "source": "s1",
+     "verified": true
+    },
+    {
+     "metric": "Starting point",
+     "value": "MMR 197 vs India 97",
+     "detail": "Maternal deaths per 1,00,000 live births (MMR) cited in the study for Meghalaya before the mission, against 97 for India in 2021. Hospital births were just over 50%.",
+     "source": "s1",
+     "verified": true
+    }
+   ],
+   "why_it_worked": [
+    "Political priority from the Chief Minister and hands-on administrative leadership made maternal deaths 'everyone's problem', not only the health department's",
+    "Regular joint review meetings at facility, district and state level using pregnancy-level data",
+    "A new SHG-based community cadre (CGHAs) trusted by women, alongside ASHAs",
+    "Practical fixes for geography: transit homes, maternity vehicles, escort compensation",
+    "Rewards for Village Health Councils tied to targets"
+   ],
+   "replicated_in": [],
+   "status_2026": "Running as of the 2025 study; later status was not checked.",
+   "national_status": "partial",
+   "national_note": "National programmes already pay for hospital-birth incentives, free transport and reviews of maternal deaths. There is no national model of monthly joint reviews across departments with a self-help-group activist cadre. National scheme details were not re-checked for this entry.",
+   "scaling": {
+    "target_group": "Pregnant women in high-MMR, hilly or tribal districts",
+    "target_population": 2400000,
+    "target_unit": "births a year outside a health facility",
+    "target_source": "s3,s2",
+    "unit_cost_inr": null,
+    "unit_cost_basis": "No cost data",
+    "effect": "State data: births in health facilities 59% → 69% in under two years; not causal.",
+    "effect_pct": null,
+    "national_estimate": "Not estimated: no causal effect or cost is known, and a neighbouring state improved faster without the programme. Pilot it in high-MMR districts with comparison districts."
+   },
+   "impact": {
+    "reach": 2400000,
+    "reach_unit": "births a year that still happen outside a health facility",
+    "reach_source": "s3,s2",
+    "annual_cost_cr": null,
+    "cost_note": "Not estimated: no budget for the Rescue Mission or the Chief Minister's Safe Motherhood Scheme was found.",
+    "outcome_value": null,
+    "outcome_unit": "",
+    "outcome_note": "Reach: 2.54 crore registered births (2022) × 9.4% not in a health facility (NFHS-6: 90.6% in facilities) ≈ 24 lakh. Outcome not estimated: there is no comparison group and Nagaland improved faster without the programme."
+   },
+   "playbook": {
+    "owner": "State Health and Family Welfare Department with the Rural Development and Social Welfare departments; the Chief Minister's office sets the priority",
+    "vehicle": "A state mission and Chief Minister's scheme using National Health Mission and state funds, with the self-help-group cadre through the State Rural Livelihoods Mission",
+    "steps": [
+     "Declare maternal deaths a whole-of-government priority from the Chief Minister's office.",
+     "Register and track every pregnancy in one app (Meghalaya's MOTHER app), with dashboards at block, district and state level.",
+     "Hold monthly joint meetings of health, rural development and welfare staff at each health facility, with district and state reviews.",
+     "Recruit self-help-group members as community health activists to work with ASHAs.",
+     "Fund waiting homes near hospitals, maternity vehicles and pay for escorts (Meghalaya's 2022 scheme).",
+     "Reward Village Health Councils that meet targets.",
+     "Pay for an evaluation with comparison districts."
+    ],
+    "kpis": [
+     "Births in health facilities and with a skilled health worker (NFHS; HMIS)",
+     "Maternal deaths reported and reviewed (maternal death surveillance; state register)",
+     "Pregnancies registered in the first three months (HMIS)",
+     "Use of waiting homes by high-risk women (state MIS)"
+    ],
+    "time_to_impact": "1-2 years for births in health facilities",
+    "risks": [
+     "Too many apps: frontline workers had to update several, and poor network delayed uploads.",
+     "Staff from other departments answer to several bosses.",
+     "Gains may reflect a regional trend (Nagaland improved faster).",
+     "Register death counts can fall because deaths go unreported."
+    ]
+   },
+   "caveats": [
+    "No comparison group or causal analysis",
+    "Outcome data are the state's own administrative figures",
+    "Exact launch date of the Rescue Mission not confirmed (study data start in September 2021; a 2020 state notification is cited)"
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "\"It's Everyone's Problem\": Institutionalising Multisectoral Action for Maternal Health in Meghalaya, India (Desai, Sivaram, Ramkumar et al.). Annals of Global Health (PMC11887465)",
+     "publisher": "Ubiquity Press",
+     "year": 2025,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11887465/",
+     "type": "study"
+    },
+    {
+     "id": "s2",
+     "title": "National Family Health Survey (NFHS-6) 2023-24: India and State/UT Fact Sheets (Meghalaya, Nagaland, India; includes NFHS-5 column)",
+     "publisher": "IIPS / MoHFW",
+     "year": 2026,
+     "url": "https://www.nfhsiips.in/nfhsuser/assets/National%20Family%20Health%20Survey%20(NFHS-6)%202023-2024%20Fact%20Sheets.pdf",
+     "type": "data"
+    },
+    {
+     "id": "s3",
+     "title": "Bihar logged 891 girls per 1,000 boys in 2022, lowest sex ratio at birth (Civil Registration System 2022: 25.44 million births registered)",
+     "publisher": "Business Standard",
+     "year": 2025,
+     "url": "https://www.business-standard.com/india-news/bihar-lowest-sex-ratio-at-birth-2022-crs-report-women-voters-125061100743_1.html",
+     "type": "news"
+    }
+   ],
+   "benefits": {
+    "short_term": [
+     {
+      "text": "Women far from roads can wait near the hospital before birth (about 94 waiting homes run by SHGs)",
+      "when": "within a year",
+      "basis": "measured",
+      "source": "s1"
+     },
+     {
+      "text": "More births in health facilities: 59% to 69% in under two years (state data; cause not proven)",
+      "when": "within 2 years",
+      "basis": "measured",
+      "source": "s1"
+     }
+    ],
+    "long_term": [
+     {
+      "text": "Fewer mothers dying in childbirth; early register data fell from 204 to 121 a year (may be under-reported)",
+      "when": "over 5-10 years",
+      "basis": "expected",
+      "source": "s1"
+     },
+     {
+      "text": "Departments used to working together can tackle nutrition and sanitation the same way",
+      "when": "over 5-10 years",
+      "basis": "expected"
+     }
+    ]
+   },
+   "funding": {
+    "strain": "light",
+    "strain_why": "It mainly makes existing health, rural development and welfare staff work together, using money NHM and the livelihoods mission already spend. The new items (waiting homes, vehicles, escort pay) are small, though no budget was found.",
+    "new_money_cr": null,
+    "new_money_note": "Cost not known: no budget for the Rescue Mission or the Chief Minister's Safe Motherhood Scheme was found.",
+    "routes": [
+     {
+      "route": "central-scheme",
+      "scheme": "National Health Mission",
+      "how": "NHM already pays for hospital-birth incentives, ambulances and maternal death reviews; the mission makes departments use them together (not re-checked)."
+     },
+     {
+      "route": "central-scheme",
+      "scheme": "DAY-NRLM",
+      "how": "Recruit community health activists from self-help groups organised by the State Rural Livelihoods Mission.",
+      "source": "s1"
+     },
+     {
+      "route": "state-budget",
+      "scheme": null,
+      "how": "Waiting homes near hospitals, maternity vehicles and escort pay under a Chief Minister's scheme (cost not known).",
+      "source": "s1"
+     }
+    ],
+    "pays_back": null,
+    "start_small": "Start in the districts with the most home births and maternal deaths: monthly joint meetings, one pregnancy-tracking app, and a few SHG-run waiting homes. Pick comparison districts to measure it; cost not known."
+   },
+   "politics": {
+    "pitch": "No mother in our state should die giving birth",
+    "who": [
+     {
+      "group": "mothers",
+      "why": "Safer births with transport and a place to wait near hospital"
+     },
+     {
+      "group": "tribal",
+      "why": "Hill villages far from roads get real help to reach care"
+     },
+     {
+      "group": "rural-poor",
+      "why": "Escorts are paid for lost earnings"
+     }
+    ],
+    "visible_in": "Within a year via vehicles and waiting homes; publish maternal deaths",
+    "visible_months": 12,
+    "visibility": "medium",
+    "evidence": [],
+    "watch_out": "Much of the work is meetings and data that voters never see, so make it visible through named waiting homes, vehicles and a public count of maternal deaths. Register counts can fall because deaths go unreported, so do not claim success on them alone."
+   }
+  },
+  {
    "id": "nagaland-communitisation",
    "name": "Villages run their own schools, clinics and power billing",
    "official_name": "Nagaland Communitisation of Public Institutions and Services Act, 2002",
@@ -12242,6 +12777,317 @@
    }
   },
   {
+   "id": "telangana-kcr-kit",
+   "name": "Cash and a baby kit for births in government hospitals",
+   "official_name": "KCR Kit (maternity cash plus mother-and-baby kit for delivering in a government hospital), Telangana",
+   "short": "Mothers who give birth in government hospitals get ₹12,000-13,000 in instalments and a baby kit",
+   "state": "Telangana",
+   "year": 2017,
+   "sector": "Health",
+   "lesson": false,
+   "summary": "From June 2017 Telangana paid mothers ₹12,000 (₹13,000 for a girl) in instalments, from the first pregnancy check-up to the baby's vaccines, if they gave birth in a government hospital, for up to two births. They also got a kit of 16 items for mother and baby. It was part of a wider push, with free tests, drop-home vehicles and trained midwives, to move births from private to government hospitals and cut caesarean operations. Reports say the cash and kits later stopped; no official order was found.",
+   "tags": [
+    "pregnancy",
+    "delivery",
+    "maternity benefit",
+    "government hospital",
+    "baby kit",
+    "caesarean",
+    "C-section",
+    "mother and child",
+    "Amma Vodi",
+    "DBT"
+   ],
+   "hero": {
+    "value": "49.7→57.5%",
+    "label": "births in public hospitals, 2019-21 to 2023-24; Andhra fell (cause not proven)",
+    "source": "s1"
+   },
+   "headline": 0,
+   "evidence_level": "C",
+   "evidence_note": "No impact study was found. National Family Health Survey (NFHS) data show more births in public hospitals after the scheme began, while neighbouring Andhra Pradesh moved the other way, but free tests, transport and other reforms started at the same time. The second aim, fewer caesarean operations, was not met. Spending and status figures come from Telangana Today, a newspaper seen as close to the former ruling party, and from that party's leaders.",
+   "results": [
+    {
+     "metric": "Births in public facilities (NFHS-5 → NFHS-6)",
+     "value": "49.7% → 57.5%",
+     "detail": "49.7% in 2019-21 and 57.5% in 2023-24 (rural 62.8%, urban 42.6%). India as a whole went the other way: 61.9% to 58.6%.",
+     "source": "s1",
+     "verified": true
+    },
+    {
+     "metric": "Before the scheme (NFHS-4, 2015-16)",
+     "value": "About 30%",
+     "detail": "92% of births were in hospitals, but only about 30% in public ones; caesareans were 74.5% in private and 40.3% in public hospitals. The state's figure for the start is 30.5%.",
+     "source": "s5,s4",
+     "verified": true
+    },
+    {
+     "metric": "Comparison: Andhra Pradesh (no KCR Kit)",
+     "value": "50.4% → 45.8%",
+     "detail": "The share of births in public hospitals fell in neighbouring Andhra Pradesh between 2019-21 and 2023-24, while Telangana's rose. Suggestive, not proof.",
+     "source": "s1",
+     "verified": true
+    },
+    {
+     "metric": "Caesarean operations",
+     "value": "57.7% → 60.7% → 62.2%",
+     "detail": "Telangana's caesarean rate kept rising (NFHS-4, NFHS-5, NFHS-6) and is the highest of any state; India's is 27.2%. In public hospitals it rose from 44.5% to 48.1%, in private ones from 81.5% to 83.9%.",
+     "source": "s2,s1",
+     "verified": true
+    },
+    {
+     "metric": "Births in public hospitals (state data)",
+     "value": "2.3 lakh → 2.9 lakh",
+     "detail": "Public-hospital births rose from 2.3 lakh (2017-18) to 2.9 lakh (2021-22), per the state's Socio-Economic Outlook 2023 as cited in a Telangana Today opinion piece.",
+     "source": "s3",
+     "verified": true
+    },
+    {
+     "metric": "Mothers paid and money spent (to Sept 2022)",
+     "value": "13.3 lakh; ₹1,176 crore",
+     "detail": "Government figures: 13,29,951 beneficiaries since June 2017 and ₹1,176 crore spent, of which ₹243 crore on 11,82,014 kits (about ₹2,056 a kit; our arithmetic). Officials claimed public-hospital births rose from 30.5% to 56%.",
+     "source": "s4",
+     "verified": true
+    },
+    {
+     "metric": "Public vs private births (2018-19)",
+     "value": "2.2 lakh vs 1.6 lakh",
+     "detail": "Government data cited by Scroll: 2,22,588 births in government hospitals and 1,57,690 in private hospitals in 2018-19.",
+     "source": "s5",
+     "verified": true
+    },
+    {
+     "metric": "What happened later (reported)",
+     "value": "Cash and kits stopped",
+     "detail": "In August 2024 senior doctors told Telangana Today that the cash had stopped 12-18 months earlier and no government hospital had kits left. In May 2025 the paper said the new government had abolished the kits, and in July 2025 the former ruling party's working president said the scheme had been halted for about 20 months. No official order was found.",
+     "source": "s9,s6,s7",
+     "verified": true
+    }
+   ],
+   "why_it_worked": [
+    "Cash large enough to offset the wage loss and informal costs of a public-hospital birth, paid in instalments tied to antenatal care, delivery and immunisation",
+    "A visible, valued in-kind kit that signalled quality and was given only in government hospitals",
+    "Paired with supply-side changes: free tests, drop-back vehicles, midwifery-led units and a push on public hospitals",
+    "Open to all pregnant women in the state for up to two births (no poverty test), which widened the pool of women willing to try public hospitals"
+   ],
+   "replicated_in": [],
+   "status_2026": "Unclear and contested. In August 2024 Telangana Today, a paper seen as close to the former ruling party, reported that the cash had stopped 12-18 months earlier, which would be before the December 2023 change of government, and that kits had run out. In 2025 that paper and the party's leaders said the new government had halted or abolished the scheme. No official order ending or renaming it was found.",
+   "national_status": "national-weaker",
+   "national_note": "The national maternity benefit (Pradhan Mantri Matru Vandana Yojana, PMMVY) pays ₹5,000 for a first child in two instalments, and ₹6,000 for a second child only if it is a girl, to women in listed groups such as families earning under ₹8 lakh a year. It is not tied to giving birth in a government hospital and gives no kit. Janani Suraksha Yojana pays smaller sums for hospital births (not re-checked here).",
+   "scaling": {
+    "target_group": "Pregnant women, especially in states where most births happen in private hospitals",
+    "target_population": 15000000,
+    "target_unit": "births in public hospitals a year",
+    "target_source": "s10,s1",
+    "unit_cost_inr": 12000,
+    "unit_cost_basis": "Telangana entitlement per birth (₹12,000; ₹13,000 for a girl), without the kit (about ₹2,056 each, 2017-2022 average)",
+    "effect": "Public-hospital share of births rose from about 30% (2015-16) to 49.7% (2019-21) and 57.5% (2023-24); not a causal estimate.",
+    "effect_pct": null,
+    "national_estimate": "About 1.5 crore public-hospital births a year × ₹12,000 ≈ ₹18,000 crore a year for the cash alone, before counting what PMMVY already pays. The likely benefit is lower family spending on births, not fewer caesareans."
+   },
+   "impact": {
+    "reach": 15000000,
+    "reach_unit": "births in government hospitals each year",
+    "reach_source": "s10,s1",
+    "annual_cost_cr": 21000,
+    "cost_note": "2.54 crore registered births (2022) × 58.6% in public facilities (NFHS-6) ≈ 1.5 crore births × ₹12,000 ≈ ₹18,000 crore a year for the cash alone; kits at about ₹2,056 each would add about ₹3,000 crore. Gross: it does not subtract what PMMVY and Janani Suraksha Yojana already pay, and it would rise if more births moved to government hospitals. Telangana paid for up to two births per family.",
+    "outcome_value": null,
+    "outcome_unit": "",
+    "outcome_note": "Not estimated. There is no causal study, and other reforms ran at the same time, so the rise in public-hospital births (49.7% to 57.5%, 2019-21 to 2023-24) cannot be credited to the cash alone. Caesarean rates kept rising."
+   },
+   "playbook": {
+    "owner": "State Health and Family Welfare Department, with the National Health Mission",
+    "vehicle": "A state top-up to PMMVY and Janani Suraksha Yojana, paid by direct bank transfer (DBT)",
+    "steps": [
+     "Strengthen government maternity wards first (beds, staff, free tests and medicines) so they can take more births.",
+     "Announce a benefit for all mothers for the first two births in government hospitals, higher for a girl, with a neutral name that does not depend on one leader.",
+     "Pay by direct bank transfer in instalments tied to pregnancy registration, birth in a government hospital and the baby's vaccines.",
+     "Give a mother-and-baby kit at discharge.",
+     "Provide free drop-home transport (Telangana's Amma Vodi vehicles).",
+     "Pair the cash with caesarean audits and midwife-led care, since cash alone did not cut caesareans.",
+     "Publish monthly public and private birth numbers by district, and the share of instalments paid on time."
+    ],
+    "kpis": [
+     "Share of births in public facilities (NFHS; HMIS)",
+     "Caesarean rate in public and private hospitals (NFHS; HMIS)",
+     "Share of instalments paid on time (DBT MIS)",
+     "Family spending per birth in public hospitals (NFHS; NSS health survey)"
+    ],
+    "time_to_impact": "1-3 years",
+    "risks": [
+     "Government wards get overcrowded if beds and staff are not added.",
+     "Caesarean rates can keep rising even as births move to government hospitals (Telangana's did).",
+     "A scheme named after a leader is easy for the next government to stop; Telangana's reportedly was.",
+     "Late payments destroy trust; reports say Telangana's cash stalled."
+    ]
+   },
+   "caveats": [
+    "No causal evaluation found; several reforms ran at the same time.",
+    "Spending figures and reports on the scheme's end come from sources close to the former ruling party; no official notice was found either way.",
+    "If the doctors quoted in August 2024 are right, payments had stalled even before the change of government.",
+    "Telangana had among India's highest caesarean rates before and after the scheme."
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "National Family Health Survey (NFHS-6) 2023-24: India and State/UT Fact Sheets (Telangana, Andhra Pradesh, India; includes NFHS-5 column)",
+     "publisher": "IIPS / MoHFW",
+     "year": 2026,
+     "url": "https://www.nfhsiips.in/nfhsuser/assets/National%20Family%20Health%20Survey%20(NFHS-6)%202023-2024%20Fact%20Sheets.pdf",
+     "type": "data"
+    },
+    {
+     "id": "s2",
+     "title": "Exploring spatial clusters of caesarean sections across India: insights from National Family Health Survey data. PLOS Global Public Health (PMC12962522)",
+     "publisher": "PLOS",
+     "year": 2026,
+     "url": "https://doi.org/10.1371/journal.pgph.0006070",
+     "type": "study"
+    },
+    {
+     "id": "s3",
+     "title": "Opinion: Towards better child sex ratio (Mishra, Gujjeti, Sajid)",
+     "publisher": "Telangana Today",
+     "year": 2023,
+     "url": "https://telanganatoday.com/opinion-towards-better-child-sex-ratio",
+     "type": "news"
+    },
+    {
+     "id": "s4",
+     "title": "KCR Kits scheme: Over 13.29 lakh people benefited in Telangana",
+     "publisher": "Telangana Today",
+     "year": 2022,
+     "url": "https://telanganatoday.com/kcr-kits-scheme-over-13-29-lakh-people-benefited-in-telangana",
+     "type": "news"
+    },
+    {
+     "id": "s5",
+     "title": "Child birth: How Telangana is improving maternal mortality and bringing down C-sections",
+     "publisher": "Scroll.in",
+     "year": 2019,
+     "url": "https://scroll.in/pulse/916941/scroll_in",
+     "type": "news"
+    },
+    {
+     "id": "s6",
+     "title": "CM Revanth Reddy makes false claims over continuation of past government's schemes",
+     "publisher": "Telangana Today",
+     "year": 2025,
+     "url": "https://telanganatoday.com/cm-revanth-reddy-makes-false-claims-over-continuation-of-past-governments-schemes",
+     "type": "news"
+    },
+    {
+     "id": "s7",
+     "title": "KTR distributes KCR Kits as part of 'Gift a Smile' initiative, criticizes scheme halt",
+     "publisher": "Siasat",
+     "year": 2025,
+     "url": "https://www.siasat.com/ktr-distributes-kcr-kits-as-part-of-gift-a-smile-initiative-criticizes-scheme-halt-3249426",
+     "type": "news"
+    },
+    {
+     "id": "s8",
+     "title": "Pradhan Mantri Matru Vandana Yojana (PMMVY) scheme page and FAQs",
+     "publisher": "Ministry of Women and Child Development",
+     "year": 2026,
+     "url": "https://wcd.gov.in/offerings/pradhan-mantri-matru-vandana-yojana",
+     "type": "government"
+    },
+    {
+     "id": "s9",
+     "title": "KCR Kits scheme stalled in all govt MCH facilities in Hyderabad",
+     "publisher": "Telangana Today",
+     "year": 2024,
+     "url": "https://telanganatoday.com/kcr-kits-scheme-stalled-in-all-govt-mch-facilities-in-hyderabad",
+     "type": "news"
+    },
+    {
+     "id": "s10",
+     "title": "Bihar logged 891 girls per 1,000 boys in 2022, lowest sex ratio at birth (Civil Registration System 2022: 25.44 million births registered)",
+     "publisher": "Business Standard",
+     "year": 2025,
+     "url": "https://www.business-standard.com/india-news/bihar-lowest-sex-ratio-at-birth-2022-crs-report-women-voters-125061100743_1.html",
+     "type": "news"
+    }
+   ],
+   "benefits": {
+    "short_term": [
+     {
+      "text": "₹12,000-13,000 reaches mothers in instalments around birth, plus a kit for the baby (13.3 lakh mothers paid)",
+      "when": "within a year",
+      "basis": "measured",
+      "source": "s4"
+     },
+     {
+      "text": "Families avoid paying private hospital fees for a delivery",
+      "when": "from the first birth",
+      "basis": "expected"
+     }
+    ],
+    "long_term": [
+     {
+      "text": "More births in government hospitals: 49.7% to 57.5% in Telangana, 2019-21 to 2023-24 (cause not proven)",
+      "when": "after 2-6 years",
+      "basis": "measured",
+      "source": "s1"
+     },
+     {
+      "text": "More pregnancies tracked from the first check-up to the baby's vaccines, since payments depend on them",
+      "when": "over 5 years",
+      "basis": "expected"
+     }
+    ]
+   },
+   "funding": {
+    "strain": "moderate",
+    "strain_why": "About ₹21,000 crore a year for all of India (₹18,000 crore cash plus ₹3,000 crore kits), close to the 'heavy' line. A lighter version pays a top-up over PMMVY only in states where most births are private.",
+    "new_money_cr": 21000,
+    "new_money_note": "Upper bound: 1.5 crore public-hospital births × ₹12,000 ≈ ₹18,000 crore, plus kits at about ₹2,056 each ≈ ₹3,000 crore. PMMVY's ₹5,000 for eligible first births and Janani Suraksha Yojana payments would cover part; that share was not worked out.",
+    "routes": [
+     {
+      "route": "central-scheme",
+      "scheme": "Mission Shakti (PMMVY)",
+      "how": "PMMVY already pays eligible mothers ₹5,000 for a first child and ₹6,000 for a second girl; pay the state benefit as a top-up.",
+      "source": "s8"
+     },
+     {
+      "route": "central-scheme",
+      "scheme": "National Health Mission (Janani Suraksha Yojana)",
+      "how": "JSY pays a smaller sum for hospital births; count it toward the total (amounts not re-checked here)."
+     },
+     {
+      "route": "state-budget",
+      "scheme": null,
+      "how": "The rest of the cash and the kit (about ₹2,056 each in Telangana, 2017-2022) is new state money.",
+      "source": "s4"
+     }
+    ],
+    "pays_back": null,
+    "start_small": "Pay a top-up over PMMVY, only for the first two births, in districts where most births are in private hospitals, and fix government maternity wards first. In a state with 5 lakh public births a year, ₹12,000 each is about ₹600 crore."
+   },
+   "politics": {
+    "pitch": "₹12,000 and a baby kit when you give birth in a government hospital",
+    "who": [
+     {
+      "group": "mothers",
+      "why": "Cash at a costly time, and a kit for the newborn"
+     },
+     {
+      "group": "women",
+      "why": "A safe, free birth without private hospital bills"
+     },
+     {
+      "group": "rural-poor",
+      "why": "Covers lost wages and travel around the birth"
+     }
+    ],
+    "visible_in": "At every birth; the kit is seen by the whole family",
+    "visible_months": 9,
+    "visibility": "high",
+    "evidence": [],
+    "watch_out": "A scheme named after one leader is easy for the next government to drop, as reportedly happened in Telangana, so use a neutral name. Costs rise as more births move to government hospitals, and late payments turn a gift into a grievance."
+   }
+  },
+  {
    "id": "telangana-mission-kakatiya",
    "name": "Desilting and repairing every village irrigation tank",
    "official_name": "Mission Kakatiya ('Mana Ooru, Mana Cheruvu'): restoration of minor irrigation tanks, Telangana",
@@ -12858,6 +13704,292 @@
     "visibility": "high",
     "evidence": [],
     "watch_out": "Once started it is very hard to stop: Telangana's 2023 scheme halted after December 2023, and its 2026 relaunch plan with smaller portions drew teachers' complaints. One food-safety scare becomes big news, so fund it as a yearly budget line with strict kitchen checks."
+   }
+  },
+  {
+   "id": "tn-makkalai-thedi-maruthuvam",
+   "name": "Health workers bring BP and sugar medicines to the home",
+   "official_name": "Makkalai Thedi Maruthuvam (MTM, 'Healthcare at people's doorstep'), Tamil Nadu",
+   "short": "Women health volunteers screen adults at home and deliver BP and diabetes medicines every month",
+   "state": "Tamil Nadu",
+   "year": 2021,
+   "sector": "Health",
+   "lesson": false,
+   "summary": "Since August 2021 Tamil Nadu has sent women health volunteers and nurses to people's homes to check adults for high blood pressure (BP), diabetes and some cancers. People found to be ill start treatment at the health centre, then get their BP and diabetes medicines brought home every month. The programme also offers home physiotherapy and palliative care, and in Chennai volunteers are paid ₹500 for each TB case they help find. Most adults have now been checked, but few patients have their BP or sugar under control.",
+   "tags": [
+    "BP",
+    "blood pressure",
+    "diabetes",
+    "sugar",
+    "doorstep health",
+    "free medicines",
+    "NCD",
+    "health volunteer",
+    "home visit",
+    "Tamil Nadu"
+   ],
+   "hero": {
+    "value": "83%",
+    "label": "of adults 30+ had a BP check, two-thirds of checks by MTM staff (state survey)",
+    "source": "s1"
+   },
+   "headline": 0,
+   "evidence_level": "C",
+   "evidence_note": "The evidence is surveys taken at one point in time: a peer-reviewed state-wide household survey (6,856 adults aged 30+ in all 38 districts), two smaller surveys of programme patients, and official counts. None compares people with and without the programme, or before and after it, so its effect on BP and sugar control is not known.",
+   "results": [
+    {
+     "metric": "Adults 30+ checked",
+     "value": "79% (sugar), 83% (BP)",
+     "detail": "State-wide household survey of 6,856 adults aged 30 and above in all 38 districts: 79.4% had been screened for diabetes and 82.6% for high BP; over two-thirds of this screening was done by MTM field staff.",
+     "source": "s1",
+     "verified": true
+    },
+    {
+     "metric": "People diagnosed who are on treatment",
+     "value": "Over 95%",
+     "detail": "Over 95% of people already diagnosed with diabetes or high BP said they were on treatment.",
+     "source": "s1",
+     "verified": true
+    },
+    {
+     "metric": "People with BP or sugar under control (state survey)",
+     "value": "9.8% (sugar), 35.4% (BP)",
+     "detail": "Despite high treatment, few patients had their levels under control in the state-wide survey. Cancer screening was much lower and unequal by caste and income.",
+     "source": "s1",
+     "verified": true
+    },
+    {
+     "metric": "Move from private to public care",
+     "value": "About 30% within a year",
+     "detail": "Roughly 30% of patients moved from private to public care within one year. The programme reached rural and SC/ST communities better than cities and men.",
+     "source": "s1",
+     "verified": true
+    },
+    {
+     "metric": "Control among patients (Villupuram, Cuddalore)",
+     "value": "BP 49%, HbA1c 26% controlled",
+     "detail": "Survey in November 2023 of 1,572 people aged 18-69 on treatment for over six months, drawn from the MTM patient list in one block per district: 49.1% had BP under control and 25.7% had good long-term sugar (HbA1c). About 76% took medicines regularly; over 70% were overweight or obese.",
+     "source": "s2",
+     "verified": true
+    },
+    {
+     "metric": "Control among patients (CoCo-HD baseline)",
+     "value": "BP 55%, sugar 58% controlled",
+     "detail": "March-April 2024 baseline of 4,206 MTM patients in selected blocks (preprint). It used fasting sugar, not HbA1c, so it cannot be compared with the figure above.",
+     "source": "s3",
+     "verified": true
+    },
+    {
+     "metric": "People reached (official)",
+     "value": "1.86 crore → 2 crore (2024)",
+     "detail": "Health department: 1,86,13,872 people by 5 August 2024, including medicines for 92.6 lakh people with high BP, 46.5 lakh with diabetes and 41.4 lakh with both. On 18 December 2024 the health minister said 2 crore people had been reached, against a first target of 1 crore. These count people given services or medicine kits, not people whose BP or sugar is controlled.",
+     "source": "s4,s6",
+     "verified": true
+    },
+    {
+     "metric": "TB case-finding (Chennai)",
+     "value": "₹500 per TB case found",
+     "detail": "The state TB cell trained MTM women volunteers to collect sputum samples and pays each volunteer ₹500 for every confirmed TB case they help detect (WHO India feature, 2023).",
+     "source": "s7",
+     "verified": true
+    }
+   ],
+   "why_it_worked": [
+    "Care goes to the patient: home screening plus monthly doorstep refills remove travel and wage loss, which matter most for older, disabled and rural patients",
+    "Uses an existing women's workforce (Women Health Volunteers via the state women's development corporation) supervised by village health nurses",
+    "Draws on the state's free-medicine procurement system (Tamil Nadu Medical Services Corporation; see separate entry) for monthly refills",
+    "Integrated with TB case-finding, palliative care and dialysis rather than a single-disease programme",
+    "Digital line lists of patients allow follow-up and outside evaluation"
+   ],
+   "replicated_in": [],
+   "status_2026": "Running. The health minister said 2 crore people had been reached by December 2024, double the first target. Later figures were not checked for this entry.",
+   "national_status": "national-weaker",
+   "national_note": "Under the national NCD programme, Ayushman Arogya Mandirs screen adults aged 30 and above for BP, diabetes and three cancers, and a 2025 door-to-door drive aimed to reach all of them. Monthly home delivery of BP and diabetes medicines by paid community volunteers is not a national standard.",
+   "scaling": {
+    "target_group": "Adults with high BP or diabetes, especially older, disabled and rural patients",
+    "target_population": 315000000,
+    "target_unit": "adults with high blood pressure",
+    "target_source": "s3",
+    "unit_cost_inr": null,
+    "unit_cost_basis": "No verified cost",
+    "effect": "Coverage only: about 80% screened and over 95% of those diagnosed on treatment (state survey). No measured effect on control.",
+    "effect_pct": null,
+    "national_estimate": "Cannot be estimated responsibly: control rates are low (9.8% diabetes, 35.4% BP in the state survey) and there is no comparison group, so any national lives-saved figure would be a guess. The case for scaling is access and fairness; better control is still to be proven."
+   },
+   "impact": {
+    "reach": 315000000,
+    "reach_unit": "adults with high blood pressure (many of the 10.1 crore with diabetes also have it)",
+    "reach_source": "s3",
+    "annual_cost_cr": null,
+    "cost_note": "Not estimated: no budget or cost per patient for Tamil Nadu's programme was found in the sources opened.",
+    "outcome_value": null,
+    "outcome_unit": "",
+    "outcome_note": "Not estimated. No study compares BP or sugar control with and without the programme. Control among patients ranges from 9.8% to 58% depending on the survey and test, so any lives-saved figure would be a guess. Reach uses the ICMR-INDIAB estimates of 31.5 crore adults with high BP and 10.1 crore with diabetes, as cited in source s3."
+   },
+   "playbook": {
+    "owner": "State Health Department (Directorate of Public Health) with the state women's development corporation; Union Health Ministry through the national NCD programme",
+    "vehicle": "A state scheme using National Health Mission NCD funds and the state's free-medicine buying system",
+    "steps": [
+     "Make a household list of adults aged 30 and above (Tamil Nadu screens from 18 for some checks), using existing health workers and women's groups.",
+     "Recruit and train women health volunteers with BP machines and glucometers; supervise them through village health nurses and health-centre staff.",
+     "Confirm the diagnosis and start treatment at the health centre or Arogya Mandir, then switch stable patients to monthly home refills.",
+     "Guarantee medicine supply through the state medical services corporation.",
+     "Add home physiotherapy, palliative care and dialysis support for bed-bound patients.",
+     "Track each patient on a digital list and measure control (BP readings, HbA1c), not just screening numbers; pay for an independent evaluation with a comparison group."
+    ],
+    "kpis": [
+     "Share of diagnosed BP patients with BP below 140/90 (programme survey; NFHS adult BP module)",
+     "Share of diagnosed diabetics with HbA1c below 7% (programme survey)",
+     "Share of registered patients who get refills every month (MTM patient list)",
+     "Screening coverage of adults 30+ (NFHS-6; NP-NCD portal)"
+    ],
+    "time_to_impact": "1-2 years for coverage; longer for control and deaths",
+    "risks": [
+     "Counting medicine kits instead of controlled patients (only 9.8% of diabetics controlled in the state survey).",
+     "Weaker reach in cities and among men.",
+     "Low cancer screening, unequal by caste and income.",
+     "Volunteer workload and pay."
+    ]
+   },
+   "caveats": [
+    "No causal or before-after-with-comparison evaluation of BP or sugar control was found",
+    "Beneficiary totals are government statements and count people given medicine kits or services, not controlled patients",
+    "Control-rate estimates differ widely by sample and test (HbA1c vs fasting glucose)"
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "Makkalai Thedi Maruthuvam: evaluating equity in non-communicable disease care through a doorstep primary health program in Tamil Nadu, India. BMC Primary Care (PMC12822032)",
+     "publisher": "BMC / Springer Nature",
+     "year": 2025,
+     "url": "https://bmcprimcare.biomedcentral.com/articles/10.1186/s12875-025-03064-w",
+     "type": "study"
+    },
+    {
+     "id": "s2",
+     "title": "Control Rates and Health-Seeking Behaviour Among People With Diabetes and Hypertension, Tamil Nadu, India: a Community Baseline Survey. J Prim Care Community Health",
+     "publisher": "SAGE",
+     "year": 2026,
+     "url": "https://doi.org/10.1177/21501319261479631",
+     "type": "study"
+    },
+    {
+     "id": "s3",
+     "title": "Hypertension and diabetes control among beneficiaries of a doorstep NCD care programme in Tamil Nadu, India (preprint)",
+     "publisher": "Research Square",
+     "year": 2026,
+     "url": "https://doi.org/10.21203/rs.3.rs-11726872/v1",
+     "type": "study"
+    },
+    {
+     "id": "s4",
+     "title": "1.86 crore people benefitted from Makkalai Thedi Maruthuvam in last 4 years in Tamil Nadu",
+     "publisher": "DT Next",
+     "year": 2024,
+     "url": "https://www.dtnext.in/news/tamilnadu/186-crore-people-benefitted-from-makkalai-thedi-maruthuvam-in-last-4-years-in-tamil-nadu-798235",
+     "type": "news"
+    },
+    {
+     "id": "s6",
+     "title": "Makkalai Thedi Maruthuvam has benefited 2 crore people in Tamil Nadu",
+     "publisher": "DT Next",
+     "year": 2024,
+     "url": "https://www.dtnext.in/news/tamilnadu/makkalai-thedi-maruthuvam-has-benefited-2-crore-people-in-tamil-nadu-815819",
+     "type": "news"
+    },
+    {
+     "id": "s7",
+     "title": "Chennai: Health services at your doorstep",
+     "publisher": "WHO India",
+     "year": 2023,
+     "url": "https://www.who.int/india/news/feature-stories/detail/chennai--health-services-at-your-doorstep",
+     "type": "report"
+    },
+    {
+     "id": "s8",
+     "title": "Union Health Ministry launches Intensified Special NCD Screening Drive to ensure 100% coverage of all individuals aged 30 years and above",
+     "publisher": "Press Information Bureau (Ministry of Health and Family Welfare)",
+     "year": 2025,
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2104884",
+     "type": "government"
+    }
+   ],
+   "benefits": {
+    "short_term": [
+     {
+      "text": "BP and diabetes medicines delivered home; 1.86 crore people served in the first three years",
+      "when": "within a year",
+      "basis": "measured",
+      "source": "s4"
+     },
+     {
+      "text": "About 30% of patients moved from paid private care to free public care within a year",
+      "when": "within a year",
+      "basis": "measured",
+      "source": "s1"
+     },
+     {
+      "text": "Most adults 30+ get a BP and sugar check at home (about 80% in Tamil Nadu)",
+      "when": "within 2 years",
+      "basis": "measured",
+      "source": "s1"
+     }
+    ],
+    "long_term": [
+     {
+      "text": "Fewer strokes, heart attacks and kidney failures, if BP and sugar get controlled; not yet shown",
+      "when": "over 5-15 years",
+      "basis": "expected"
+     },
+     {
+      "text": "Lower state hospital costs from fewer late complications such as dialysis, if control improves",
+      "when": "over 10-15 years",
+      "basis": "expected"
+     }
+    ]
+   },
+   "funding": {
+    "strain": "light",
+    "strain_why": "The national NCD programme under the National Health Mission already pays for screening and free BP and diabetes medicines at Arogya Mandirs. The new cost is mainly volunteer pay and home delivery; no budget for Tamil Nadu's programme was found, so this rating is a judgement.",
+    "new_money_cr": null,
+    "new_money_note": "Cost not known: no budget or cost per patient was found. Medicines and screening fit existing NHM funds; volunteer pay and delivery would be new state money.",
+    "routes": [
+     {
+      "route": "central-scheme",
+      "scheme": "National Health Mission (NP-NCD)",
+      "how": "NP-NCD already funds screening of all adults 30+ at Arogya Mandirs; use it for BP machines, glucometers and medicine supply.",
+      "source": "s8"
+     },
+     {
+      "route": "state-budget",
+      "scheme": null,
+      "how": "Pay for women health volunteers and monthly home delivery, the part no national scheme covers."
+     }
+    ],
+    "pays_back": null,
+    "start_small": "Start home refills for bed-bound, older and disabled patients already diagnosed at Arogya Mandirs, using existing ASHAs or SHG women. Measure BP and sugar control from the first month; cost not known."
+   },
+   "politics": {
+    "pitch": "Your BP and sugar medicines, brought to your door every month",
+    "who": [
+     {
+      "group": "seniors",
+      "why": "No monthly trip to the health centre for refills"
+     },
+     {
+      "group": "patients",
+      "why": "Free medicines and checks for long-term illness at home"
+     },
+     {
+      "group": "rural-poor",
+      "why": "No bus fare or lost wages to collect medicines"
+     }
+    ],
+    "visible_in": "Every month, when the health worker brings the medicines",
+    "visible_months": 6,
+    "visibility": "high",
+    "evidence": [],
+    "watch_out": "Volunteers' pay and workload must be fair or the service stalls. Report how many patients have BP and sugar under control, not just kits handed out, or critics will call it mere distribution."
    }
   },
   {
@@ -13743,6 +14875,353 @@
    }
   },
   {
+   "id": "delhi-mohalla-clinics",
+   "name": "Walk-in neighbourhood clinics with free medicines and tests",
+   "official_name": "Aam Aadmi Mohalla Clinics (AAMC), Delhi; copied as Punjab's Aam Aadmi Clinics",
+   "short": "Small clinics near homes give a free doctor visit, medicines and tests without an appointment",
+   "state": "Delhi",
+   "year": 2015,
+   "sector": "Health",
+   "lesson": false,
+   "summary": "From 2015 Delhi opened small clinics in portable cabins and rented rooms close to people's homes. Anyone can walk in for a free consultation, free medicines and free lab tests, and doctors and pharmacists are paid per patient seen (₹40 and ₹12). Each visit costs little, but the national auditor, the Comptroller and Auditor General (CAG), found one-minute consultations, long closures and missing medicines. Delhi began closing or converting the clinics in 2025, while Punjab copied the idea in 2022 and runs over 800.",
+   "tags": [
+    "mohalla clinic",
+    "free medicines",
+    "doctor",
+    "OPD",
+    "primary health",
+    "urban poor",
+    "Aam Aadmi Clinic",
+    "free tests",
+    "Arogya Mandir",
+    "dawakhana"
+   ],
+   "hero": {
+    "value": "₹159/visit",
+    "label": "full cost of a clinic visit in Delhi, vs ₹1,146 at a private clinic (2019-20)",
+    "source": "s2"
+   },
+   "headline": 0,
+   "evidence_level": "Mixed",
+   "evidence_note": "No study has measured the clinics' effect on health or on what families spend. A costing study shows a very low cost per visit, and patient surveys show high satisfaction and use by poorer people. But the CAG found one-minute consultations, long closures, missing medicines and missed targets. Visit counts are official, and paying staff per patient gives them a reason to inflate counts. The CAG compliance audit itself was not opened; its figures here come from news reports of the audit.",
+   "results": [
+    {
+     "metric": "Cost per outpatient visit (Delhi, 2019-20)",
+     "value": "₹159 vs ₹1,146 (private)",
+     "detail": "Full economic cost per visit, including what patients paid: ₹159 at a mohalla clinic, ₹355 at an urban primary health centre, ₹1,138 at a government hospital and ₹1,146 at a private clinic. The government's own cost was ₹116 a visit. A clinic cost the government about ₹23.71 lakh a year, against ₹86.6 lakh for an urban primary health centre.",
+     "source": "s2",
+     "verified": true
+    },
+    {
+     "metric": "Visits",
+     "value": "1.8 crore visits (2021-22)",
+     "detail": "Over 18 million consultations in 2021-22, about 117 patients per clinic per day (official figures cited in a 2023 peer-reviewed article). 522 clinics were working in December 2022, about one per 60,000 people, against a first target of one per 20,000.",
+     "source": "s5",
+     "verified": true
+    },
+    {
+     "metric": "Who uses them (review of 11 studies)",
+     "value": "About 90% satisfied",
+     "detail": "One-third to two-thirds of users had come to a government primary care facility for the first time. More than half to two-thirds were women, older people or poor. Most lived within a 10-minute walk. Problems: medicines given for short periods and weak record-keeping. The author called for proper outside evaluations.",
+     "source": "s10",
+     "verified": true
+    },
+    {
+     "metric": "Diabetes patients: monthly cost",
+     "value": "₹108 vs ₹718 before",
+     "detail": "Survey of 400 people with type 2 diabetes (2022): mohalla clinic patients spent about ₹108 a month on treatment, against ₹718 before they switched and ₹3,072 for private-clinic patients. Satisfaction was similar (3.79 vs 3.85 out of 5), but private patients got longer consultations and more sugar checks.",
+     "source": "s5",
+     "verified": true
+    },
+    {
+     "metric": "Consultation length (CAG)",
+     "value": "70% got under one minute",
+     "detail": "70% of patients got a consultation of less than one minute (October 2022 to March 2023), according to the CAG audit as reported in the press.",
+     "source": "s3,s4",
+     "verified": true
+    },
+    {
+     "metric": "Closures, medicines, targets (CAG)",
+     "value": "41 of 218 clinics shut",
+     "detail": "In four audited districts, 41 of 218 clinics were closed for 15 days to 23 months because doctors left, were removed or went on leave. None of 74 inspected clinics had all 165 essential medicines, and only 175 of 11,191 required inspections were done (March 2018 to March 2023). 523 clinics were working in March 2023 against a target of 1,000 by March 2017, and only ₹9.78 crore (28%) of ₹35.16 crore set aside for construction was spent.",
+     "source": "s3,s4",
+     "verified": true
+    },
+    {
+     "metric": "Punjab's copy: Aam Aadmi Clinics",
+     "value": "881 clinics (October 2025)",
+     "detail": "Punjab health minister, 19 October 2025 (clinics open since 15 August 2022): 316 urban and 565 rural clinics, 4.20 crore visits and 2.29 crore lab tests, about 73,000 patients a day (83 per clinic), 54% of visits by women. In 2023 Punjab ordered audits of clinics reporting over 80 patients a day after reports of fake patient entries (doctors get ₹50 per patient on top of salary) and planned biometric patient registration.",
+     "source": "s8,s9",
+     "verified": true
+    },
+    {
+     "metric": "Delhi after the 2025 change of government",
+     "value": "About 250 clinics shut",
+     "detail": "In April 2025 Delhi decided to shut about 250 clinics in rented rooms and replace them with Ayushman Arogya Mandirs (AAMs), and planned to turn clinics in portable cabins into AAM sub-centres. In November 2025 the Chief Minister said 168 AAMs were working, with 187 more planned by December.",
+     "source": "s6,s7",
+     "verified": true
+    }
+   ],
+   "why_it_worked": [
+    "Very close to home in dense low-income areas, open six days a week, no appointment",
+    "Consultation, medicines and tests free at one point, removing the main out-of-pocket costs of outpatient care",
+    "Cheap, fast set-up in portacabins and rented rooms, with staff paid per patient",
+    "Popular with women, older people and the poor, who face the biggest barriers to hospital OPDs"
+   ],
+   "replicated_in": [
+    {
+     "state": "Punjab",
+     "scheme": "Aam Aadmi Clinics",
+     "year": 2022,
+     "source": "s8"
+    }
+   ],
+   "status_2026": "Being wound down in Delhi. After the change of government in February 2025, about 250 clinics in rented rooms were ordered shut (April 2025), clinics in portable cabins are to become sub-centres of Ayushman Arogya Mandirs, and the Chief Minister said in November 2025 that 168 Arogya Mandirs were working with 187 more planned. Punjab's Aam Aadmi Clinics are running: 881 clinics in October 2025 (minister's figures).",
+   "national_status": "partial",
+   "national_note": "India's network of about 1.8 lakh Ayushman Arogya Mandirs (October 2025) offers primary care with free medicines and tests, and Delhi is now turning its mohalla clinics into these. Walk-in doctor clinics in crowded city neighbourhoods, with staff paid per patient, are not a national standard. The CAG findings show such clinics also need strong quality checks.",
+   "scaling": {
+    "target_group": "Low-income city residents who now pay for private outpatient care",
+    "target_population": 520000000,
+    "target_unit": "urban residents",
+    "target_source": "s11",
+    "unit_cost_inr": 2371000,
+    "unit_cost_basis": "Government economic cost per clinic per year, Delhi 2019-20 (₹23.71 lakh; Garg and Goyanka, IHD 2022). Per visit: ₹116 to the government, ₹159 including what patients paid.",
+    "effect": "Cost per visit about seven times lower than at a private clinic (₹159 vs ₹1,146, Delhi 2019-20). This is a cost comparison, not a measured health effect.",
+    "effect_pct": null,
+    "national_estimate": "About 8,700 clinics at one per 60,000 urban residents would cost about ₹2,100 crore a year at Delhi's 2019-20 cost. Savings for families depend on visits replacing private ones and on quality holding up."
+   },
+   "impact": {
+    "reach": 520000000,
+    "reach_unit": "people living in towns and cities",
+    "reach_source": "s11",
+    "annual_cost_cr": 2100,
+    "cost_note": "One clinic per 60,000 people (Delhi's actual density in 2022): 52 crore urban residents (2025) ÷ 60,000 ≈ 8,700 clinics. 8,700 × ₹23.71 lakh a year per clinic (government cost, Delhi 2019-20 prices) ≈ ₹2,100 crore a year. At Delhi's first target of one clinic per 20,000 people it would be about three times as much (≈ ₹6,200 crore). Gross: it ignores the urban health centres and Arogya Mandirs that already exist, and prices have risen since 2019-20.",
+    "outcome_value": null,
+    "outcome_unit": "",
+    "outcome_note": "Not estimated. No study has measured the clinics' effect on health or on family spending, and the CAG found serious quality problems. The low cost per visit (₹159 vs ₹1,146 at a private clinic) would save families money only if visits replace private ones and quality holds."
+   },
+   "playbook": {
+    "owner": "State Health Department (Directorate of Health Services) with city and town councils; Union Health Ministry through the National Health Mission (urban component)",
+    "vehicle": "A state scheme inside the Ayushman Arogya Mandir framework, funded by the National Health Mission and untied city grants",
+    "steps": [
+     "Map city wards without nearby free primary care and set a target of one clinic per 20,000-60,000 people.",
+     "Open quickly in portable cabins, rented rooms or community buildings while permanent land is found.",
+     "Staff each clinic with a doctor, nurse or assistant, pharmacist and lab technician; pay a base salary plus a capped per-patient bonus.",
+     "Supply a fixed list of essential medicines through the state's central drug-buying agency, and sign up labs for a fixed list of tests.",
+     "Register patients and prescriptions on tablets, and link clinics to polyclinics and hospitals for referral.",
+     "Build checks in from the first day: a minimum consultation time, patient counts verified by Aadhaar or mobile number, biometric staff attendance (Punjab's fix after fake-patient reports), and regular inspections.",
+     "Brand the clinics as a public service rather than a party symbol, and publish each clinic's visits, medicine stock-outs and closed days every month."
+    ],
+    "kpis": [
+     "Visits per clinic per day, and the share by women, children and older people (clinic software)",
+     "Essential medicines in stock at inspection (state drug logistics system)",
+     "Days closed per clinic per year (HMIS and state MIS)",
+     "Median consultation time (clinic software audit)",
+     "Family spending on outpatient care (NSS health survey; state household survey)"
+    ],
+    "time_to_impact": "Within months for access; years for any measurable health result",
+    "risks": [
+     "Per-patient pay invites inflated counts and rushed consultations (CAG: 70% under one minute; Punjab audits of clinics reporting over 80 patients a day).",
+     "Contract doctors leave and clinics close for months (41 of 218 audited clinics).",
+     "Party branding: in Delhi a change of government led to closures and renaming.",
+     "A parallel system to national primary care, with weak links to follow-up for diabetes and BP."
+    ]
+   },
+   "caveats": [
+    "No causal study of health results or family spending was found.",
+    "Visit counts are official and may be inflated by per-patient pay.",
+    "The CAG compliance audit was tabled by the new government in February 2025 amid political fighting; the audit PDF was not opened and its figures come from news reports.",
+    "Punjab figures are a minister's statements."
+   ],
+   "sources": [
+    {
+     "id": "s2",
+     "title": "Economic Costs for Outpatient Care in Public and Private Facilities in Delhi, India: Implications for Healthcare Policy (Garg and Goyanka), IHD Working Paper 05/2022",
+     "publisher": "Institute for Human Development",
+     "year": 2022,
+     "url": "https://ihdindia.org/wp-content/uploads/2021/06/IHD-Working-Paper-05-2022.pdf",
+     "type": "evaluation"
+    },
+    {
+     "id": "s3",
+     "title": "CAG report flags gaps in AAP's mohalla clinics: '70% of patients got consultations lasting...'",
+     "publisher": "Business Today",
+     "year": 2025,
+     "url": "https://www.businesstoday.in/india/story/cag-report-flags-gaps-in-aaps-mohalla-clinics-70-of-patients-got-consultations-lasting-more-in-delhi-assembly-today-465823-2025-02-25",
+     "type": "news"
+    },
+    {
+     "id": "s4",
+     "title": "Delhi's rented Mohalla Clinics to be shut down",
+     "publisher": "The Asian Age",
+     "year": 2025,
+     "url": "https://www.asianage.com/nation/delhis-rented-mohalla-clinics-to-be-shut-down-1863727",
+     "type": "news"
+    },
+    {
+     "id": "s5",
+     "title": "Patient satisfaction with access, affordability and quality of diabetes care at Mohalla Clinics in Delhi, India. Frontiers in Public Health",
+     "publisher": "Frontiers",
+     "year": 2023,
+     "url": "https://www.frontiersin.org/articles/10.3389/fpubh.2023.1160408/full",
+     "type": "study"
+    },
+    {
+     "id": "s6",
+     "title": "Delhi to Convert Mohalla Clinics into Sub-Centres of Arogya Mandirs",
+     "publisher": "Medical Dialogues",
+     "year": 2025,
+     "url": "https://medicaldialogues.in/amp/news/health/hospital-diagnostics/delhi-to-convert-mohalla-clinics-into-sub-centres-of-arogya-mandirs-151052",
+     "type": "news"
+    },
+    {
+     "id": "s7",
+     "title": "168 Arogya Mandirs functional, 187 more planned, says Rekha",
+     "publisher": "The Tribune",
+     "year": 2025,
+     "url": "https://www.tribuneindia.com/news/delhi/168-arogya-mandirs-functional-187-more-planned-says-rekha",
+     "type": "news"
+    },
+    {
+     "id": "s8",
+     "title": "Over 4.20 crore people got free treatment at Aam Aadmi Clinics in 3 years: Punjab health minister",
+     "publisher": "Devdiscourse (PTI)",
+     "year": 2025,
+     "url": "https://www.devdiscourse.com/article/health/3667853-over-420-crore-people-got-free-treatment-at-aam-aadmi-clinics-in-3-years-punjab-health-minister",
+     "type": "news"
+    },
+    {
+     "id": "s9",
+     "title": "Punjab Govt orders audit of mohalla clinics with patient count of over 80 a day",
+     "publisher": "The Tribune",
+     "year": 2023,
+     "url": "https://www.tribuneindia.com/news/punjab/punjab-govt-orders-audit-of-mohalla-clinics-with-patient-count-of-over-80-a-day-554172",
+     "type": "news"
+    },
+    {
+     "id": "s10",
+     "title": "Access, utilization, perceived quality, and satisfaction with health services at Mohalla (Community) Clinics of Delhi, India (Lahariya). J Family Med Prim Care 9(12) (PMC7928089)",
+     "publisher": "Wolters Kluwer Medknow",
+     "year": 2020,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7928089/",
+     "type": "study"
+    },
+    {
+     "id": "s11",
+     "title": "Urban population, India (indicator SP.URB.TOTL), 2025: 522,441,248",
+     "publisher": "World Bank (World Development Indicators, from UN World Urbanization Prospects)",
+     "year": 2026,
+     "url": "https://api.worldbank.org/v2/country/IND/indicator/SP.URB.TOTL?format=json&date=2025",
+     "type": "data"
+    },
+    {
+     "id": "s12",
+     "title": "Update on Ayushman Arogya Mandir (AAMs): 1,80,906 operationalised as on 31 October 2025",
+     "publisher": "Press Information Bureau (Ministry of Health and Family Welfare)",
+     "year": 2025,
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2200794",
+     "type": "government"
+    },
+    {
+     "id": "s13",
+     "title": "Report Summary: Report of the 16th Finance Commission for 2026-31",
+     "publisher": "PRS Legislative Research",
+     "year": 2026,
+     "url": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31",
+     "type": "report"
+    }
+   ],
+   "benefits": {
+    "short_term": [
+     {
+      "text": "A free doctor, medicines and tests within a 10-minute walk for most users",
+      "when": "from the week a clinic opens",
+      "basis": "measured",
+      "source": "s10"
+     },
+     {
+      "text": "Diabetes patients' own monthly costs fell from about ₹718 to ₹108 after switching to a clinic",
+      "when": "within months",
+      "basis": "measured",
+      "source": "s5"
+     },
+     {
+      "text": "Women, older and poorer people, who find hospital queues hardest, make most of the visits",
+      "when": "from the first year",
+      "basis": "measured",
+      "source": "s10"
+     }
+    ],
+    "long_term": [
+     {
+      "text": "Each visit cost the government ₹116, against ₹178 at an urban health centre (Delhi, 2019-20)",
+      "when": "every year it runs",
+      "basis": "measured",
+      "source": "s2"
+     },
+     {
+      "text": "Fewer people crowd big hospital outpatient departments for minor illness",
+      "when": "over 5-10 years",
+      "basis": "expected"
+     },
+     {
+      "text": "Lower family spending on doctors and medicines, if quality holds",
+      "when": "over 5-10 years",
+      "basis": "expected"
+     }
+    ]
+   },
+   "funding": {
+    "strain": "light",
+    "strain_why": "About ₹2,100 crore a year for all towns and cities at one clinic per 60,000 people, under ₹5,000 crore. Much of it can come from National Health Mission Arogya Mandir money that states are not fully spending.",
+    "new_money_cr": 2100,
+    "new_money_note": "Upper bound: 8,700 clinics × ₹23.71 lakh (Delhi 2019-20) ≈ ₹2,100 crore a year if none of it came from existing funds. In 2024-25 NHM approved ₹3,051 crore for Arogya Mandirs but states spent ₹1,211 crore, and half of city councils' basic Finance Commission grant is untied, so real new money could be much lower.",
+    "routes": [
+     {
+      "route": "central-scheme",
+      "scheme": "National Health Mission (Ayushman Arogya Mandir)",
+      "how": "Run the clinics as urban Arogya Mandirs; NHM approved ₹3,051 crore for these in 2024-25 but states spent only ₹1,211 crore.",
+      "source": "s12"
+     },
+     {
+      "route": "finance-commission",
+      "scheme": "16th Finance Commission basic grants to urban local bodies (2026-31)",
+      "how": "Half of each city council's basic grant is untied and can pay rent, staff or medicines for ward clinics.",
+      "source": "s13"
+     },
+     {
+      "route": "state-budget",
+      "scheme": null,
+      "how": "Per-patient pay for doctors and any test list wider than the national package."
+     }
+    ],
+    "pays_back": null,
+    "start_small": "Open 100 clinics in the poorest wards of one or two big cities, with patient checks built in from day one. About ₹24 crore a year at Delhi's 2019-20 cost of ₹23.71 lakh per clinic."
+   },
+   "politics": {
+    "pitch": "A free doctor and free medicines in your own neighbourhood",
+    "who": [
+     {
+      "group": "urban-poor",
+      "why": "Free care close to home, without losing a day of wages"
+     },
+     {
+      "group": "women",
+      "why": "Women make most visits (54% in Punjab)"
+     },
+     {
+      "group": "seniors",
+      "why": "A short walk instead of long hospital queues"
+     }
+    ],
+    "visible_in": "From the week a clinic opens nearby; people pass it every day",
+    "visible_months": 3,
+    "visibility": "high",
+    "evidence": [],
+    "watch_out": "In Delhi the clinics were tied to one party and were shut or renamed after the government changed, so give them a neutral public name. Per-patient pay led to fake-patient claims in Punjab and one-minute consultations in Delhi, which critics will use unless checks start on day one."
+   }
+  },
+  {
    "id": "fare-free-bus-travel-women",
    "name": "Free bus rides for women",
    "official_name": "Fare-free bus travel for women (Delhi 'Pink Ticket' 2019; Tamil Nadu 'Vidiyal Payanam' 2021, now 'Vettri Payanam'; Karnataka 'Shakti' 2023; Telangana 'Mahalakshmi' 2023; Andhra Pradesh 'Stree Shakti' 2025)",
@@ -14541,6 +16020,269 @@
     "visibility": "high",
     "evidence": [],
     "watch_out": "Farmers dislike rationing, and in Gujarat water buyers paid 30-50% more, so plan help for small farmers and the landless who buy water. The biggest risk is raising farm hours later under pressure, which wipes out the savings."
+   }
+  },
+  {
+   "id": "kerala-public-education-rejuvenation-kite",
+   "name": "Hi-tech classrooms and a drive to save public schools",
+   "official_name": "Pothu Vidyabhyasa Samrakshana Yajnam (Public Education Rejuvenation Mission) with KITE hi-tech classrooms, Kerala",
+   "short": "Upgrading government school classrooms and buildings to win back pupils from private schools",
+   "state": "Kerala",
+   "year": 2017,
+   "sector": "Education",
+   "lesson": false,
+   "summary": "In January 2017, as fewer children joined government and aided schools, Kerala launched a mission to protect its public schools. Parents, old students and local councils pledged to support their school, one school per assembly seat got ₹5 crore of state money for upgrades, and the state's school-technology company KITE fitted 45,000 classrooms in 4,752 schools with a projector, screen, laptop and internet. Enrolment rose for two years, partly because unrecognised private schools were closed, but Class 1 admissions have fallen every year since 2021-22.",
+   "tags": [
+    "government school",
+    "smart classroom",
+    "hi-tech classroom",
+    "digital education",
+    "enrolment",
+    "KITE",
+    "school infrastructure",
+    "public school",
+    "sarkari school",
+    "computer lab"
+   ],
+   "hero": {
+    "value": "45,000",
+    "label": "classrooms in 4,752 public schools fitted with projector, laptop and internet",
+    "source": "s1"
+   },
+   "headline": 0,
+   "evidence_level": "Mixed",
+   "evidence_note": "No study has measured effects on learning. Enrolment rose in 2017-2019, but officials said the closure of unrecognised private schools helped. Since 2021-22 Class 1 admissions to public schools have fallen every year while private unaided admissions rose, and the ASER household survey shows a sharp fall from a 2022 peak; the state says fewer births explain this. Recent figures are ministers' statements reported in the press.",
+   "results": [
+    {
+     "metric": "Hi-tech classrooms",
+     "value": "45,000 in 4,752 schools",
+     "detail": "KITE's figure for government and aided high and higher-secondary schools. KITE says over 43 lakh students and 1.7 lakh teachers have benefited from its technology work.",
+     "source": "s1",
+     "verified": true
+    },
+    {
+     "metric": "New admissions, 2018-19",
+     "value": "+40,000 on previous year",
+     "detail": "A little over 1.8 lakh children joined public schools in Classes 1-9 in 2018-19 (70,644 in government and 1,15,327 in aided schools), about 40,000 more than the year before. The director of public instruction called it the first rise in 25 years.",
+     "source": "s2",
+     "verified": true
+    },
+    {
+     "metric": "Other cause: private school closures",
+     "value": "1,585 schools told to close",
+     "detail": "1,585 unrecognised private schools were served closure notices the year before; the director said their pupils may have moved to public schools.",
+     "source": "s2",
+     "verified": true
+    },
+    {
+     "metric": "Class 1 admissions, government + aided",
+     "value": "3.06 lakh → 2.34 lakh",
+     "detail": "3,05,824 in 2021-22 and 2,34,476 in 2025-26: five falls in a row, 71,348 fewer in all, the biggest (37,522) in 2022-23. Unaided private Class 1 admissions rose from 34,866 (2022-23) to 47,863 (2025-26).",
+     "source": "s3",
+     "verified": true
+    },
+    {
+     "metric": "Classes 2-10, government + aided (2025-26)",
+     "value": "+40,906",
+     "detail": "Enrolment in Classes 2-10 of government and aided schools rose from 28,86,607 to 29,27,513 in 2025-26 even as Class 1 admissions fell (minister's figures).",
+     "source": "s3",
+     "verified": true
+    },
+    {
+     "metric": "ASER: children 6-14 in government schools",
+     "value": "64.5% → 44.5%",
+     "detail": "2022 to 2024, ASER household survey as reported by Onmanorama. 2022 was a post-Covid peak, and households may not class Kerala's many aided schools as 'government'.",
+     "source": "s4",
+     "verified": true
+    },
+    {
+     "metric": "Fewer births",
+     "value": "5.5 lakh → 4.8 lakh",
+     "detail": "The education minister's explanation for falling Class 1 admissions: births in Kerala fell from 5.5 lakh (2009) to 4.8 lakh (2019).",
+     "source": "s4",
+     "verified": true
+    }
+   ],
+   "why_it_worked": [
+    "Used an existing, capable state ed-tech agency (IT@School, later KITE) to install and maintain equipment at scale",
+    "Mobilised parents, alumni and local governments around 'their' public school, not just a top-down upgrade",
+    "Visible physical upgrades (classrooms, buildings) that changed how parents saw government schools",
+    "Covered both government and aided schools, which together form Kerala's public system"
+   ],
+   "replicated_in": [],
+   "status_2026": "Running. KITE posted a new government order on buying equipment for schools dated 14 October 2026. Class 1 admissions to government and aided schools fell for a fifth year in 2025-26, while enrolment in Classes 2-10 rose.",
+   "national_status": "partial",
+   "national_note": "Central schemes such as Samagra Shiksha and PM SHRI also pay for school upgrades and digital classrooms, but their rules were not checked for this entry. What Kerala added is a state-owned company that buys, installs, trains and maintains at scale, tied to a local campaign to support public schools.",
+   "scaling": {
+    "target_group": "Government-school students in states losing pupils to low-fee private schools",
+    "target_population": 121600000,
+    "target_unit": "children in government schools",
+    "target_source": "s5",
+    "unit_cost_inr": null,
+    "unit_cost_basis": "Not verified",
+    "effect": "No measured learning or enrolment effect that can be credited to the mission.",
+    "effect_pct": null,
+    "national_estimate": "Not estimated: the enrolment rise was short-lived and partly due to closing unrecognised schools, and there is no learning evidence. Treat it as a model for delivery capacity (a state school-technology agency), not as a proven way to raise enrolment or learning."
+   },
+   "impact": {
+    "reach": 121600000,
+    "reach_unit": "children in government schools",
+    "reach_source": "s5",
+    "annual_cost_cr": null,
+    "cost_note": "Not estimated: total spending on the hi-tech classrooms and the mission was not found. Only the ₹5 crore of state money per flagship school (one per assembly seat) is known.",
+    "outcome_value": null,
+    "outcome_unit": "",
+    "outcome_note": "Not estimated: no effect on learning or lasting effect on enrolment has been measured."
+   },
+   "playbook": {
+    "owner": "State General Education Department with a state education-technology agency (the KITE model)",
+    "vehicle": "A state mission paid from state plan funds, MP and MLA local area development funds (for flagship schools) and Samagra Shiksha digital-classroom grants",
+    "steps": [
+     "Set up or strengthen a state-owned agency to buy, install and maintain classroom technology and train teachers to use it.",
+     "Launch a school-level campaign with local councils, parents and old students pledging to support their public school.",
+     "Upgrade one flagship school per assembly seat with matched state and MP/MLA funds.",
+     "Equip secondary classrooms first (projector, screen, laptop, internet), then primary-school labs.",
+     "Track enrolment by class and school type every year, and learning results, not just equipment installed.",
+     "Pay for an independent evaluation of learning effects before spending more."
+    ],
+    "kpis": [
+     "Class 1 and total enrolment in government and aided schools (UDISE+; state sixth-working-day count)",
+     "Share of children aged 6-14 in government schools (ASER)",
+     "Working hi-tech classrooms and repair time (KITE MIS)",
+     "Learning results in Classes 3, 6 and 9 (PARAKH Rashtriya Sarvekshan)"
+    ],
+    "time_to_impact": "1-2 years for enrolment, if at all; learning effects not measured",
+    "risks": [
+     "Equipment without changes in teaching does not raise learning.",
+     "Enrolment gains can reverse (Kerala's Class 1 admissions fell five years running from 2021-22).",
+     "Falling births can hide or swamp any effect.",
+     "Repair and replacement costs come back every few years after the first purchase."
+    ]
+   },
+   "caveats": [
+    "No causal evidence on learning or enrolment",
+    "Early enrolment rise coincided with closure of unrecognised private schools",
+    "Recent enrolment figures are ministerial statements reported in the press",
+    "ASER figures for Kerala depend on how households classify aided schools"
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "KITE (Kerala Infrastructure and Technology for Education) home page",
+     "publisher": "KITE, Government of Kerala",
+     "year": 2026,
+     "url": "https://kite.kerala.gov.in/KITE/",
+     "type": "government"
+    },
+    {
+     "id": "s2",
+     "title": "Education reform: Kerala's public schools see rise in student enrolments for first time in 25 years",
+     "publisher": "Scroll.in",
+     "year": 2018,
+     "url": "https://scroll.in/article/884082/scroll_in",
+     "type": "news"
+    },
+    {
+     "id": "s3",
+     "title": "Class One admissions to government schools drop for 5th consecutive year",
+     "publisher": "Onmanorama",
+     "year": 2025,
+     "url": "https://www.onmanorama.com/news/kerala/2025/06/17/kerala-school-enrollment-decline-class-one.html",
+     "type": "news"
+    },
+    {
+     "id": "s4",
+     "title": "Student enrolment in govt schools drops from 64.5% to 44.5% in Kerala: Survey",
+     "publisher": "Onmanorama",
+     "year": 2025,
+     "url": "https://www.onmanorama.com/news/kerala/2025/01/30/kerala-school-lead-smartphone-access-majority-social-media-survey.amp.html",
+     "type": "news"
+    },
+    {
+     "id": "s5",
+     "title": "Government Schools Account for 70% of All Schools but Less Than 50% Enrolments (UDISE+ 2024-25: 1,216 lakh children in government schools)",
+     "publisher": "Factly",
+     "year": 2025,
+     "url": "https://factly.in/government-schools-account-for-70-of-all-schools-but-less-than-50-enrolments",
+     "type": "news"
+    }
+   ],
+   "benefits": {
+    "short_term": [
+     {
+      "text": "Children learn with a projector, laptop and internet in 45,000 classrooms",
+      "when": "within 1-2 years",
+      "basis": "measured",
+      "source": "s1"
+     },
+     {
+      "text": "Admissions to public schools rose by 40,000 in 2018-19, partly because private schools closed",
+      "when": "within 2 years",
+      "basis": "measured",
+      "source": "s2"
+     }
+    ],
+    "long_term": [
+     {
+      "text": "A state agency that can buy, install and repair school technology for years",
+      "when": "over 5-10 years",
+      "basis": "expected"
+     },
+     {
+      "text": "Better digital skills for students, if teachers use the equipment well; learning not yet measured",
+      "when": "over 5-10 years",
+      "basis": "expected"
+     }
+    ]
+   },
+   "funding": {
+    "strain": "moderate",
+    "strain_why": "The cost is not known. It is mostly one-time equipment plus yearly repairs and internet, which can be phased and paid largely from existing school capital funds.",
+    "new_money_cr": null,
+    "new_money_note": "Cost not known: total spending on Kerala's hi-tech classrooms was not found. Only the ₹5 crore of state money per flagship school (one per assembly seat) is known.",
+    "routes": [
+     {
+      "route": "central-scheme",
+      "scheme": "Samagra Shiksha",
+      "how": "Its digital-classroom and ICT lab support can pay for equipment in government schools (rules not re-checked here)."
+     },
+     {
+      "route": "mla-funds",
+      "scheme": null,
+      "how": "Kerala asked MPs and MLAs to match ₹5 crore of state money for one flagship school per assembly seat.",
+      "source": "s2"
+     },
+     {
+      "route": "capex-loans",
+      "scheme": null,
+      "how": "The Centre's 50-year interest-free capital loans can pay for buildings and equipment, not running costs (not re-checked here)."
+     },
+     {
+      "route": "csr",
+      "scheme": null,
+      "how": "Companies can fund classroom equipment and repairs, since education is a CSR area."
+     }
+    ],
+    "pays_back": null,
+    "start_small": "Equip secondary classrooms in a few districts through one state agency that also trains teachers and does repairs, and measure learning before expanding. Cost not known."
+   },
+   "politics": {
+    "pitch": "Our government school, as good as any private school",
+    "who": [
+     {
+      "group": "parents",
+      "why": "A free school they can be proud to send children to"
+     },
+     {
+      "group": "students",
+      "why": "Modern classrooms with projectors and internet"
+     }
+    ],
+    "visible_in": "Within a year: new classrooms and equipment parents can see",
+    "visible_months": 12,
+    "visibility": "medium",
+    "evidence": [],
+    "watch_out": "Equipment that breaks or sits unused becomes a symbol of waste, so budget for repairs and teacher training. Enrolment can still fall as births fall, so do not promise numbers you cannot control."
    }
   },
   {

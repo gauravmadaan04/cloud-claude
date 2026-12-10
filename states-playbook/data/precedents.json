@@ -587,6 +587,56 @@
      "type": "other"
     }
    ]
+  },
+  {
+   "id": "tamil-nadu-free-accident-care",
+   "state": "Tamil Nadu",
+   "state_scheme": "Innuyir Kappom: Nammai Kakkum 48",
+   "state_scheme_full": "Innuyir Kappom: Nammai Kakkum 48: free treatment for any road accident victim for the first 48 hours at listed hospitals",
+   "state_year": 2021,
+   "national_scheme": "Cashless treatment for road accident victims (PM-RAHAT)",
+   "national_scheme_full": "Cashless Treatment of Road Accident Victims Scheme, 2025, paid from the Motor Vehicle Accident Fund and run by the National Health Authority; named PM-RAHAT in 2026",
+   "national_year": 2025,
+   "story": "Since 18 December 2021 Tamil Nadu has paid listed government and private hospitals to treat any road accident victim free for the first 48 hours, first up to ₹1 lakh and later up to ₹2 lakh, so no family or passer-by has to pay first. By January 2025 it had treated 3.23 lakh people at a cost of ₹282 crore, and the 5 lakh-th victim was treated in January 2026. Since 5 May 2025 a national scheme pays up to ₹1.5 lakh per victim for 7 days. Tamil Nadu was an early large-scale example; our sources do not show that the national scheme was modelled on it.",
+   "national_scale": "All of India since 5 May 2025: up to ₹1.5 lakh per victim for 7 days at designated hospitals, for victims admitted within 24 hours of the crash. The open problem now is getting hospitals signed up and used.",
+   "link_strength": "pioneer-only",
+   "sources": [
+    {
+     "title": "A transforming emergency care in Tamil Nadu: a narrative review of the Innuyir Kappom Thittam - Nammai Kakkum 48 Scheme (Sreenivasalu et al.)",
+     "publisher": "International Journal of Community Medicine and Public Health",
+     "year": 2026,
+     "url": "https://www.ijcmph.com/index.php/ijcmph/article/view/16519",
+     "type": "study"
+    },
+    {
+     "title": "Over 3.22 lakh benefited from Innuyir Kappom scheme, more private hospitals are getting enlisted: TN govt",
+     "publisher": "DT Next",
+     "year": 2025,
+     "url": "https://www.dtnext.in/amp/story/news/tamilnadu/over-322-lakh-benefited-from-innuyir-kappom-scheme-more-private-hospitals-are-getting-enlisted-tn-govt-819976",
+     "type": "news"
+    },
+    {
+     "title": "SRM Medical College Hospital & Research Centre Treats 5,00,000th Beneficiary Under Innuyir Kappom - Nammai Kakkum 48 Scheme",
+     "publisher": "SRM Institute of Science and Technology",
+     "year": 2026,
+     "url": "https://medical.srmist.edu.in/news/srm-medical-college-hospital-research-centretreats-500000th-beneficiary-under-innuyir-kappom-nammai-kakkum-48-scheme/",
+     "type": "report"
+    },
+    {
+     "title": "Road accident victims across India can avail cashless treatment of up to ₹1.5 lakh",
+     "publisher": "Telangana Today (PTI)",
+     "year": 2025,
+     "url": "https://telanganatoday.com/road-accident-victims-across-india-can-avail-cashless-treatment-of-up-to-rs-1-5-lakh",
+     "type": "news"
+    },
+    {
+     "title": "PM-RAHAT (Prime Minister - Road Accident victims' Hospitalisation & Assured Treatment) scheme page",
+     "publisher": "West Khasi Hills District, Government of Meghalaya",
+     "year": 2026,
+     "url": "https://westkhasihills.gov.in/scheme/prime-minister-road-accident-victims-hospitalisation-assured-treatment-pm-rahat/",
+     "type": "government"
+    }
+   ]
   }
  ]
 }
