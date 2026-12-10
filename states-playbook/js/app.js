@@ -1039,12 +1039,13 @@ function bindImpact() {
     const costed = sel.filter((p) => p.cost_cr != null);
     const gross = costed.filter((p) => p.cost_cr > 0).reduce((s, p) => s + p.cost_cr, 0);
     const saves = costed.filter((p) => p.cost_cr < 0).reduce((s, p) => s - p.cost_cr, 0);
-    const net = gross - saves;
     const reach = sel.reduce((s, p) => s + (p.impact?.reach || 0), 0);
     const notCosted = sel.length - costed.length;
-    const pctExp = fiscal.gg_exp_cr ? (net / fiscal.gg_exp_cr) * 100 : null;
-    const pctGdp = fiscal.gdp_cr ? (net / fiscal.gdp_cr) * 100 : null;
-    const perHead = pop ? (Math.abs(net) * 1e7) / pop : null;
+    const nSaving = costed.filter((p) => p.cost_cr < 0).length;
+    // Savings are estimates with their own caveats, so they are shown beside the cost, never netted into it.
+    const pctExp = fiscal.gg_exp_cr ? (gross / fiscal.gg_exp_cr) * 100 : null;
+    const pctGdp = fiscal.gdp_cr ? (gross / fiscal.gdp_cr) * 100 : null;
+    const perHead = pop ? (gross * 1e7) / pop : null;
     const withNew = sel.filter((p) => Number.isFinite(p.funding?.new_money_cr));
     const newMoney = withNew.reduce((t, p) => t + p.funding.new_money_cr, 0);
     const quickN = sel.filter((p) => p.months != null && p.months <= 12).length;
@@ -1055,12 +1056,14 @@ function bindImpact() {
     const bars = costed.filter((p) => p.cost_cr !== 0).sort((a, b) => Math.abs(b.cost_cr) - Math.abs(a.cost_cr))
       .map((p) => ({ label: p.name, value: p.cost_cr, href: `#/policy/${p.id}` }));
     view().querySelector('#ss-n').textContent = plural(sel.length, 'idea', 'ideas');
-    view().querySelector('#ss-c').textContent = net < 0 ? `saves ${fmtCrore(-net)} a year` : `${fmtCrore(net)} a year`;
+    view().querySelector('#ss-c').textContent = `${fmtCrore(gross)} a year${saves ? `, saves ${fmtCrore(saves)}` : ''}`;
     out.innerHTML = !sel.length ? '<div class="empty">Choose at least one idea, or start with a ready-made package.</div>' : `
       <div class="totals" aria-live="polite">
         <div><span class="l">Ideas chosen</span><b>${sel.length}</b><div class="d">${notCosted ? `${notCosted} without a cost estimate` : 'All have a cost estimate'}</div></div>
-        <div><span class="l">${net < 0 ? 'Saves each year' : 'Cost each year'}</span><b>${fmtCrore(Math.abs(net))}</b>
-          <div class="d">${perHead != null ? `About ${fmtRupees(perHead)} per Indian a year. ` : ''}${pctExp != null ? `${fmtPct(Math.abs(pctExp), 2)} of what all governments spend.` : ''}</div></div>
+        <div><span class="l">Cost each year</span><b>${fmtCrore(gross)}</b>
+          <div class="d">${perHead != null ? `About ${fmtRupees(perHead)} per Indian a year. ` : ''}${pctExp != null ? `${fmtPct(pctExp, 2)} of what all governments spend.` : ''}</div></div>
+        ${saves ? `<div><span class="l">Saves each year</span><b>${fmtCrore(saves)}</b>
+          <div class="d">From ${plural(nSaving, 'idea', 'ideas')} that cut waste. An estimate, shown apart from the cost; see the idea for its caveats.</div></div>` : ''}
         <div><span class="l">People and places reached</span><b>${fmtCount(reach)}</b><div class="d">Added up across ideas, so one person can count more than once</div></div>
         ${withNew.length ? `<div><span class="l">${newMoney < 0 ? 'Saves, after existing funds' : 'New money, after existing funds'}</span><b>${fmtCrore(Math.abs(newMoney))}</b>
           <div class="d">A year, for the ${plural(withNew.length, 'idea', 'ideas')} with an estimate, after using money that already exists for the same purpose.</div></div>` : ''}
