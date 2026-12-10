@@ -128,7 +128,8 @@ for (const [i, p] of (pol.policies || []).entries()) {
     if (po.visible_months != null && !isNum(po.visible_months)) err(at, 'politics.visible_months must be a number');
     for (const g of po.who || []) if (!GROUPS.includes(g.group)) err(at, `politics.who group "${g.group}" not in the list`);
     for (const [j, x] of (po.evidence || []).entries()) {
-      if (!VOTE_EVIDENCE.includes(x.strength)) err(at, `politics.evidence[${j}] strength "${x.strength}"`);
+      if (x.kind != null && !['vote', 'opinion'].includes(x.kind)) err(at, `politics.evidence[${j}] kind "${x.kind}" (vote or opinion)`);
+      if (x.kind !== 'opinion' && !VOTE_EVIDENCE.includes(x.strength)) err(at, `politics.evidence[${j}] strength "${x.strength}"`);
       if (!x.source) warn(at, `politics.evidence[${j}] has no source`);
       ref(x.source, `politics.evidence[${j}]`);
     }

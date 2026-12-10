@@ -4,6 +4,436 @@
  "central_schemes": [],
  "fiscal_context": [],
  "principles": [],
- "lessons": [],
+ "lessons": [
+  {
+   "id": "incumbency-is-a-hurdle",
+   "title": "Re-election is hard: many state governments lose",
+   "text": "A careful study of state elections from 1975 to 2003 found that sitting MLAs in close contests were less likely to win than challengers. Ruling parties still lose often: in the 2026 round, three of five governments fell (West Bengal, Kerala, Tamil Nadu) while Assam and Puducherry re-elected theirs. A good policy improves the odds; it does not cancel this headwind.",
+   "strength": "strong",
+   "examples": [
+    "2026: governments lost in West Bengal, Kerala and Tamil Nadu; kept in Assam and Puducherry",
+    "Odisha 2024: BJD lost after 24 years (78 seats BJP, 51 BJD)",
+    "Delhi 2025: AAP lost after 10 years"
+   ],
+   "sources": [
+    {
+     "title": "The disadvantaged incumbents: estimating incumbency effects in Indian state legislatures (Public Choice 138, 2009)",
+     "publisher": "Public Choice (Springer); abstract via IDEAS/RePEc",
+     "year": 2009,
+     "url": "https://ideas.repec.org/a/kap/pubcho/v138y2009i1p9-27.html",
+     "type": "study"
+    },
+    {
+     "title": "State verdicts redraw India's political map (Sanjay Kumar)",
+     "publisher": "The Tribune",
+     "year": 2026,
+     "url": "https://www.tribuneindia.com/news/comment/implication-of-verdict-2026-on-national-politics/",
+     "type": "news"
+    },
+    {
+     "title": "BJP Sweeps Odisha After Landslide Victory, Ends 24-Year Rule Of Naveen Patnaik's BJD",
+     "publisher": "Outlook (PTI)",
+     "year": 2024,
+     "url": "https://outlookindia.com/elections/bjp-sweeps-odisha-after-landslide-victory-ends-24-year-rule-of-naveen-patnaiks-bjd",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "id": "growth-helps-since-2000",
+   "title": "Voters have rewarded growth more since about 2000",
+   "text": "Across 1980-2012, faster state growth showed no overall link with re-election, but since 2000 higher growth has been linked to better results for ruling parties. In the 2009 Lok Sabha polls, candidates of ruling parties in fast-growing states did much better. These are statistical associations, not proof, and the effect is uneven: Chandrababu Naidu lost in 2004 despite praise for his economic management.",
+   "strength": "suggestive",
+   "examples": [
+    "2009 Lok Sabha: ruling-party candidates did better in high-growth states",
+    "Andhra Pradesh 2004: Naidu, the 'CEO chief minister', lost (alliances, caste and a pro-rich image also mattered)"
+   ],
+   "sources": [
+    {
+     "title": "Does Good Economics Make Good Politics? Evidence from Indian States (India Review)",
+     "publisher": "Carnegie Endowment for International Peace",
+     "year": 2015,
+     "url": "https://carnegieendowment.org/posts/2015/09/does-good-economics-make-good-politics-evidence-from-indian-states",
+     "type": "study"
+    },
+    {
+     "title": "Does Good Economics Mean Good Politics in India?",
+     "publisher": "Carnegie Endowment for International Peace (Milan Vaishnav, Reedy Swanson)",
+     "year": 2013,
+     "url": "https://carnegieendowment.org/india/research/2013/12/does-good-economics-mean-good-politics-in-india",
+     "type": "report"
+    },
+    {
+     "title": "Growth and election outcomes in a developing country (MPRA working paper; published in Economics & Politics 26(2), 2014)",
+     "publisher": "Poonam Gupta and Arvind Panagariya; IDEAS/RePEc",
+     "year": 2011,
+     "url": "https://ideas.repec.org/p/pra/mprapa/34322.html",
+     "type": "study"
+    },
+    {
+     "title": "Does Good Economics Mean Good Politics in India?",
+     "publisher": "Carnegie Endowment for International Peace (Milan Vaishnav, Reedy Swanson)",
+     "year": 2013,
+     "url": "https://carnegieendowment.org/india/research/2013/12/does-good-economics-mean-good-politics-in-india",
+     "type": "report"
+    }
+   ]
+  },
+  {
+   "id": "delivery-quality-matters",
+   "title": "Big schemes help only if they are run well",
+   "text": "A regression-discontinuity study of the rural job guarantee (NREGA) found that districts with longer exposure to the programme gave the ruling party less support, not more. The author's best explanation is that voters judged the government on how well the scheme was run. Launching a scheme is not enough; poor delivery can cost votes.",
+   "strength": "strong",
+   "examples": [
+    "NREGA phases and the 2009 Lok Sabha election"
+   ],
+   "sources": [
+    {
+     "title": "The Dynamic Electoral Returns of a Large Antipoverty Program (Review of Economics and Statistics 103(5), 2021)",
+     "publisher": "MIT Press; abstract via IDEAS/RePEc",
+     "year": 2021,
+     "url": "https://ideas.repec.org/a/tpr/restat/v103y2021i5p803-817.html",
+     "type": "study"
+    }
+   ]
+  },
+  {
+   "id": "private-benefits-over-public-goods",
+   "title": "Personal benefits move votes more than shared public works",
+   "text": "In rural West Bengal, households rewarded the ruling party for benefits that went to them personally (houses, pensions, jobs) but not for village roads or other public works, even though they said they benefited from both. National survey data for 2019 found only some schemes linked to higher votes for the party in power, and pension and NREGA recipients were less likely to back it. Effects are real but modest and vary by scheme.",
+   "strength": "mixed",
+   "examples": [
+    "West Bengal panchayats: welfare benefits rewarded, public goods not",
+    "2019 Lok Sabha: Ujjwala, Jan Dhan and Awas Yojana beneficiaries leaned BJP; pension and NREGA recipients did not"
+   ],
+   "sources": [
+    {
+     "title": "How Do Voters Respond to Welfare Vis-a-Vis Public Good Programs? Theory and Evidence of Political Clientelism (NBER WP 32158; Quantitative Economics 2024)",
+     "publisher": "Pranab Bardhan, Sandip Mitra, Dilip Mookherjee, Anusha Nath; abstract via IDEAS/RePEc",
+     "year": 2024,
+     "url": "https://ideas.repec.org/p/nbr/nberwo/32158.html",
+     "type": "study"
+    },
+    {
+     "title": "The BJP's Welfare Schemes: Did They Make a Difference in the 2019 Elections? (Studies in Indian Politics 7(2))",
+     "publisher": "Rajeshwari Deshpande, Louise Tillin, K.K. Kailash; abstract via EconPapers",
+     "year": 2019,
+     "url": "https://econpapers.repec.org/RePEc:sae:indpol:v:7:y:2019:i:2:p:219-233",
+     "type": "study"
+    },
+    {
+     "title": "Declining Clientelism of Welfare Benefits? Targeting and Political Competition-based Evidence from an Indian State (revised September 2024)",
+     "publisher": "Pushkar Maitra, Sandip Mitra, Dilip Mookherjee, Sujata Visaria (working paper, Boston University)",
+     "year": 2024,
+     "url": "https://people.bu.edu/dilipm/wkpap/Rootfile_WBElection.pdf",
+     "type": "study"
+    }
+   ]
+  },
+  {
+   "id": "cash-for-women-helped-recently",
+   "title": "Cash for women has helped incumbents lately, but is no guarantee",
+   "text": "Ruling parties that started monthly cash for women before polls won in Madhya Pradesh (2023), Maharashtra (2024), Jharkhand (2024) and Bihar (2025, a one-time ₹10,000). Post-poll surveys found beneficiaries more likely to back the government, but these are survey links, not proof of cause, and other factors were at work. The same tool did not save the TMC in West Bengal in 2026 after the BJP promised double the amount.",
+   "strength": "suggestive",
+   "examples": [
+    "Maharashtra 2024: 54% of women who applied for Ladki Bahin voted Mahayuti (Lokniti-CSDS, as reported)",
+    "Jharkhand 2024: 45% of women voted INDIA bloc vs 38% NDA (CSDS)",
+    "Madhya Pradesh 2023: 80% said a woman in the family got Ladli Behna",
+    "West Bengal 2026: TMC raised Lakshmir Bhandar; BJP promised ₹3,000; TMC lost"
+   ],
+   "sources": [
+    {
+     "title": "Maharashtra Assembly Election: BJP-led Coalition in Landslide Victory (ISAS Brief 1186)",
+     "publisher": "Institute of South Asian Studies, National University of Singapore",
+     "year": 2024,
+     "url": "https://www.isas.nus.edu.sg/wp-content/uploads/2024/12/ISAS-Brief-1186-ISAS_v2-1.pdf",
+     "type": "report"
+    },
+    {
+     "title": "Maiya, Kalpana, and Mahila Mandals: How Women Shaped Jharkhand Assembly Elections",
+     "publisher": "BehanBox",
+     "year": 2024,
+     "url": "https://behanbox.com/2024/11/30/maiya-kalpana-and-mahila-mandals-how-women-shaped-jharkhand-assembly-elections/",
+     "type": "news"
+    },
+    {
+     "title": "Madhya Pradesh Postpoll Survey 2023: Survey Findings",
+     "publisher": "Lokniti-CSDS",
+     "year": 2023,
+     "url": "https://www.lokniti.org/media/PDF-upload/1703684877_6052900_download_report.pdf",
+     "type": "survey"
+    },
+    {
+     "title": "Madhya Pradesh: Lokniti-CSDS Survey Explains How The BJP Defied Anti-Incumbency And Retained Power?",
+     "publisher": "Oneindia (summarising the Lokniti-CSDS post-poll)",
+     "year": 2023,
+     "url": "https://www.oneindia.com/india/madhya-pradesh-lokniti-csds-survey-explains-how-the-bjp-defied-anti-incumbency-and-retained-power-3699573.html",
+     "type": "news"
+    },
+    {
+     "title": "SBI Research: Economic Empowerment of Women a sine qua non (Ecowrap, 14 Dec 2023)",
+     "publisher": "State Bank of India, Economic Research Department",
+     "year": 2023,
+     "url": "https://sbi.bank.in/documents/13958/36530824/141223-Women+Empowerment+&+Ladli+Behna_Dec23.pdf/af4d25d5-90a7-95ce-8480-2d3b41ea752b?t=1702555704443",
+     "type": "report"
+    },
+    {
+     "title": "West Bengal Assembly Elections 2026 | Higher dole promise, shifting sentiment reshape women's vote (PTI)",
+     "publisher": "Deccan Herald",
+     "year": 2026,
+     "url": "https://www.deccanherald.com/elections/west-bengal/wb-polls-dole-women-3991641",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "id": "women-vote-as-much-as-men",
+   "title": "Women now vote as much as men, or more",
+   "text": "In the 2024 Lok Sabha election, 65.78% of women electors voted against 65.55% of men, only the second time women outvoted men in a general election. In Bihar women have outvoted men in every assembly election since 2010, by 8.8 points in 2025. Women are 48.6% of electors, so schemes that reach them reach about half the electorate. Whether schemes caused the rise in women's turnout is not proven.",
+   "strength": "strong",
+   "examples": [
+    "Lok Sabha 2024: women 65.78%, men 65.55%",
+    "Bihar 2010: women 59.6%, men 54.9%; 2025: women ahead by 8.8 points",
+    "Jharkhand 2024: women 70.5%, men 65.1%"
+   ],
+   "sources": [
+    {
+     "title": "ECI releases statistical reports of General Elections 2024 (press release, 26 Dec 2024)",
+     "publisher": "Press Information Bureau / Election Commission of India",
+     "year": 2024,
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2088064",
+     "type": "data"
+    },
+    {
+     "title": "ECI releases statistical reports of General Elections 2024 (press release, 26 Dec 2024)",
+     "publisher": "Press Information Bureau / Election Commission of India",
+     "year": 2024,
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2088064",
+     "type": "data"
+    },
+    {
+     "title": "Bihar Verdict 2025: Not just 'Dus Hazari', slew of other schemes by Nitish Kumar made state's women his solid vote bank",
+     "publisher": "Down To Earth",
+     "year": 2025,
+     "url": "https://www.downtoearth.org.in/governance/bihar-verdict-2025-not-just-dus-hazari-slew-of-other-schemes-by-nitish-kumar-made-states-women-his-solid-vote-bank",
+     "type": "news"
+    },
+    {
+     "title": "Bihar Verdict 2025: Not just 'Dus Hazari', slew of other schemes by Nitish Kumar made state's women his solid vote bank",
+     "publisher": "Down To Earth",
+     "year": 2025,
+     "url": "https://www.downtoearth.org.in/governance/bihar-verdict-2025-not-just-dus-hazari-slew-of-other-schemes-by-nitish-kumar-made-states-women-his-solid-vote-bank",
+     "type": "news"
+    },
+    {
+     "title": "Maiya, Kalpana, and Mahila Mandals: How Women Shaped Jharkhand Assembly Elections",
+     "publisher": "BehanBox",
+     "year": 2024,
+     "url": "https://behanbox.com/2024/11/30/maiya-kalpana-and-mahila-mandals-how-women-shaped-jharkhand-assembly-elections/",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "id": "credit-needs-visibility",
+   "title": "Voters credit whoever they see delivering",
+   "text": "When asked who deserves credit, beneficiaries of state-branded schemes overwhelmingly name the state government: 96% for Kanyashree in West Bengal (2021) and 93% for free bus rides in Delhi (2025). For central schemes the credit has shifted to the Centre. But credit is not the same as votes: AAP lost Delhi in 2025 despite that credit.",
+   "strength": "suggestive",
+   "examples": [
+    "Kanyashree 2021: 96% of beneficiaries credited the state",
+    "Delhi free bus travel 2025: 93% credited the state government",
+    "Ujjwala, Jan Dhan 2019: credit went to the Centre"
+   ],
+   "sources": [
+    {
+     "title": "West Bengal Post Poll 2021: Survey Findings",
+     "publisher": "Lokniti-CSDS",
+     "year": 2021,
+     "url": "https://www.lokniti.org/media/PDF-upload/1622695848_3736100_download_report.pdf",
+     "type": "survey"
+    },
+    {
+     "title": "Delhi Pre-Post Poll 2025: Survey Findings",
+     "publisher": "Lokniti-CSDS",
+     "year": 2025,
+     "url": "https://www.lokniti.org/media/PDF-upload/1741674230_19938800_download_report.pdf",
+     "type": "survey"
+    },
+    {
+     "title": "The BJP's Welfare Schemes: Did They Make a Difference in the 2019 Elections? (Studies in Indian Politics 7(2))",
+     "publisher": "Rajeshwari Deshpande, Louise Tillin, K.K. Kailash; abstract via EconPapers",
+     "year": 2019,
+     "url": "https://econpapers.repec.org/RePEc:sae:indpol:v:7:y:2019:i:2:p:219-233",
+     "type": "study"
+    }
+   ]
+  },
+  {
+   "id": "welfare-did-not-save-them",
+   "title": "Welfare alone did not save many governments",
+   "text": "Governments with large, well-publicised welfare lost in Andhra Pradesh 2024, Telangana 2023, Rajasthan 2023, Odisha 2024, Delhi 2025 and Tamil Nadu, West Bengal and Kerala in 2026. Survey answers point to jobs, prices, corruption, uneven reach of schemes and weak local leaders. Welfare often kept a floor of loyal voters (YSRCP still got 40%), but it did not offset these.",
+   "strength": "suggestive",
+   "examples": [
+    "Andhra Pradesh 2024: YSRCP fell to 11 seats after ₹2.7 lakh crore in DBT",
+    "Telangana 2023: unemployment was the most-disliked thing about the government (34%)",
+    "Delhi 2025: 65% called the AAP government corrupt; unemployment was the top issue",
+    "Rajasthan 2023: Congress vote share rose 0.19 points, but it lost"
+   ],
+   "sources": [
+    {
+     "title": "Andhra's Polls Should Temper Political Hopes from Cash Transfers (Venkateshwarlu K.)",
+     "publisher": "The India Forum",
+     "year": 2024,
+     "url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/06/21/1593-1718943554.pdf",
+     "type": "news"
+    },
+    {
+     "title": "Andhra's Polls Should Temper Political Hopes from Cash Transfers (Venkateshwarlu K.)",
+     "publisher": "The India Forum",
+     "year": 2024,
+     "url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/06/21/1593-1718943554.pdf",
+     "type": "news"
+    },
+    {
+     "title": "Telangana Survey 2023: Survey Findings (fieldwork 25 Nov-1 Dec 2023)",
+     "publisher": "Lokniti-CSDS",
+     "year": 2023,
+     "url": "https://www.lokniti.org/media/PDF-upload/1703572571_80706800_download_report.pdf",
+     "type": "survey"
+    },
+    {
+     "title": "What Went Wrong For BRS In Telangana Polls? The Findings Of Lokniti-CSDS Survey Is Here",
+     "publisher": "Oneindia (summarising the Lokniti-CSDS survey)",
+     "year": 2023,
+     "url": "https://www.oneindia.com/hyderabad/what-went-wrong-for-brs-in-telangana-polls-the-findings-of-lokniti-csds-survey-is-here-3698745.html",
+     "type": "news"
+    },
+    {
+     "title": "Delhi Pre-Post Poll 2025: Survey Findings",
+     "publisher": "Lokniti-CSDS",
+     "year": 2025,
+     "url": "https://www.lokniti.org/media/PDF-upload/1741674230_19938800_download_report.pdf",
+     "type": "survey"
+    },
+    {
+     "title": "Modi's guarantee, polarisation outweigh welfarism in Rajasthan",
+     "publisher": "Deccan Herald",
+     "year": 2023,
+     "url": "https://www.deccanherald.com/elections/rajasthan/modis-guarantee-polarisation-outweigh-welfarism-in-rajasthan-2795315",
+     "type": "news"
+    },
+    {
+     "title": "State verdicts redraw India's political map (Sanjay Kumar)",
+     "publisher": "The Tribune",
+     "year": 2026,
+     "url": "https://www.tribuneindia.com/news/comment/implication-of-verdict-2026-on-national-politics/",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "id": "short-memories",
+   "title": "Voters remember the last year before the poll most",
+   "text": "A study of Indian state elections found that voters punish ruling parties for bad rainfall, punish them less when relief is strong, and respond mainly to what happens in the year just before the election. Governments are more generous with relief in election years. This rewards short-term spending over slow reforms whose gains come later.",
+   "strength": "strong",
+   "examples": [
+    "Maharashtra 2024: ₹7,500 in women's accounts before polling",
+    "Bihar 2025: ₹10,000 transfers before polling"
+   ],
+   "sources": [
+    {
+     "title": "Do voters demand responsive governments? Evidence from Indian disaster relief (Journal of Development Economics 97(2), 2012)",
+     "publisher": "Shawn Cole, Andrew Healy, Eric Werker; abstract via IDEAS/RePEc",
+     "year": 2012,
+     "url": "https://ideas.repec.org/a/eee/deveco/v97y2012i2p167-181.html",
+     "type": "study"
+    },
+    {
+     "title": "Welfare Wins",
+     "publisher": "Open magazine",
+     "year": 2024,
+     "url": "https://openthemagazine.com/cover-story/welfare-wins",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "id": "disaster-response-rewarded",
+   "title": "Good disaster response is rewarded",
+   "text": "Voters blame ruling parties even for weather they cannot control, but fewer do so when the government responds strongly with relief. Visible, fast protection in a crisis is one of the few areas where a causal study shows a vote reward.",
+   "strength": "strong",
+   "examples": [
+    "State elections after droughts and floods: vigorous relief reduced the penalty"
+   ],
+   "sources": [
+    {
+     "title": "Do voters demand responsive governments? Evidence from Indian disaster relief (Journal of Development Economics 97(2), 2012)",
+     "publisher": "Shawn Cole, Andrew Healy, Eric Werker; abstract via IDEAS/RePEc",
+     "year": 2012,
+     "url": "https://ideas.repec.org/a/eee/deveco/v97y2012i2p167-181.html",
+     "type": "study"
+    }
+   ]
+  },
+  {
+   "id": "power-supply-is-political",
+   "title": "Electricity supply is used to win votes; cutting losses is risky",
+   "text": "Studies show state governments increase power supply to seats facing by-elections, and in Uttar Pradesh unbilled power losses rose before elections, with incumbents more likely to hold seats where losses rose. This means reforms that cut free or stolen power carry political risk, and need visible gains (like longer supply hours) to pay off.",
+   "strength": "strong",
+   "examples": [
+    "Special (by-)elections: more electricity to those seats",
+    "Uttar Pradesh 2002 and 2007: line losses rose before polls"
+   ],
+   "sources": [
+    {
+     "title": "Election cycles and electricity provision: Evidence from a quasi-experiment with Indian special elections (Journal of Public Economics 126, 2015)",
+     "publisher": "Thushyanthan Baskaran, Brian Min, Yogesh Uppal; abstract via IDEAS/RePEc",
+     "year": 2015,
+     "url": "https://ideas.repec.org/a/eee/pubeco/v126y2015icp64-73.html",
+     "type": "study"
+    },
+    {
+     "title": "Electoral cycles in electricity losses in India (Energy Policy 65, 2014)",
+     "publisher": "Brian Min, Miriam Golden; abstract via IDEAS/RePEc",
+     "year": 2014,
+     "url": "https://ideas.repec.org/a/eee/enepol/v65y2014icp619-625.html",
+     "type": "study"
+    }
+   ]
+  },
+  {
+   "id": "freebies-rules-and-costs",
+   "title": "Pre-poll handouts: legal, but limited by rules and money",
+   "text": "The Supreme Court (2013) held that manifesto promises are not a corrupt practice but said they influence voters, and the Election Commission now asks parties to explain how they will pay. Once polls are announced, ministers may not announce new grants. The RBI warned in 2024 that loan waivers, free services and cash transfers to women, youth and farmers may crowd out spending on health, education and infrastructure.",
+   "strength": "commentary",
+   "examples": [
+    "Model Code: no new financial grants after polls are announced",
+    "RBI 2024: subsidies an 'incipient stress' on state finances"
+   ],
+   "sources": [
+    {
+     "title": "Leap of Faith: Journey of Indian Elections, Vol. 2, page 260 (two-column page; text below de-interleaved)",
+     "publisher": "Election Commission of India",
+     "year": 2023,
+     "url": "https://www.eci.gov.in/EBooks/Leap_of_faith_Second_Edition/files/basic-html/page260.html",
+     "type": "government"
+    },
+    {
+     "title": "Model Code of Conduct instructions on the party in power (copy of ECI instructions circulated by Jharsuguda district administration, Odisha)",
+     "publisher": "Election Commission of India (district copy)",
+     "year": 2023,
+     "url": "https://jharsuguda.odisha.gov.in/sites/default/files/2023-06/2023033083.pdf",
+     "type": "government"
+    },
+    {
+     "title": "RBI says State freebies crowd out productive expenditure (on RBI's 'State Finances: A Study of Budgets of 2024-25')",
+     "publisher": "Deccan Chronicle",
+     "year": 2024,
+     "url": "https://deccanchronicle.com/nation/rbi-says-state-freebies-crowd-out-productive-expenditure-1848230",
+     "type": "news"
+    }
+   ]
+  }
+ ],
  "voter_groups": {}
 }

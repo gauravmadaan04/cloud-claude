@@ -647,6 +647,7 @@ a.db-row:hover { background: var(--bg-2); }
 .ev-badge[data-s="strong"] { background: var(--indigo); color: var(--indigo-ink); }
 .ev-badge[data-s="suggestive"] { background: var(--indigo-wash); color: var(--indigo); border: 1px solid var(--indigo-2); }
 .ev-badge[data-s="mixed"] { background: var(--turmeric-wash); color: var(--turmeric-ink); }
+.ev-badge[data-s="opinion"] { background: var(--bg-3); color: var(--ink-2); border: 1px solid var(--line-2); }
 @media (max-width: 560px) { .ev-list li { grid-template-columns: 1fr; } }
 
 .mixbar { display: flex; height: 34px; border-radius: 10px; overflow: hidden; gap: 2px; margin: 10px 0; }

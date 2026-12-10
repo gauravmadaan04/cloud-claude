@@ -715,7 +715,9 @@ function moneySection(p) {
 function politicsSection(p) {
   const po = p.politics;
   if (!po) return '';
-  const ev = po.evidence || [];
+  const all = po.evidence || [];
+  const ev = all.filter((e) => e.kind !== 'opinion');
+  const rated = all.filter((e) => e.kind === 'opinion');
   return `<section>${sectionHead('vote', p.lesson ? 'The political side' : 'Why a leader would back it')}
     ${po.pitch && !p.lesson ? `<blockquote class="pitch"><p>${esc(po.pitch)}</p><cite>The promise, in people’s own words</cite></blockquote>` : ''}
     <div class="two-col">
@@ -731,6 +733,9 @@ function politicsSection(p) {
       <li><span class="ev-badge" data-s="${esc(e.strength)}" data-tip="${esc(VOTE_EV[e.strength]?.long || '')}" tabindex="0">${esc(VOTE_EV[e.strength]?.label || e.strength)}</span>
         <span>${e.election ? `<b>${esc(e.election)}.</b> ` : ''}${esc(e.text)}${srcRef(p, e.source)}</span></li>`).join('')}</ul>`
       : '<p class="muted">We found no study or survey that links this policy to election results. Few policies are ever studied this way, so this is not proof that it does not help.</p>'}
+    ${rated.length ? `<h3 class="sub-h">How people rated it</h3>
+      <ul class="ev-list">${rated.map((e) => `<li><span class="ev-badge" data-s="opinion" data-tip="What people told researchers. It shows how they felt about it, not how they voted." tabindex="0">Survey</span>
+        <span>${esc(e.text)}${srcRef(p, e.source)}</span></li>`).join('')}</ul>` : ''}
     ${po.watch_out ? `<div class="callout warn">${icon('alert', { size: 22 })}<p><strong>Watch out.</strong> ${esc(po.watch_out)}</p></div>` : ''}
     <p class="small muted">Elections turn on many things, and no policy guarantees votes. <a href="#/leaders?s=votes">What the evidence says about policies and votes</a>.</p>
   </section>`;

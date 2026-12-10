@@ -627,8 +627,7 @@
           "items": {
             "type": "object",
             "required": [
-              "text",
-              "strength"
+              "text"
             ],
             "properties": {
               "text": {
@@ -651,6 +650,13 @@
                   "null"
                 ],
                 "description": "Id of an entry in sources[]"
+              },
+              "kind": {
+                "enum": [
+                  "vote",
+                  "opinion"
+                ],
+                "description": "vote (default): evidence about elections. opinion: an approval survey, shown as 'How people rated it', not as vote evidence."
               }
             }
           }
