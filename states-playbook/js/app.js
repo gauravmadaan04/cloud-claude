@@ -277,8 +277,8 @@ function storyCard(p, i, n) {
     <h2>${esc(p.name)}</h2>
     ${r ? `<div class="big${long(r.value) ? ' long' : ''}">${esc(r.value)}</div><p class="big-label">${esc(r.label)}</p>` : `<p class="big-label">${esc(p.short)}</p>`}
     <p class="spread">${p.adopters.length
-      ? `<b>${plural(p.adopters.length, 'other state', 'other states')}</b> ${p.adopters.length === 1 ? 'has its' : 'have their'} own version. <b>${others}</b> do not yet.`
-      : '<b>No other state</b> has copied it yet.'}${p.national_status === 'none' ? ' There is no all-India scheme.' : ''}</p>
+      ? `<b>${plural(p.adopters.length, 'other state', 'other states')}</b> ${p.adopters.length === 1 ? 'has its' : 'have their'} own version. <b>${others}</b> have none on record.`
+      : '<b>No other state</b> has a version on record.'}${p.national_status === 'none' ? ' There is no all-India scheme.' : ''}</p>
     <div class="actions">
       <a class="btn primary" href="#/policy/${esc(p.id)}">Read the full story ${icon('right', { size: 20 })}</a>
       ${proof(p.evidence_level)}${strainChip(p)}

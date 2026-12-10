@@ -194,23 +194,25 @@
   }
  ],
  "fiscal": {
-  "gdp_cr": 33068145,
-  "gdp_year": "2024–25",
+  "gdp_cr": 31798524,
+  "gdp_year": "2024–25 (new 2022–23 base)",
   "gdp_source": {
-   "title": "Economic Survey 2025-26, Statistical Appendix, Table 1.6: Components of Gross Domestic Product at Current Prices (Rs crore, 2011-12 series; source NSO)",
-   "publisher": "Ministry of Finance, Government of India",
+   "title": "National Accounts Statistics - 2026 publication (press release, 31 August 2026; base year 2022-23; table of GDP at current prices, previously released vs updated)",
+   "publisher": "Ministry of Statistics and Programme Implementation (via Press Information Bureau)",
    "year": 2026,
-   "url": "https://www.indiabudget.gov.in/economicsurvey/doc/stat/tab1.6.pdf"
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9748_20260831_15530601.pdf",
+   "type": "other"
   },
-  "gg_exp_cr": 8579810,
-  "gg_exp_year": "2023–24",
+  "gg_exp_cr": 9780079,
+  "gg_exp_year": "2024–25 (revised estimates)",
   "gg_exp_source": {
-   "title": "Economic Survey 2025-26, Statistical Appendix, Table 2.6: Receipts and Disbursements of States and consolidated General Government (Rs crore)",
+   "title": "Economic Survey 2025-26, Statistical Appendix, Table 2.6: Receipts and Disbursements of States and consolidated General Government (₹ crore)",
    "publisher": "Ministry of Finance, Government of India",
    "year": 2026,
-   "url": "https://www.indiabudget.gov.in/economicsurvey/doc/stat/tab2.6.pdf"
+   "url": "https://www.indiabudget.gov.in/economicsurvey/doc/stat/tab2.6.pdf",
+   "type": "other"
   },
-  "states_share_pct": 61.9,
+  "states_share_pct": 64.3,
   "population": 1423435000,
   "population_year": "1 March 2026 (projection)",
   "population_source": {
@@ -221,7 +223,7 @@
   },
   "births": 25594343,
   "births_note": "18.3/1000 x 1,398,598,000",
-  "note": "States spend about 62% of all government money, and health, schooling, police, water and farming are mostly state subjects. That is why state ideas matter."
+  "note": "States spend about 64% of all government money, and health, schooling, police, water and farming are mostly state subjects. That is why state ideas matter."
  },
  "items": [
   {

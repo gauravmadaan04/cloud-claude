@@ -1,1 +1,592 @@
-{"precedents":[{"id":"mh-egs","state":"Maharashtra","state_scheme":"Employment Guarantee Scheme","state_year":1972,"national_scheme":"MGNREGA","national_year":2005,"story":"s","national_scale":"x","sources":[{"url":"https://example.org","publisher":"P"}]},{"id":"tn-meal","state":"Tamil Nadu","state_scheme":"Noon Meal","state_year":1982,"national_scheme":"Mid-Day Meal","national_year":1995,"story":"s","sources":[{"url":"https://example.org","publisher":"P"}]}]}
+{
+ "updated": "2026-12-10",
+ "precedents": [
+  {
+   "id": "maharashtra-egs-mgnrega",
+   "state": "Maharashtra",
+   "state_scheme": "Employment Guarantee Scheme",
+   "state_scheme_full": "Maharashtra Employment Guarantee Scheme (EGS), made a legal right by the Maharashtra Employment Guarantee Act, 1977",
+   "state_year": 1972,
+   "national_scheme": "National rural job guarantee (MGNREGA)",
+   "national_scheme_full": "National Rural Employment Guarantee Act, 2005 (renamed the Mahatma Gandhi National Rural Employment Guarantee Act in 2009; repealed from 1 July 2026)",
+   "national_year": 2005,
+   "story": "Maharashtra began its Employment Guarantee Scheme in 1972, during a severe drought, giving paid work on public works such as irrigation, soil conservation and village roads. A state law in 1977 made this work a legal right. A 2008 study says the national law of 2005 \"draws heavily\" on Maharashtra's scheme, while adding steps to make the right to work real across India. Under that national law, Maharashtra used its own money to pay for work beyond the 100 days the Centre guaranteed.",
+   "national_scale": "MGNREGA gave 290.60 crore person-days of work in 2024-25; it was repealed from 1 July 2026 and replaced by the VB-G RAM G Act, 2025, which promises 125 days of work a year to each rural household that asks for it.",
+   "link_strength": "documented",
+   "sources": [
+    {
+     "title": "Experience of the Maharashtra Employment Guarantee Scheme: are there lessons for NREGS? (Shah and Kapur Mehta, Indian Journal of Labour Economics 51(2)), abstract",
+     "publisher": "UK FCDO Research for Development Outputs",
+     "year": 2008,
+     "url": "https://www.gov.uk/research-for-development-outputs/experience-of-the-maharashtra-employment-guarantee-scheme-are-there-lessons-for-nregs",
+     "type": "other"
+    },
+    {
+     "title": "The Politics and Bureaucratics of Rural Public Works: Maharashtra's Employment Guarantee Scheme (Moore and Jadhav, Journal of Development Studies 42(8))",
+     "publisher": "Journal of Development Studies (copy hosted by UK FCDO)",
+     "year": 2006,
+     "url": "https://assets.publishing.service.gov.uk/media/57a08c34ed915d622c0011c3/jds42-8-06moore-jadhav.pdf",
+     "type": "other"
+    },
+    {
+     "title": "Performance Audit on MGNREGS, Government of Maharashtra (Report No. 7 of 2025), Chapter I",
+     "publisher": "Comptroller and Auditor General of India",
+     "year": 2025,
+     "url": "https://cag.gov.in/uploads/download_audit_report/2025/5.-Chapter-1-069c3c930d38df0.09520261.pdf",
+     "type": "other"
+    },
+    {
+     "title": "MGNREGA: Building Rural Resilience (backgrounder, 26 Aug 2025)",
+     "publisher": "Press Information Bureau, Government of India",
+     "year": 2025,
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc2025829623501.pdf",
+     "type": "other"
+    },
+    {
+     "title": "Viksit Bharat - G RAM G Act, 2025: operationalisation across all rural areas (backgrounder, 11 May 2026; MGNREGA repealed from 1 July 2026)",
+     "publisher": "Press Information Bureau, Government of India",
+     "year": 2026,
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026511867601.pdf",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "id": "tamil-nadu-noon-meal-pm-poshan",
+   "state": "Tamil Nadu",
+   "state_scheme": "Nutritious Noon Meal Programme",
+   "state_scheme_full": "Chief Minister's Nutritious Noon Meal Programme (1982), which extended the school noon meals begun under K. Kamaraj to all primary schools",
+   "state_year": 1982,
+   "national_scheme": "Mid-Day Meal Scheme (now PM POSHAN)",
+   "national_scheme_full": "National Programme of Nutritional Support to Primary Education (Mid-Day Meal Scheme), now PM POSHAN",
+   "national_year": 1995,
+   "story": "Tamil Nadu was the first state to serve meals in school. Chief Minister K. Kamaraj began a noon meal scheme in 1956 (some sources give a later date), and in 1982 M.G. Ramachandran's government extended it from rural schools to all primary schools. The Centre started its national programme on 15 August 1995; an audit says 17 states had run school meals with their own money by 1990-91, though eight had stopped by 1995. No source we found says the national scheme copied Tamil Nadu's, so we list Tamil Nadu as a pioneer only.",
+   "national_scale": "In September 2025 the Centre said PM POSHAN fed about 11.80 crore children in 11.20 lakh schools.",
+   "link_strength": "pioneer-only",
+   "sources": [
+    {
+     "title": "Ground report: TN CM's school breakfast scheme has reduced fatigue and absenteeism (history of the Justice Party, Kamaraj 1956 and MGR 1982 meal schemes)",
+     "publisher": "The News Minute",
+     "year": 2023,
+     "url": "https://www.thenewsminute.com/amp/story/tamil-nadu/school-meal-scheme",
+     "type": "other"
+    },
+    {
+     "title": "Audit review: National Programme of Nutritional Support to Primary Education (Union Government, Civil, 2000, Chapter 2)",
+     "publisher": "Comptroller and Auditor General of India",
+     "year": 2000,
+     "url": "https://cag.gov.in/uploads/old_reports/union/union_compliance/2000/Civil/2000_book3/chapter2.pdf",
+     "type": "other"
+    },
+    {
+     "title": "Poshan Maah backgrounder (18 Sep 2025): PM POSHAN covers around 11.80 crore children in 11.20 lakh schools",
+     "publisher": "Press Information Bureau, Government of India",
+     "year": 2025,
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/sep/doc2025918640501.pdf",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "id": "kerala-ernakulam-total-literacy",
+   "state": "Kerala",
+   "state_scheme": "Ernakulam district literacy campaign",
+   "state_scheme_full": "Ernakulam Total Literacy Campaign ('Lead Kindly Light'), run by the district administration and the Kerala Sastra Sahitya Parishad (KSSP)",
+   "state_year": 1989,
+   "national_scheme": "Total Literacy Campaigns across India",
+   "national_scheme_full": "Total Literacy Campaigns (TLCs) under the National Literacy Mission",
+   "national_year": 1990,
+   "story": "Launched on 26 January 1989 by the district administration and a voluntary group, the Kerala Sastra Sahitya Parishad, the campaign used volunteer teachers to help people aged 6 to 60 learn to read and write within a year; 98.5% of the 1,61,091 learners who enrolled were made literate. On 4 February 1990 Prime Minister V.P. Singh declared Ernakulam India's first fully literate district. The National Literacy Mission had begun in 1988, but it was Ernakulam's time-bound, volunteer-led campaign method that then spread to the rest of Kerala, Goa, Puducherry and over 200 districts; a university course text calls Ernakulam \"the trend and pace-setter\".",
+   "national_scale": "In the years after 1990, Total Literacy Campaigns ran in all of Goa and Puducherry and in over 200 districts across India.",
+   "link_strength": "documented",
+   "sources": [
+    {
+     "title": "Total Literacy Campaigns under National Literacy Mission, part I (e-PG Pathshala, Adult Education)",
+     "publisher": "INFLIBNET / University Grants Commission",
+     "year": 2017,
+     "url": "https://ebooks.inflibnet.ac.in/aep01/chapter/total-literacy-campaigns-under-national-literacy-mission-part-i",
+     "type": "other"
+    },
+    {
+     "title": "'100% literacy, saar!': How Kerala's Ernakulam rewrote India's education map",
+     "publisher": "The South First",
+     "year": 2026,
+     "url": "https://thesouthfirst.com/kerala/100-literacy-saare-how-keralas-ernakulam-rewrote-indias-education-map/",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "id": "tamil-nadu-tnmsc-free-drugs",
+   "state": "Tamil Nadu",
+   "state_scheme": "Bulk buying of medicines for public hospitals",
+   "state_scheme_full": "Tamil Nadu Medical Services Corporation (TNMSC): pooled tendering of generic essential medicines for all public hospitals and primary health centres",
+   "state_year": 1995,
+   "national_scheme": "Free medicines in public hospitals (NHM)",
+   "national_scheme_full": "Free Drugs Service Initiative under the National Health Mission",
+   "national_year": 2015,
+   "story": "In 1995 Tamil Nadu set up an independent state corporation, TNMSC, to buy medicines in bulk through open tenders and supply them to all public hospitals and primary health centres. Rajasthan later built a similar system. The Centre promised free medicines in its 2014-15 budget, and on 2 July 2015 it gave states guidelines and model tender papers which say they \"build on state experiences\". The guidelines tell states to compare their prices with those paid in Rajasthan and Tamil Nadu, and Tamil Nadu's health secretary was among those who drafted them.",
+   "national_scale": "The National Health Mission says every state has notified a policy of free essential medicines in public health facilities (NHM website, seen December 2026).",
+   "link_strength": "documented",
+   "sources": [
+    {
+     "title": "Tamil Nadu 1980s-2005: a success story in India, in Good Health at Low Cost 25 Years On, Chapter 6",
+     "publisher": "London School of Hygiene and Tropical Medicine",
+     "year": 2011,
+     "url": "https://blogs.lshtm.ac.uk/ghlc/files/2011/10/GHLC-book-mono_Chapter-6.pdf",
+     "type": "other"
+    },
+    {
+     "title": "Operational Guidelines: Free Drugs Service Initiative",
+     "publisher": "Ministry of Health and Family Welfare / NHSRC",
+     "year": 2015,
+     "url": "https://qps.nhsrcindia.org/sites/default/files/2022-01/Operational%20Guidelines%20-%20Free%20Drugs%20Service%20Initiative.pdf",
+     "type": "other"
+    },
+    {
+     "title": "Free Drugs and Diagnostics Service Initiative (guidelines shared with states on 2 July 2015)",
+     "publisher": "National Health Mission, Ministry of Health and Family Welfare",
+     "year": 2018,
+     "url": "https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1218&lid=192",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "id": "state-rti-laws-rti-act",
+   "state": "Rajasthan",
+   "state_scheme": "Right to Information law",
+   "state_scheme_full": "Rajasthan Right to Information Act, 2000 (passed 11 May 2000, in force 26 January 2001)",
+   "state_year": 2000,
+   "national_scheme": "Right to Information Act",
+   "national_scheme_full": "Right to Information Act, 2005 (Act No. 22 of 2005), which repealed the Freedom of Information Act, 2002",
+   "national_year": 2005,
+   "story": "In the 1990s the Mazdoor Kisan Shakti Sangathan (MKSS) held village public hearings in Rajasthan where official spending records were checked against what workers said; its campaign led to Rajasthan's Right to Information Act, passed on 11 May 2000. Tamil Nadu and Goa had passed the first state RTI laws in 1997, and Karnataka, Delhi, Maharashtra and others followed. A 2003 UNDP paper says the Rajasthan movement gave rise to a national campaign whose advocacy helped pass state laws and a national law. That first national law, the Freedom of Information Act 2002, never came into force and was replaced by the Right to Information Act, 2005.",
+   "national_scale": "The 2005 Act covers every public authority of the Centre, the states and local bodies; a current (2026) national count of RTI requests was not checked for this page.",
+   "link_strength": "documented",
+   "sources": [
+    {
+     "title": "State Level RTI: Rajasthan (MKSS role; Act passed 11 May 2000, in force 26 January 2001)",
+     "publisher": "Commonwealth Human Rights Initiative",
+     "year": 2005,
+     "url": "https://humanrightsinitiative.org/programs/ai/rti/india/states/rajasthan.html",
+     "type": "other"
+    },
+    {
+     "title": "Right to Information: India, Legislation (state RTI laws and the Freedom of Information Act 2002)",
+     "publisher": "Commonwealth Human Rights Initiative",
+     "year": 2005,
+     "url": "https://humanrightsinitiative.org/programs/ai/rti/india/legislation.html",
+     "type": "other"
+    },
+    {
+     "title": "People's Right to Information Movement: Lessons from Rajasthan (Neelabh Mishra), Discussion Paper Series 4",
+     "publisher": "United Nations Development Programme, India",
+     "year": 2003,
+     "url": "https://files.acquia.undp.org/public/migration/in/people_right_information_movement_lessons_from_rajasthan.pdf",
+     "type": "other"
+    },
+    {
+     "title": "The Right to Information Act, 2005 (Act No. 22 of 2005), as modified up to 1 February 2011",
+     "publisher": "Ministry of Law and Justice (copy on the Central Information Commission website)",
+     "year": 2011,
+     "url": "https://cic.gov.in/sites/default/files/RTI-Act_English.pdf",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "id": "andhra-velugu-nrlm",
+   "state": "Andhra Pradesh",
+   "state_scheme": "Women's self-help group federations (Velugu)",
+   "state_scheme_full": "Andhra Pradesh District Poverty Initiatives Project (APDPIP, known as Velugu), supported by the World Bank",
+   "state_year": 2000,
+   "national_scheme": "National Rural Livelihoods Mission (NRLM)",
+   "national_scheme_full": "National Rural Livelihoods Mission (Aajeevika), now Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (DAY-NRLM)",
+   "national_year": 2011,
+   "story": "From 2000 Andhra Pradesh, with World Bank support, brought poor rural women into self-help groups across the state, joined the groups into larger village and block-level bodies, and linked them to bank loans. Bihar (JEEViKA) and Odisha (TRIPTI) then built similar programmes. A World Bank review says that, strengthened by the experience of these three states and a government committee's report, the Rural Development Ministry rebuilt its older self-help group programme (SGSY) as the National Rural Livelihoods Mission, approved in June 2011.",
+   "national_scale": "As of June 2025, 10.05 crore women were members of 90.90 lakh self-help groups under DAY-NRLM.",
+   "link_strength": "documented",
+   "sources": [
+    {
+     "title": "National Rural Livelihoods Project: Discussion Notes Compilation",
+     "publisher": "World Bank",
+     "year": 2020,
+     "url": "https://documents1.worldbank.org/curated/en/339661597075144917/pdf/National-Rural-Livelihoods-Project-Discussion-Notes-Compilation.pdf",
+     "type": "other"
+    },
+    {
+     "title": "DAY-NRLM: 10.05 crore women in 90.90 lakh self-help groups as of June 2025 (Rajya Sabha reply, 8 Aug 2025)",
+     "publisher": "Press Information Bureau, Ministry of Rural Development",
+     "year": 2025,
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2154249",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "id": "gujarat-jyotigram-feeder-separation",
+   "state": "Gujarat",
+   "state_scheme": "Separate power lines for farm pumps (Jyotigram)",
+   "state_scheme_full": "Jyotigram Yojana: separate 11 kV feeders for farm pumps (rationed, scheduled three-phase supply) and for village homes and businesses (24-hour supply)",
+   "state_year": 2003,
+   "national_scheme": "Separate farm power lines under DDUGJY",
+   "national_scheme_full": "Deendayal Upadhyaya Gram Jyoti Yojana (DDUGJY), whose first stated aim was separating agricultural and non-agricultural feeders",
+   "national_year": 2014,
+   "story": "In September 2003 Gujarat began laying separate power lines (feeders) for farm pumps in eight districts and extended the scheme to the whole state by November 2004; by 2006 more than 95% of its 18,000 villages had 24-hour power for homes, while farm pumps got fixed hours. A 2008 paper by researchers whose institute (IWMI) had proposed the idea reports that the farm power subsidy fell from US$788 million in 2001-02 to US$388 million in 2006-07, a before-after figure that good rains may also have helped. In June 2014 Piyush Goyal, then Minister of State for Power, said he would take the scheme to other states, and in December 2014 the Centre launched DDUGJY, which listed feeder separation as its first aim.",
+   "national_scale": "By March 2022 DDUGJY, now closed, had separated 7,833 farm feeders in 16 states at a cost of ₹10,309.65 crore, under half of the 16,500 the Cabinet approved (CAG audit, 2025).",
+   "link_strength": "reported",
+   "sources": [
+    {
+     "title": "Groundwater governance through electricity supply management: Assessing an innovative intervention in Gujarat, western India (Shah, Bhatt, Shah and Talati), Agricultural Water Management 95: 1233-1242",
+     "publisher": "Elsevier (copy hosted by CGIAR)",
+     "year": 2008,
+     "url": "https://iaes.cgiar.org/sites/default/files/pdf/215.pdf",
+     "type": "other"
+    },
+    {
+     "title": "Jyotigram Yojna likely to be replicated all over India",
+     "publisher": "eGov magazine (Elets Technomedia)",
+     "year": 2014,
+     "url": "https://egov.eletsonline.com/2014/06/jyotigram-yojna-likely-to-be-replicated-all-over-india/",
+     "type": "other"
+    },
+    {
+     "title": "Performance Audit of DDUGJY and SAUBHAGYA (Report No. 17 of 2025)",
+     "publisher": "Comptroller and Auditor General of India",
+     "year": 2025,
+     "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/REPORT-NO-17--of-2025-_English-06944e9f0974b28.79742615.pdf",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "id": "gujarat-soil-health-card",
+   "state": "Gujarat",
+   "state_scheme": "Soil health cards for farmers",
+   "state_scheme_full": "Gujarat Soil Health Card programme: testing farm soil and giving each farmer a card with nutrient levels and fertiliser advice",
+   "state_year": 2003,
+   "national_scheme": "Soil Health Card Scheme",
+   "national_scheme_full": "Soil Health Card Scheme (since 2022-23 the 'Soil Health and Fertility' part of the Rashtriya Krishi Vikas Yojana)",
+   "national_year": 2015,
+   "story": "In 2003-04 Gujarat began testing farm soil and giving farmers a card with nutrient levels and fertiliser advice; Business Standard reported it as the first scheme of its kind in India. The state says 43.03 lakh farmers were covered from 2003-04 to 2010-11; its later total of \"2.19 crore farmers\" counts farmers again in each round of cards. Prime Minister Narendra Modi, who had started the Gujarat scheme as Chief Minister, launched the national scheme on 19 February 2015 at Suratgarh, Rajasthan. News reports call it an expansion of Gujarat's scheme, but we found no official document saying so.",
+   "national_scale": "By July 2026 the national scheme had produced over 25.89 crore soil health cards.",
+   "link_strength": "reported",
+   "sources": [
+    {
+     "title": "Govt to issue soil health cards to farmers",
+     "publisher": "Business Standard",
+     "year": 2003,
+     "url": "https://www.business-standard.com/article/economy-policy/govt-to-issue-soil-health-cards-to-farmers-103112501067_1.html",
+     "type": "other"
+    },
+    {
+     "title": "Gujarat issues 'Soil Health Cards' to 2.19 crore farmers",
+     "publisher": "IANS",
+     "year": 2026,
+     "url": "https://ianslive.in/gujarat-issues-soil-health-cards-to-219-cr-farmers-over-623-l-soil-samples-analysed-in-202425--20260217173548",
+     "type": "other"
+    },
+    {
+     "title": "Soil Health Card: Over 25 Crore Soil Health Cards Distributed Across the Country (backgrounder; launched 19 February 2015 at Suratgarh)",
+     "publisher": "Press Information Bureau, Government of India",
+     "year": 2025,
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc2025816613501.pdf",
+     "type": "other"
+    },
+    {
+     "title": "Saving Soil, Securing Farms (backgrounder, 24 July 2026: over 25.89 crore cards generated)",
+     "publisher": "Press Information Bureau, Government of India",
+     "year": 2026,
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026724930801.pdf",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "id": "chhattisgarh-pds-nfsa",
+   "state": "Chhattisgarh",
+   "state_scheme": "Ration shop (PDS) reforms",
+   "state_scheme_full": "Public Distribution System reforms under the Chhattisgarh Public Distribution System (Control) Order, 2004, followed by the Chhattisgarh Food Security Act, 2012",
+   "state_year": 2004,
+   "national_scheme": "National Food Security Act",
+   "national_scheme_full": "National Food Security Act, 2013",
+   "national_year": 2013,
+   "story": "From 2004 Chhattisgarh moved ration shops from private dealers to village councils and community groups, lowered grain prices, computerised records and sent SMS alerts when grain was dispatched; in 2007 it made nearly 20 lakh more people eligible, and in 2012 it passed its own food security law. A 2014 study by the US Department of Agriculture says many changes in the 2013 national law were modelled on these reforms, especially covering a larger share of people. The same study warns that Chhattisgarh's food security gains seem to come mainly from reforms made before 2004, which the national law did not include, so the copied parts may not work as well elsewhere.",
+   "national_scale": "The law now entitles up to 81.34 crore people to subsidised grain, and about 80 crore are covered (food ministry portal, checked in 2026).",
+   "link_strength": "documented",
+   "sources": [
+    {
+     "title": "What Can State-Level Reforms Tell Us About India's National Food Security Act? (Amber Waves, 3 March 2014)",
+     "publisher": "USDA Economic Research Service",
+     "year": 2014,
+     "url": "https://www.ers.usda.gov/amber-waves/2014/march/what-can-state-level-reforms-tell-us-about-india-s-national-food-security-act",
+     "type": "other"
+    },
+    {
+     "title": "National Food Security Act (portal page: up to 81.34 crore persons; around 80 crore covered)",
+     "publisher": "Department of Food and Public Distribution, Government of India",
+     "year": 2025,
+     "url": "https://nfsa.gov.in/portal/nfsa-act",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "id": "andhra-108-emri-nhm",
+   "state": "Andhra Pradesh",
+   "state_scheme": "Free 108 ambulance service",
+   "state_scheme_full": "108 Emergency Response Service, run by the not-for-profit Emergency Management and Research Institute (EMRI) under an agreement with the state",
+   "state_year": 2005,
+   "national_scheme": "108 ambulances funded by the National Health Mission",
+   "national_scheme_full": "Dial-108 emergency ambulance services financed under the National Rural Health Mission (now National Health Mission); the first NRHM-supported copy began in Gujarat on 29 August 2007",
+   "national_year": 2007,
+   "story": "On 2 April 2005 Andhra Pradesh launched a free 108 ambulance service run by EMRI, a not-for-profit started with the personal funds of Satyam's founder; the state paid the running costs, about ₹114 crore a year around 2009-11. Gujarat copied it in August 2007 with support from the Centre's National Rural Health Mission, and by July 2011 EMRI ran about 2,858 ambulances in 11 states. A 2011 study for the health ministry's resource centre called the Andhra Pradesh service \"a bench-mark\" for emergency services in India. There was no single national launch; 2007 here marks the first state copy backed by the national mission.",
+   "national_scale": "By July 2011 the EMRI model ran about 2,858 ambulances in 11 states; a current all-India count of 108 ambulances was not checked for this page.",
+   "link_strength": "documented",
+   "sources": [
+    {
+     "title": "A study of Emergency Response Services in Three Districts of Andhra Pradesh (Institute of Health Systems, submitted to NHSRC, September 2011)",
+     "publisher": "National Health Systems Resource Centre, Ministry of Health and Family Welfare",
+     "year": 2011,
+     "url": "https://www.nhsrcindia.org/sites/default/files/2021-02/Evaluation_Report_108_Scheme_EMRI_in_Andhra_Pradesh.pdf",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "id": "andhra-pradesh-biometric-smartcards-payments",
+   "state": "Andhra Pradesh",
+   "state_scheme": "Smartcard payments for rural job-scheme wages and old-age pensions: fingerprint-checked cash paid in the village by local bank agents (undivided Andhra Pradesh)",
+   "state_year": 2006,
+   "national_scheme": "Aadhaar-based wage payments (Aadhaar Payment Bridge System) made compulsory for MGNREGS, now carried into the VB-G RAM G Act",
+   "national_year": 2024,
+   "story": "From 2006, undivided Andhra Pradesh paid rural job-scheme wages and pensions through bank agents in each village, who checked a fingerprint on a card reader and paid cash on the spot, while people whose card or fingerprint failed could still be paid by hand. A randomised study covering about 1.9 crore people found payments came 5.8-10 days sooner, money lost to fake or inflated claims in the job scheme fell by 41%, and 90% of workers preferred the new system. India later built the same idea on Aadhaar, making Aadhaar-based wage payment compulsory for MGNREGS on 1 January 2024, though no record shows the Centre copied Andhra Pradesh. MGNREGA was replaced on 1 July 2026 by the VB-G RAM G Act, which pays wages into bank or post office accounts within 15 days, uses face checks at worksites and promises a fallback for genuine workers hit by technical failures.",
+   "national_scale": "13.55 crore active MGNREGS workers, 99.49% with Aadhaar seeded (March 2025); LibTech India still found 27.5% of all registered workers and 1.5% of active workers ineligible for Aadhaar payment in April 2025",
+   "link_strength": "pioneer-only",
+   "sources": [
+    {
+     "title": "Building State Capacity: Evidence from Biometric Smartcards in India (American Economic Review 106(10), author copy)",
+     "publisher": "Muralidharan, Niehaus and Sukhtankar / American Economic Association",
+     "year": 2016,
+     "url": "https://econweb.ucsd.edu/~kamurali/papers/Published%20Articles/Building%20State%20Capacity.pdf",
+     "type": "other"
+    },
+    {
+     "title": "Aadhaar Based Payment Systems under Mahatma Gandhi National Rural Employment Guarantee Scheme (Lok Sabha reply, 18 March 2025)",
+     "publisher": "Press Information Bureau, Ministry of Rural Development",
+     "year": 2025,
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2112199",
+     "type": "other"
+    },
+    {
+     "title": "Around 27% of total MGNREGS workers still ineligible for Aadhaar-based payment system, says report",
+     "publisher": "Deccan Herald",
+     "year": 2025,
+     "url": "https://www.deccanherald.com/india/around-27-of-total-mgnregs-workers-still-ineligible-for-aadhaar-based-payment-system-says-report-3551067",
+     "type": "other"
+    },
+    {
+     "title": "Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin): VB-G RAM G Act, 2025 (backgrounder, 11 May 2026)",
+     "publisher": "Press Information Bureau, Ministry of Rural Development",
+     "year": 2026,
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026511867601.pdf",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "id": "andhra-aarogyasri-pmjay",
+   "state": "Andhra Pradesh",
+   "state_scheme": "Aarogyasri hospital cover for poor families",
+   "state_scheme_full": "Rajiv Aarogyasri Community Health Insurance Scheme (undivided Andhra Pradesh; continued in Andhra Pradesh and Telangana)",
+   "state_year": 2007,
+   "national_scheme": "Ayushman Bharat PM-JAY hospital cover",
+   "national_scheme_full": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB PM-JAY)",
+   "national_year": 2018,
+   "story": "In 2007 undivided Andhra Pradesh launched Rajiv Aarogyasri, a fully state-paid insurance scheme that gave poor families cashless treatment in listed public and private hospitals, later for about 940 priced procedures. A 2014 study found that families' own hospital spending and heavy borrowing rose in both Andhra Pradesh and Maharashtra but rose less in Andhra Pradesh, a statistically significant gap for rural and the poorest families; hospital admissions also rose faster there, but not significantly. Open Magazine (2019) wrote that PM-JAY \"is modelled along the lines of Aarogyasri\" and combines several state schemes. The Centre's earlier insurance scheme, RSBY, was another forerunner, and we could not confirm any official credit to Aarogyasri.",
+   "national_scale": "By 30 June 2026 PM-JAY had paid for 12.69 crore hospital admissions worth ₹1.92 lakh crore, and over 45.5 crore Ayushman cards had been issued by August 2026.",
+   "link_strength": "reported",
+   "sources": [
+    {
+     "title": "Ayushman Bharat: Warning Symptoms (V. Shoba)",
+     "publisher": "Open Magazine",
+     "year": 2019,
+     "url": "https://openthemagazine.com/feature/ayushman-bharat-warning-symptoms",
+     "type": "other"
+    },
+    {
+     "title": "Changes in addressing inequalities in access to hospital care in Andhra Pradesh and Maharashtra states of India: a difference-in-differences study using repeated cross-sectional surveys (Rao et al.)",
+     "publisher": "BMJ Open",
+     "year": 2014,
+     "url": "https://doi.org/10.1136/bmjopen-2013-004471",
+     "type": "other"
+    },
+    {
+     "title": "Affordable and Accessible Healthcare for All (backgrounder, 12 Aug 2026)",
+     "publisher": "Press Information Bureau, Government of India",
+     "year": 2026,
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026812952101.pdf",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "id": "bihar-nregs-just-in-time-fund-flow",
+   "state": "Bihar",
+   "state_scheme": "Just-in-time release of rural job-scheme wage money: panchayats got no advance and money moved only when named workers and amounts were entered online (CPSMS pilot)",
+   "state_year": 2012,
+   "national_scheme": "Electronic Fund Management System (e-FMS) for MGNREGS, later just-in-time release for all centrally sponsored schemes (PFMS 2016, SNA-SPARSH 2023-2025)",
+   "national_year": 2015,
+   "story": "From September 2012 Bihar stopped giving gram panchayats advances for rural job-scheme wages; money moved only when panchayat staff entered each worker's name and amount online, with no sign-off from block or district officers. A randomised trial in 195 blocks found spending fell 24% with no fall in real work and fewer fake households, but wages were paid more slowly, and officials' lobbying ended the pilot after seven months. The Centre was already encouraging a similar reform, and the Rural Development Ministry cited this trial when it asked the Cabinet in 2015 to adopt e-FMS nationwide, which cut job-scheme spending by a lasting 19%. Just-in-time release now covers every centrally sponsored scheme through SNA-SPARSH (from November 2025), and the VB-G RAM G Act that replaced MGNREGA on 1 July 2026 still pays wages by direct transfer, with compensation when they are late.",
+   "national_scale": "e-FMS in almost all districts by 2015; from 1 November 2025 every centrally sponsored scheme in all states and UTs with legislatures releases central money just in time through SNA-SPARSH",
+   "link_strength": "documented",
+   "sources": [
+    {
+     "title": "E-governance, Accountability, and Leakage in Public Programs: Experimental Evidence from a Financial Management Reform in India (AEJ: Applied Economics 12(4), author copy)",
+     "publisher": "Banerjee, Duflo, Imbert, Mathew and Pande / American Economic Association",
+     "year": 2020,
+     "url": "https://economics.mit.edu/sites/default/files/2022-08/E-Governance%20BiharNREGApaper_2019.06.pdf",
+     "type": "other"
+    },
+    {
+     "title": "Just-in-Time release of Centrally Sponsored Schemes funds through SNA SPARSH: notification of States and Schemes (Office Memorandum, 10 June 2025)",
+     "publisher": "Department of Expenditure, Ministry of Finance",
+     "year": 2025,
+     "url": "https://doe.gov.in/files/circulars_document/OM_dated_10062025_to_all_secys.pdf",
+     "type": "other"
+    },
+    {
+     "title": "Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin): VB-G RAM G Act, 2025 (backgrounder, 11 May 2026)",
+     "publisher": "Press Information Bureau, Ministry of Rural Development",
+     "year": 2026,
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026511867601.pdf",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "id": "karnataka-ump-enam",
+   "state": "Karnataka",
+   "state_scheme": "One online market for all farm mandis",
+   "state_scheme_full": "Unified Market Platform (UMP), run by Rashtriya e-Market Services (ReMS), a joint venture of the Karnataka government and NCDEX Spot Exchange",
+   "state_year": 2014,
+   "national_scheme": "Online national farm market (e-NAM)",
+   "national_scheme_full": "National Agriculture Market (e-NAM)",
+   "national_year": 2016,
+   "story": "Karnataka started electronic auctions in its regulated farm markets (mandis) in 2011, and in 2014 it set up ReMS to bring its mandis onto one online platform with a single trading licence. A study cited in a 2020 review for the Agriculture Ministry compared 16 e-markets with 16 others and found that bids per lot rose from about 6 to 11 and prices rose by about ₹65 a quintal. The same review says the Centre, \"impressed by the success story\" of Karnataka's e-market, launched e-NAM on 14 April 2016 with 21 mandis in 8 states.",
+   "national_scale": "e-NAM grew from 21 mandis in 8 states in April 2016 to 470 mandis in 14 states by October 2017; a current count was not checked for this page.",
+   "link_strength": "documented",
+   "sources": [
+    {
+     "title": "Electronic National Agricultural Market (e-NAM): A Review of Performance and Prospects (Nuthalapati, Bhatt and Beero), study for the Ministry of Agriculture and Farmers Welfare",
+     "publisher": "Agricultural Economics Research Unit, Institute of Economic Growth, Delhi",
+     "year": 2020,
+     "url": "https://desagri.gov.in/wp-content/uploads/2024/04/2020-21-Electronic-National-Agricultural-Market-e-NAM-A-Review-of-Performance-and-Prospects.pdf",
+     "type": "other"
+    },
+    {
+     "title": "The impact of unifying agricultural wholesale markets on prices and farmers' profitability (Levi et al.; one co-author headed ReMS)",
+     "publisher": "Proceedings of the National Academy of Sciences (PNAS)",
+     "year": 2020,
+     "url": "https://doi.org/10.1073/pnas.1906854117",
+     "type": "other"
+    },
+    {
+     "title": "Economic Survey 2014-15, Vol. 1, Chapter 8: A National Market for Agricultural Commodities (section 8.5, Karnataka Model)",
+     "publisher": "Ministry of Finance, Government of India",
+     "year": 2015,
+     "url": "https://www.indiabudget.gov.in/budget2015-2016/es2014-15/echapvol1-08.pdf",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "id": "madhya-pradesh-bhavantar-pdps",
+   "state": "Madhya Pradesh",
+   "state_scheme": "Paying farmers the gap to MSP (Bhavantar)",
+   "state_scheme_full": "Bhavantar Bhugtan Yojana (price deficiency payments for oilseeds and pulses)",
+   "state_year": 2017,
+   "national_scheme": "Price Deficiency Payment Scheme (PM-AASHA)",
+   "national_scheme_full": "Price Deficiency Payment Scheme (PDPS), one of four parts of Pradhan Mantri Annadata Aay Sanrakshan Abhiyan (PM-AASHA)",
+   "national_year": 2018,
+   "story": "In 2017 Madhya Pradesh began paying farmers the gap between the minimum support price (MSP) and the market price, instead of buying their crop. In September 2018 the Centre launched PM-AASHA, which includes a Price Deficiency Payment Scheme that Business Standard describes as \"on the lines of\" Bhavantar; it now pays the gap up to 15% of MSP, mainly for oilseeds. This is a cautionary case: Business Standard reports that Bhavantar was \"riddled with controversies\" from the start, with only about 45% of eligible area registered in its first season and allegations that market prices were kept low to widen the payment.",
+   "national_scale": "PM-AASHA, of which PDPS is one of four parts, has a budget of ₹7,200 crore for 2026-27.",
+   "link_strength": "reported",
+   "sources": [
+    {
+     "title": "PM-AASHA, price deficiency payment scheme: A fact check on its progress",
+     "publisher": "Business Standard",
+     "year": 2021,
+     "url": "https://www.business-standard.com/article/economy-policy/pm-aasha-price-deficiency-payment-scheme-a-fact-check-on-its-progress-121121000050_1.html",
+     "type": "other"
+    },
+    {
+     "title": "Pradhan Mantri Annadata Aay Sanrakshan Abhiyan (PM-AASHA) (backgrounder, 21 Aug 2026)",
+     "publisher": "Press Information Bureau, Government of India",
+     "year": 2026,
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026821965701.pdf",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "id": "telangana-rythu-bandhu-pm-kisan",
+   "state": "Telangana",
+   "state_scheme": "Cash per acre for farmers (Rythu Bandhu)",
+   "state_scheme_full": "Rythu Bandhu (Agriculture Investment Support Scheme)",
+   "state_year": 2018,
+   "national_scheme": "PM-KISAN cash support for farm families",
+   "national_scheme_full": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+   "national_year": 2019,
+   "story": "In May 2018 Telangana began paying every landowning farmer ₹4,000 per acre for each crop season (₹8,000 a year), whatever the size of the holding, and by early 2019 it had reached 58 lakh farmers. On 1 February 2019 the Centre announced PM-KISAN, a flat ₹6,000 a year per farm family, at first only for families with less than 2 hectares. The News Minute reported that Telangana's scheme \"showed the way to the Centre\", but we found no official statement from the Centre crediting it.",
+   "national_scale": "As of November 2025, PM-KISAN had paid over ₹3.70 lakh crore to over 11 crore farm families in 20 instalments.",
+   "link_strength": "reported",
+   "sources": [
+    {
+     "title": "Centre replicates Telangana's Rythu Bandhu scheme to give income support to farmers",
+     "publisher": "The News Minute",
+     "year": 2019,
+     "url": "https://www.thenewsminute.com/article/centre-replicates-telanganas-rythu-bandhu-scheme-give-income-support-farmers-96057",
+     "type": "other"
+    },
+    {
+     "title": "21st Instalment of PM-KISAN (backgrounder, 19 Nov 2025)",
+     "publisher": "Press Information Bureau, Government of India",
+     "year": 2025,
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251120700401.pdf",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "id": "uttar-pradesh-odop",
+   "state": "Uttar Pradesh",
+   "state_scheme": "One District One Product (ODOP)",
+   "state_scheme_full": "One District One Product (ODOP): one signature product per district, backed by branding, margin-money loans, training and market access",
+   "state_year": 2018,
+   "national_scheme": "One District One Product, nationwide",
+   "national_scheme_full": "ODOP approach in the PM Formalisation of Micro Food Processing Enterprises scheme (PMFME, 2020) and the national ODOP initiative run by DPIIT (Ministry of Commerce and Industry)",
+   "national_year": 2020,
+   "story": "In 2018 Uttar Pradesh chose one traditional product for each district, such as Moradabad's brassware, and backed it with branding, margin-money loans, training and trade fairs. In 2020 the Centre's food-processing scheme for small units (PMFME) adopted the ODOP approach and by March 2021 had approved products for 707 districts; the Commerce Ministry's ODOP initiative later spread to over 770 districts, and the Centre calls Uttar Pradesh \"the pioneering state\" behind it. Uttar Pradesh's exports rose from ₹88,967 crore in 2017-18 to ₹1.71 lakh crore in 2023-24 (about 92% more), but that is a before-after figure, not proof of what ODOP did.",
+   "national_scale": "As of December 2025, ODOP had been adopted nationally in over 770 districts, with over 1,200 products listed on DPIIT's portal.",
+   "link_strength": "documented",
+   "sources": [
+    {
+     "title": "One District One Product (ODOP): A Journey from Local Streets to Global Shelves (backgrounder, 23 Jan 2026)",
+     "publisher": "Press Information Bureau, Government of India",
+     "year": 2026,
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc2026123764601.pdf",
+     "type": "other"
+    },
+    {
+     "title": "PM Formalisation of Micro Food Processing Enterprises (PMFME) scheme adopts the ODOP approach (23 Mar 2021)",
+     "publisher": "Press Information Bureau, Ministry of Food Processing Industries",
+     "year": 2021,
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1706976",
+     "type": "other"
+    }
+   ]
+  }
+ ]
+}
