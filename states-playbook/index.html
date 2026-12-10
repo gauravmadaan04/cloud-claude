@@ -30,12 +30,13 @@
       <button class="more-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav" class="site-nav" aria-label="Main">
         <a href="#/ideas" data-nav="ideas">All ideas</a>
+        <a href="#/new" data-nav="new">New ideas</a>
         <a href="#/states" data-nav="states">My state</a>
         <a href="#/leaders" data-nav="leaders">For leaders</a>
         <a href="#/impact" data-nav="impact">Calculator</a>
         <a href="#/precedents" data-nav="precedents">Done before</a>
         <a href="#/method" data-nav="method">How we check</a>
-        <a href="#/contribute" data-nav="contribute">Help improve</a>
+        <a class="nav-extra" href="#/contribute" data-nav="contribute">Help improve</a>
         <div class="textsize" role="group" aria-label="Text size">
           <span>Text size</span>
           <button type="button" data-size="1" aria-label="Smaller text" aria-pressed="false">A</button>
@@ -51,8 +52,9 @@
       <p>Loading the playbook…</p>
       <noscript>
         <p>This site needs JavaScript for its interactive pages. All the data is open:
-        <a href="data/policies.json">data/policies.json</a>, <a href="data/precedents.json">data/precedents.json</a>, <a href="data/context.json">data/context.json</a>
-        and <a href="data/leaders.json">data/leaders.json</a>.</p>
+        <a href="data/policies.json">data/policies.json</a>, <a href="data/precedents.json">data/precedents.json</a>, <a href="data/context.json">data/context.json</a>,
+        <a href="data/leaders.json">data/leaders.json</a>, <a href="data/votes.json">data/votes.json</a>
+        and <a href="data/new-ideas.json">data/new-ideas.json</a>.</p>
       </noscript>
     </div>
   </main>
@@ -73,6 +75,8 @@
           <li><a href="data/precedents.json" download>precedents.json</a></li>
           <li><a href="data/context.json" download>context.json</a></li>
           <li><a href="data/leaders.json" download>leaders.json</a></li>
+          <li><a href="data/votes.json" download>votes.json</a></li>
+          <li><a href="data/new-ideas.json" download>new-ideas.json</a></li>
         </ul>
       </div>
       <div>

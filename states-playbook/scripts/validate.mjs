@@ -22,6 +22,21 @@ const GROUPS = ['women', 'mothers', 'girls', 'students', 'parents', 'farmers', '
   'patients', 'city-residents', 'tribal', 'coastal', 'businesses', 'everyone'];
 const VISIBILITY = ['high', 'medium', 'low'];
 const VOTE_EVIDENCE = ['strong', 'suggestive', 'mixed', 'commentary'];
+const VOTE_TYPES = ['cash-transfer', 'private-goods', 'health-care', 'schooling', 'local-works', 'power-water-supply', 'safety',
+  'service-delivery', 'disaster-relief', 'jobs-income', 'rules-reforms', 'representation'];
+const ELECTORS = 979751847;
+/** The votes block: who benefits, as inputs to the vote estimate. */
+function checkVotes(at, v, ref) {
+  if (!v) return;
+  if (!VOTE_TYPES.includes(v.type)) err(at, `votes.type "${v.type}" not in the list`);
+  if (!['state', 'shared', 'unclear'].includes(v.credit)) err(at, `votes.credit "${v.credit}" (state, shared or unclear)`);
+  if (v.felt_as && !['personal', 'household', 'shared'].includes(v.felt_as)) err(at, `votes.felt_as "${v.felt_as}"`);
+  for (const f of ['beneficiary_households', 'beneficiary_voters']) if (v[f] != null && !isNum(v[f])) err(at, `votes.${f} must be a number or null`);
+  if (isNum(v.beneficiary_voters) && v.beneficiary_voters > ELECTORS) err(at, 'votes.beneficiary_voters is more than all voters');
+  if (!isStr(v.basis)) err(at, 'votes.basis (the arithmetic) missing');
+  for (const l of v.losers || []) if (l.voters != null && !isNum(l.voters)) err(at, 'votes.losers voters must be a number or null');
+  for (const sid of v.sources || []) ref?.(sid, 'votes');
+}
 const thisYear = new Date().getFullYear();
 
 const errors = [];
@@ -134,6 +149,8 @@ for (const [i, p] of (pol.policies || []).entries()) {
       ref(x.source, `politics.evidence[${j}]`);
     }
   } else if (!p.lesson) warn(at, 'no politics block');
+  if (p.votes) checkVotes(at, p.votes, ref);
+  else if (!p.lesson) warn(at, 'no votes block (no vote estimate will show)');
   for (const s of srcIds) if (!used.has(s)) warn(at, `source ${s} is never cited`);
   const imp = p.impact;
   if (!p.lesson) {
@@ -200,8 +217,51 @@ if (lead) {
   }
 }
 
+/* votes.json (optional): conversion rates by kind of policy, credit, and real seat margins */
+const votes = await readOpt('data/votes.json');
+if (votes) {
+  if (!isNum(votes.electors)) err('votes', 'electors must be a number');
+  for (const [k, t] of Object.entries(votes.types || {})) {
+    const at = `votes.types.${k}`;
+    if (!VOTE_TYPES.includes(k)) err(at, 'type id not in the list');
+    const c = t.conversion || {};
+    if (![c.low, c.central, c.high].every(isNum)) err(at, 'conversion needs numbers low, central, high');
+    else if (!(c.low <= c.central && c.central <= c.high)) err(at, 'conversion must be low ≤ central ≤ high');
+    if (t.total != null && (!isNum(t.total) || !isNum(t.positive) || t.positive > t.total)) err(at, 'positive / total counts are wrong');
+    for (const st of t.studies || []) if (!isUrl(st.url)) warn(at, `study without a URL: ${st.title || ''}`);
+  }
+  for (const k of ['state', 'shared', 'unclear']) if (votes.credit?.[k] && !isNum(votes.credit[k].value)) err(`votes.credit.${k}`, 'value must be a number');
+  for (const [code, e] of Object.entries(votes.elections || {})) {
+    const at = `votes.elections.${code}`;
+    if (!states.some((s) => s.code === code)) err(at, 'unknown state code');
+    if (!Array.isArray(e.margins_pct) || !e.margins_pct.every((m) => isNum(m) && m >= 0 && m <= 100)) err(at, 'margins_pct must be numbers from 0 to 100');
+    if (!isNum(e.mean_votes_per_seat)) err(at, 'mean_votes_per_seat must be a number');
+    if (isNum(e.seats) && Math.abs(e.seats - (e.margins_pct || []).length) > 2) warn(at, `${(e.margins_pct || []).length} margins for ${e.seats} seats`);
+    if (!e.source?.url) warn(at, 'no source');
+  }
+}
+
+/* new-ideas.json (optional): proven ideas no state runs at scale */
+const fresh = await readOpt('data/new-ideas.json');
+for (const [i, x] of (fresh?.ideas || []).entries()) {
+  const at = `new-idea[${i}] ${x.id || ''}`;
+  if (!x.id || ids.has(x.id)) err(at, 'missing or duplicate id');
+  ids.add(x.id);
+  for (const f of ['name', 'short', 'what', 'tested_in', 'evidence_note']) if (!isStr(x[f])) err(at, `missing ${f}`);
+  if (!SECTORS.includes(x.sector)) err(at, `sector "${x.sector}" not in the list`);
+  if (!['A', 'B', 'C'].includes(x.evidence_level)) err(at, `evidence_level "${x.evidence_level}"`);
+  const sids = new Set((x.sources || []).map((s) => s.id));
+  for (const s of x.sources || []) { if (!isUrl(s.url)) err(at, `source ${s.id} has no valid URL`); if (!SOURCE_TYPES.includes(s.type)) warn(at, `source ${s.id} type "${s.type}"`); }
+  const ref = (sid, where) => { for (const one of String(sid || '').split(/[,\s]+/).filter(Boolean)) if (!sids.has(one)) err(at, `${where} cites missing source ${one}`); };
+  for (const r of x.results || []) ref(r.source, 'results');
+  if (x.funding && !STRAIN.includes(x.funding.strain)) err(at, `funding.strain "${x.funding.strain}"`);
+  for (const r of x.funding?.routes || []) { if (!ROUTES.includes(r.route)) err(at, `route "${r.route}"`); if (r.source) ref(r.source, 'funding.routes'); }
+  for (const g of x.politics?.who || []) if (!GROUPS.includes(g.group)) err(at, `politics.who group "${g.group}"`);
+  checkVotes(at, x.votes, null);
+}
+
 for (const w of warnings) console.warn(`warn  ${w}`);
 for (const e of errors) console.error(`ERROR ${e}`);
-console.log(`\n${(pol.policies || []).length} policies, ${(prec.precedents || []).length} precedents, ${(ctx.gaps || []).length} gap indicators${lead ? `, ${(lead.routes || []).length} funding routes, ${(lead.lessons || []).length} vote lessons` : ''}`);
+console.log(`\n${(pol.policies || []).length} policies, ${(prec.precedents || []).length} precedents, ${(ctx.gaps || []).length} gap indicators${lead ? `, ${(lead.routes || []).length} funding routes, ${(lead.lessons || []).length} vote lessons` : ''}${votes ? `, ${Object.keys(votes.types || {}).length} vote types, ${Object.keys(votes.elections || {}).length} elections` : ''}${fresh ? `, ${(fresh.ideas || []).length} new ideas` : ''}`);
 console.log(`${errors.length} errors, ${warnings.length} warnings`);
 process.exit(errors.length ? 1 : 0);

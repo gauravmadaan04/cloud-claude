@@ -665,6 +665,97 @@
           "type": "string"
         }
       }
+    },
+    "votes": {
+      "type": "object",
+      "description": "Inputs to the vote estimate: who benefits. The site works out the estimate from these and data/votes.json.",
+      "properties": {
+        "type": {
+          "enum": [
+            "cash-transfer",
+            "private-goods",
+            "health-care",
+            "schooling",
+            "local-works",
+            "power-water-supply",
+            "safety",
+            "service-delivery",
+            "disaster-relief",
+            "jobs-income",
+            "rules-reforms",
+            "representation"
+          ],
+          "description": "Kind of policy, which picks the rise in support from studies of similar policies"
+        },
+        "felt_as": {
+          "enum": [
+            "personal",
+            "household",
+            "shared"
+          ]
+        },
+        "beneficiary_households": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Households in all of India with someone who directly benefits at least once in a five-year term"
+        },
+        "beneficiary_voters": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Voters in those households"
+        },
+        "basis": {
+          "type": "string",
+          "description": "The arithmetic, in plain words"
+        },
+        "credit": {
+          "enum": [
+            "state",
+            "shared",
+            "unclear"
+          ],
+          "description": "Who voters would credit: a state-branded benefit, one shared with a central scheme, or a back-office reform"
+        },
+        "credit_note": {
+          "type": "string"
+        },
+        "losers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "who": {
+                "type": "string"
+              },
+              "voters": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "why": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Ids of entries in sources[]"
+        }
+      },
+      "required": [
+        "type",
+        "credit",
+        "basis"
+      ]
     }
   }
 }
