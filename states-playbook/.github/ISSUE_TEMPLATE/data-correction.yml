@@ -1,0 +1,32 @@
+name: Data correction
+description: A number, date, source or claim on the site is wrong or out of date
+title: "Correction: "
+labels: ["data-correction"]
+body:
+  - type: input
+    id: policy
+    attributes:
+      label: Policy or page
+      description: Name or link of the policy page (or "precedents", "context")
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong
+      description: Quote the figure or sentence as it appears on the site
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What it should be
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source link
+      description: Primary sources (government data, the study itself) are best
+    validations:
+      required: true

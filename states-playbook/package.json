@@ -1,0 +1,14 @@
+{
+  "name": "india-states-playbook",
+  "version": "1.0.0",
+  "description": "Open-source, source-backed catalogue of Indian state policies that worked, with national impact estimates and implementation playbooks.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "validate": "node scripts/validate.mjs",
+    "test": "node scripts/validate.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

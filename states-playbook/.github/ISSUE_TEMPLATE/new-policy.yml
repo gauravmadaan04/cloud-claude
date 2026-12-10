@@ -1,0 +1,38 @@
+name: New policy
+description: Suggest a state policy that worked (or a failure worth learning from)
+title: "New policy: "
+labels: ["new-policy"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Policy name and state
+      placeholder: "e.g. Mukhyamantri Balika Cycle Yojana, Bihar (2006)"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What it does
+      description: Who gets what, delivered how
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence of results
+      description: Numbers with links. Studies, evaluations, government data, reporting.
+    validations:
+      required: true
+  - type: textarea
+    id: national
+    attributes:
+      label: Is there a national version?
+      description: If yes, how is it weaker or narrower than the state model?
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of entry
+      options:
+        - It worked (playbook entry)
+        - It failed or had serious trade-offs (lesson entry)

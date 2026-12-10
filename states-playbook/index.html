@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>India States Playbook: proven in one state, ready for all</title>
+  <meta name="description" content="An open-source, source-backed catalogue of policies that worked in one Indian state, the evidence behind them, what they would do for India if scaled, and how to implement them.">
+  <meta name="theme-color" content="#14213d">
+  <meta property="og:title" content="India States Playbook">
+  <meta property="og:description" content="Policies that worked in one Indian state, with the evidence, the national impact and an implementation playbook. Open data, open source.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Apply the saved theme before first paint, so the page never flashes the wrong colours.
+    (function () {
+      try {
+        var t = localStorage.getItem('isp-theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#/" aria-label="India States Playbook, home">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="12" height="12" rx="3"/><rect x="18" y="2" width="12" height="12" rx="3" opacity=".45"/><rect x="2" y="18" width="12" height="12" rx="3" opacity=".45"/><rect x="18" y="18" width="12" height="12" rx="3" opacity=".45"/></svg>
+        <span><strong>India States Playbook</strong><small>Proven in one state. Ready for all.</small></span>
+      </a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="#/playbook" data-nav="playbook">Playbook</a>
+        <a href="#/impact" data-nav="impact">Impact builder</a>
+        <a href="#/states" data-nav="states">States</a>
+        <a href="#/precedents" data-nav="precedents">Precedents</a>
+        <a href="#/method" data-nav="method">Method</a>
+        <a href="#/contribute" data-nav="contribute">Contribute</a>
+        <button class="theme-btn" type="button" aria-label="Switch colour theme" title="Switch colour theme">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="wrap loading" id="view">
+      <p>Loading the playbook…</p>
+      <noscript>
+        <p>This site needs JavaScript to show the interactive playbook. All the data is open:
+        <a href="data/policies.json">data/policies.json</a>, <a href="data/precedents.json">data/precedents.json</a>
+        and <a href="data/context.json">data/context.json</a>.</p>
+      </noscript>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <strong>India States Playbook</strong>
+        <p>An independent, open-source project. Not affiliated with the Government of India or any state government,
+        party or company. Every figure links to its source; estimates of national impact are indicative and their
+        assumptions are shown.</p>
+      </div>
+      <div>
+        <strong>Open data</strong>
+        <ul class="plain">
+          <li><a href="data/policies.json" download>policies.json</a></li>
+          <li><a href="#" data-action="csv">policies.csv</a></li>
+          <li><a href="data/precedents.json" download>precedents.json</a></li>
+          <li><a href="data/context.json" download>context.json</a></li>
+        </ul>
+      </div>
+      <div>
+        <strong>Licences</strong>
+        <p>Code: MIT. Data and text: CC BY 4.0. Cite as “India States Playbook (open-source), accessed &lt;date&gt;”.</p>
+        <p><a href="#/contribute">Report an error or add a policy</a></p>
+      </div>
+    </div>
+  </footer>
+  <div class="tooltip" role="tooltip" hidden></div>
+</body>
+</html>
