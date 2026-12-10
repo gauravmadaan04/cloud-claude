@@ -67,6 +67,9 @@ pre-filled GitHub issue.
 
 The site also exports `policies.csv` from the footer.
 
+[OPEN-CHECKS.md](OPEN-CHECKS.md) lists the points the research could not settle (dates, assumptions, sources that
+could not be opened). It is regenerated with the data, and each item is a good first contribution.
+
 ## Design
 Self-hosted typefaces Anek Latin and Mukta (Ek Type, SIL Open Font Licence) in `fonts/`, chosen because they also cover
 Devanagari for future Hindi pages. Colours: indigo, turmeric and kumkum red, with chart colours checked for colour-blind

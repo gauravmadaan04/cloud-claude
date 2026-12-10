@@ -1369,7 +1369,7 @@ function viewLeaders(params) {
             <div class="vl-top"><span class="ev-badge" data-s="${esc(x.strength)}" data-tip="${esc(VOTE_EV[x.strength]?.long || '')}" tabindex="0">${esc(VOTE_EV[x.strength]?.label || x.strength)}</span></div>
             <h3>${esc(x.title)}</h3>
             <p>${esc(x.text)}</p>
-            ${(x.examples || []).length ? `<ul class="ticks">${x.examples.map((e) => `<li>${esc(e)}</li>`).join('')}</ul>` : ''}
+            ${(x.examples || []).length ? `<ul class="vl-cases">${x.examples.map((e) => `<li>${esc(e)}</li>`).join('')}</ul>` : ''}
             <p class="small">${leaderSource(x.sources)}</p>
           </article>`).join('')}</div>` : '<p class="muted">The evidence review is being compiled.</p>'}
         ${groups.length ? `<h3 class="sub-h" style="margin-top:28px">Large groups of voters these ideas reach</h3>
@@ -1552,6 +1552,7 @@ node scripts/validate.mjs     # check the data</code></pre>
 
       <h2>Most wanted</h2>
       <ul>
+        <li>Settle the <b>open checks</b>: about 80 points our research could not confirm, listed in <code>OPEN-CHECKS.md</code> with what to look for. Each is a good first contribution.</li>
         <li>Translations into Hindi and other Indian languages. The typefaces already support Devanagari.</li>
         <li>District-level data and state budget figures for each idea.</li>
         <li>New evaluations as they come out, and ideas from states with few entries so far, especially the North-East.</li>
