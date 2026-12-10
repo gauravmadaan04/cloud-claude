@@ -7,8 +7,15 @@
   "required": ["id", "name", "short", "state", "year", "sector", "summary", "evidence_level", "evidence_note", "results", "sources"],
   "properties": {
     "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
-    "name": { "type": "string", "description": "Official scheme or policy name" },
-    "short": { "type": "string", "description": "Plain-English description, up to about 12 words" },
+    "name": { "type": "string", "description": "Plain-English title, up to about 60 characters (e.g. 'Bicycles for girls starting Class 9')" },
+    "official_name": { "type": "string", "description": "The scheme's official name" },
+    "short": { "type": "string", "description": "One plain sentence, up to about 110 characters" },
+    "tags": { "type": "array", "items": { "type": "string" }, "description": "Everyday search words, including common Indian terms" },
+    "hero": {
+      "type": "object", "required": ["value", "label"],
+      "description": "The single most important verified result, shown as a big number on cards and the home page",
+      "properties": { "value": { "type": "string", "maxLength": 14 }, "label": { "type": "string" }, "source": { "type": "string" } }
+    },
     "state": { "type": "string", "description": "Origin state, or 'City, State'" },
     "state_code": { "type": "string", "description": "Optional two-letter code from data/states.json when the name does not match" },
     "year": { "type": "integer", "minimum": 1900 },
@@ -56,7 +63,7 @@
       "type": "object",
       "description": "Editor's national model used by the impact builder. Outcome is multiplied by the replication factor; cost is not.",
       "properties": {
-        "reach": { "type": ["number", "null"] }, "reach_unit": { "type": "string" },
+        "reach": { "type": ["number", "null"] }, "reach_unit": { "type": "string" }, "reach_source": { "type": ["string", "null"] },
         "annual_cost_cr": { "type": ["number", "null"], "description": "Gross national cost per year in ₹ crore; negative means a net saving" },
         "cost_note": { "type": "string" },
         "outcome_value": { "type": ["number", "null"], "description": "Outcome at 100% of the origin effect" },

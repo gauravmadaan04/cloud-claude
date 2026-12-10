@@ -1,1 +1,423 @@
-{"fiscal":{"gdp_cr":33068000,"gdp_year":"2024-25","gg_exp_cr":9000000,"gg_exp_year":"2024-25"},"gaps":[{"label":"Infant mortality","unit":"deaths per 1,000 live births","better":"lower","india":26,"best":{"state":"Kerala","value":6},"worst":{"state":"Madhya Pradesh","value":40},"year":"2021","source":{"url":"https://example.org","publisher":"SRS"}},{"label":"Female LFPR","unit":"%","better":"higher","india":41.7,"best":{"state":"Himachal Pradesh","value":60},"worst":{"state":"Bihar","value":20},"year":"2023-24","source":{"url":"https://example.org","publisher":"PLFS"}}]}
+{
+ "updated": "2026-12-10",
+ "gaps": [
+  {
+   "id": "imr",
+   "label": "Babies who die before their first birthday",
+   "plain": "out of every 1,000 born",
+   "unit": "infant deaths per 1,000 live births",
+   "better": "lower",
+   "india": 24,
+   "best": {
+    "state": "Kerala",
+    "value": 8
+   },
+   "worst": {
+    "state": "Chhattisgarh",
+    "value": 36
+   },
+   "year": "2024",
+   "note": "Best large state shown. Manipur reports 2 but from a small sample. Kerala's range is 3 to 12.",
+   "source": {
+    "title": "SRS Bulletin, Vol. 59 No. 1 (Reference Year 2024, May 2026), Table 1: Birth Rate, Death Rate, Natural Growth Rate and Infant Mortality Rate, 2024",
+    "publisher": "Office of the Registrar General of India, Ministry of Home Affairs",
+    "year": 2026,
+    "url": "https://censusindia.gov.in/nada/index.php/catalog/47150/download/51394/SRS_Bulletin_2024_Vol_59_No_1.pdf",
+    "label": "SRS 2024"
+   }
+  },
+  {
+   "id": "mmr",
+   "label": "Mothers who die in pregnancy or childbirth",
+   "plain": "out of every 1 lakh births",
+   "unit": "maternal deaths per 1,00,000 live births",
+   "better": "lower",
+   "india": 87,
+   "best": {
+    "state": "Kerala",
+    "value": 24
+   },
+   "worst": {
+    "state": "Uttar Pradesh",
+    "value": 154
+   },
+   "year": "2022–24",
+   "source": {
+    "title": "Special Bulletin on Maternal Mortality in India 2022-24 (SRS, May 2026), Table 1",
+    "publisher": "Office of the Registrar General of India, Ministry of Home Affairs",
+    "year": 2026,
+    "url": "https://censusindia.gov.in/nada/index.php/catalog/47151/download/51395/SRS_MMR_Bulletin_2022_2024.pdf",
+    "label": "SRS 2022–24"
+   }
+  },
+  {
+   "id": "reading",
+   "label": "Class 3 children who can read a Class 2 book",
+   "plain": "government schools in villages",
+   "unit": "% of children",
+   "unit_suffix": "%",
+   "better": "higher",
+   "india": 23.4,
+   "best": {
+    "state": "Himachal Pradesh",
+    "value": 49.7
+   },
+   "worst": {
+    "state": "Telangana",
+    "value": 6.8
+   },
+   "year": "2024",
+   "source": {
+    "title": "Annual Status of Education Report (Rural) 2024: state-wise table, % of government-school children in Std III who can read Std II level text (2018, 2022, 2024), and National Findings",
+    "publisher": "ASER Centre / Pratham",
+    "year": 2025,
+    "url": "https://asercentre.org/wp-content/uploads/2022/12/ASER_2024_Final-Report_13_2_24-1.pdf",
+    "label": "ASER 2024"
+   }
+  },
+  {
+   "id": "women-work",
+   "label": "Women who work or are looking for work",
+   "plain": "women aged 15 and over",
+   "unit": "% of women",
+   "unit_suffix": "%",
+   "better": "higher",
+   "india": 41.7,
+   "best": {
+    "state": "Meghalaya",
+    "value": 71.8
+   },
+   "worst": {
+    "state": "Haryana",
+    "value": 24.2
+   },
+   "year": "2023–24",
+   "source": {
+    "title": "Annual Report, Periodic Labour Force Survey, July 2023 - June 2024, Appendix A, Table 16: LFPR (%) by usual status (ps+ss) for each State/UT, age 15 years and above",
+    "publisher": "National Statistics Office, Ministry of Statistics and Programme Implementation",
+    "year": 2024,
+    "url": "https://www.mospi.gov.in/sites/default/files/publication_reports/AnnualReport_PLFS2023-24L2.pdf",
+    "label": "PLFS 2023–24"
+   }
+  },
+  {
+   "id": "poverty",
+   "label": "People who are poor in many ways at once",
+   "plain": "lacking health, schooling or living standards",
+   "unit": "% of people (multidimensional poverty)",
+   "unit_suffix": "%",
+   "better": "lower",
+   "india": 14.96,
+   "best": {
+    "state": "Kerala",
+    "value": 0.55
+   },
+   "worst": {
+    "state": "Bihar",
+    "value": 33.76
+   },
+   "year": "2019–21",
+   "source": {
+    "title": "National Multidimensional Poverty Index: A Progress Review 2023 (state-wise headcount ratios, NFHS-4 2015-16 and NFHS-5 2019-21)",
+    "publisher": "NITI Aayog (with OPHI and UNDP)",
+    "year": 2023,
+    "url": "https://www.niti.gov.in/sites/default/files/2023-08/India-National-Multidimentional-Poverty-Index-2023.pdf",
+    "label": "NITI Aayog MPI 2023"
+   }
+  },
+  {
+   "id": "income",
+   "label": "Income per person in a year",
+   "plain": "rupees, at current prices",
+   "unit": "rupees per person a year",
+   "unit_prefix": "₹",
+   "better": "higher",
+   "india": 188892,
+   "best": {
+    "state": "Sikkim",
+    "value": 587743
+   },
+   "worst": {
+    "state": "Bihar",
+    "value": 62201
+   },
+   "year": "2023–24",
+   "note": "India figure is national income per person; state figures are state income per person.",
+   "source": {
+    "title": "Economic Survey 2025-26, Statistical Appendix, Table 1.11A: Per Capita Net State Domestic Product at Current Prices (2011-12 series), as on 01.08.2025",
+    "publisher": "Ministry of Finance, Government of India",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/economicsurvey/doc/stat/tab1.11a.pdf",
+    "label": "Economic Survey 2025–26"
+   }
+  }
+ ],
+ "gap_math": [
+  {
+   "id": "babies",
+   "value": "4.1 lakh",
+   "label": "fewer babies would die each year if all of India matched Kerala",
+   "detail": "About 2.56 crore births a year × (24 − 8) deaths per 1,000. An upper bound: income and education matter too, not only policy.",
+   "source": {
+    "title": "SRS Bulletin, Vol. 59 No. 1 (Reference Year 2024, May 2026), Table 1: Birth Rate, Death Rate, Natural Growth Rate and Infant Mortality Rate, 2024",
+    "publisher": "Office of the Registrar General of India, Ministry of Home Affairs",
+    "year": 2026,
+    "url": "https://censusindia.gov.in/nada/index.php/catalog/47150/download/51394/SRS_Bulletin_2024_Vol_59_No_1.pdf",
+    "label": "SRS 2024"
+   }
+  },
+  {
+   "id": "mothers",
+   "value": "16,000",
+   "label": "fewer mothers would die each year at Kerala’s rate",
+   "detail": "About 2.56 crore births × (87 − 24) per lakh. Treat it as an order of magnitude: state estimates have wide margins.",
+   "source": {
+    "title": "Special Bulletin on Maternal Mortality in India 2022-24 (SRS, May 2026), Table 1",
+    "publisher": "Office of the Registrar General of India, Ministry of Home Affairs",
+    "year": 2026,
+    "url": "https://censusindia.gov.in/nada/index.php/catalog/47151/download/51395/SRS_MMR_Bulletin_2022_2024.pdf",
+    "label": "SRS 2022–24"
+   }
+  },
+  {
+   "id": "income",
+   "value": "9.4 times",
+   "label": "Income per person in Sikkim compared with Bihar",
+   "detail": "₹5,87,743 against ₹62,201 a year (2023–24). The same country, very different chances.",
+   "source": {
+    "title": "Economic Survey 2025-26, Statistical Appendix, Table 1.11A: Per Capita Net State Domestic Product at Current Prices (2011-12 series), as on 01.08.2025",
+    "publisher": "Ministry of Finance, Government of India",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/economicsurvey/doc/stat/tab1.11a.pdf",
+    "label": "Economic Survey 2025–26"
+   }
+  }
+ ],
+ "fiscal": {
+  "gdp_cr": 33068145,
+  "gdp_year": "2024–25",
+  "gdp_source": {
+   "title": "Economic Survey 2025-26, Statistical Appendix, Table 1.6: Components of Gross Domestic Product at Current Prices (Rs crore, 2011-12 series; source NSO)",
+   "publisher": "Ministry of Finance, Government of India",
+   "year": 2026,
+   "url": "https://www.indiabudget.gov.in/economicsurvey/doc/stat/tab1.6.pdf"
+  },
+  "gg_exp_cr": 8579810,
+  "gg_exp_year": "2023–24",
+  "gg_exp_source": {
+   "title": "Economic Survey 2025-26, Statistical Appendix, Table 2.6: Receipts and Disbursements of States and consolidated General Government (Rs crore)",
+   "publisher": "Ministry of Finance, Government of India",
+   "year": 2026,
+   "url": "https://www.indiabudget.gov.in/economicsurvey/doc/stat/tab2.6.pdf"
+  },
+  "states_share_pct": 61.9,
+  "population": 1423435000,
+  "population_year": "1 March 2026 (projection)",
+  "population_source": {
+   "title": "Population Projections for India and States 2011-2036, Report of the Technical Group on Population Projections (Nov 2019), Table 8: projected total population as on 1st March ('000)",
+   "publisher": "National Commission on Population, Ministry of Health and Family Welfare",
+   "year": 2020,
+   "url": "https://nhm.gov.in/New_Updates_2018/Report_Population_Projection_2019.pdf"
+  },
+  "births": 25594343,
+  "births_note": "18.3/1000 x 1,398,598,000",
+  "note": "States spend about 62% of all government money, and health, schooling, police, water and farming are mostly state subjects. That is why state ideas matter."
+ },
+ "items": [
+  {
+   "id": "population-2026",
+   "label": "People in India",
+   "value": "142.3 crore (projected, 1 March 2026)",
+   "detail": "Official projection of 1,423,435 thousand people on 1 March 2026 (1,411,016 thousand on 1 March 2025; 1,398,598 thousand on 1 March 2024). The UN World Population Prospects 2024 is higher (about 1.45 billion in 2024; about 1.46 billion in 2025 per republished UN data, not opened). No census count exists after 2011; Census 2027 is under way.",
+   "source": {
+    "title": "Population Projections for India and States 2011-2036, Report of the Technical Group on Population Projections (Nov 2019), Table 8: projected total population as on 1st March ('000)",
+    "publisher": "National Commission on Population, Ministry of Health and Family Welfare",
+    "year": 2020,
+    "url": "https://nhm.gov.in/New_Updates_2018/Report_Population_Projection_2019.pdf",
+    "type": "government",
+    "verified": true,
+    "verified_via": "opened"
+   }
+  },
+  {
+   "id": "states-uts",
+   "label": "States and Union Territories",
+   "value": "28 states and 8 Union Territories",
+   "detail": "PLFS 2023-24 Table 16 lists 28 states and 8 UTs (Andaman and Nicobar, Chandigarh, Dadra and Nagar Haveli and Daman and Diu, Delhi, Jammu and Kashmir, Ladakh, Lakshadweep, Puducherry). The count has stood since the January 2020 merger of Dadra and Nagar Haveli with Daman and Diu (reference sites; an MHA page could not be reached).",
+   "source": {
+    "title": "Annual Report, Periodic Labour Force Survey, July 2023 - June 2024, Appendix A, Table 16: LFPR (%) by usual status (ps+ss) for each State/UT, age 15 years and above",
+    "publisher": "National Statistics Office, Ministry of Statistics and Programme Implementation",
+    "year": 2024,
+    "url": "https://www.mospi.gov.in/sites/default/files/publication_reports/AnnualReport_PLFS2023-24L2.pdf",
+    "type": "government",
+    "verified": true,
+    "verified_via": "opened"
+   }
+  },
+  {
+   "id": "states-share-gg-spending",
+   "label": "States' share of all government spending",
+   "value": "About 62% (2023-24)",
+   "detail": "States' total disbursements of Rs 53,08,361 crore divided by consolidated general government disbursements of Rs 85,79,810 crore in 2023-24 = 61.9% (64.3% in 2024-25 RE). RBI's State Finances 2022-23 states: 'States account for 60 per cent of general government expenditure in India'. States' totals include spending financed by central transfers.",
+   "source": {
+    "title": "Economic Survey 2025-26, Statistical Appendix, Table 2.6: Receipts and Disbursements of States and consolidated General Government (Rs crore)",
+    "publisher": "Ministry of Finance, Government of India",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/economicsurvey/doc/stat/tab2.6.pdf",
+    "type": "government",
+    "verified": true,
+    "verified_via": "opened"
+   }
+  },
+  {
+   "id": "states-social-spending",
+   "label": "States' social sector spending",
+   "value": "8.2% of GDP (2025-26 budget estimates)",
+   "detail": "RBI: 'Social sector expenditure is expected to be the major driver of revenue expenditure in 2025-26, with a budget estimate of 8.2 per cent of GDP.' Health, education, nutrition, water and welfare are mostly state subjects, so states, not the Centre, carry most of this spending.",
+   "source": {
+    "title": "State Finances: A Study of Budgets of 2025-26 (23 Jan 2026), Chapter II: Fiscal Position of the State Governments, para 2.12",
+    "publisher": "Reserve Bank of India",
+    "year": 2026,
+    "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23692",
+    "type": "government",
+    "verified": true,
+    "verified_via": "opened"
+   }
+  },
+  {
+   "id": "imr-gap",
+   "label": "Infant deaths per 1,000 live births (2024)",
+   "value": "India 24; best large state Kerala 8; worst Chhattisgarh 36",
+   "detail": "SRS 2024: Madhya Pradesh and Uttar Pradesh 35 each; Maharashtra 13; Tamil Nadu 11. Among smaller states Manipur reports 2, but its estimate rests on only 130 sample units. Kerala's 95% confidence interval is 3 to 12 (it was 5 in 2023). A baby born in Chhattisgarh is about 4.5 times as likely to die before age one as one born in Kerala.",
+   "source": {
+    "title": "SRS Bulletin, Vol. 59 No. 1 (Reference Year 2024, May 2026), Table 1: Birth Rate, Death Rate, Natural Growth Rate and Infant Mortality Rate, 2024",
+    "publisher": "Office of the Registrar General of India, Ministry of Home Affairs",
+    "year": 2026,
+    "url": "https://censusindia.gov.in/nada/index.php/catalog/47150/download/51394/SRS_Bulletin_2024_Vol_59_No_1.pdf",
+    "type": "government",
+    "verified": true,
+    "verified_via": "opened"
+   }
+  },
+  {
+   "id": "mmr-gap",
+   "label": "Mothers dying per 1 lakh live births (2022-24)",
+   "value": "India 87; best Kerala 24; worst Uttar Pradesh 154",
+   "detail": "SRS special bulletin 2022-24: Tamil Nadu 25, Maharashtra 37, Andhra Pradesh 39, Madhya Pradesh 135, Chhattisgarh and Odisha 124. India's MMR fell from 130 (2014-16) to 87. State estimates have wide intervals (Kerala 0-50; Uttar Pradesh 115-192).",
+   "source": {
+    "title": "Special Bulletin on Maternal Mortality in India 2022-24 (SRS, May 2026), Table 1",
+    "publisher": "Office of the Registrar General of India, Ministry of Home Affairs",
+    "year": 2026,
+    "url": "https://censusindia.gov.in/nada/index.php/catalog/47151/download/51395/SRS_MMR_Bulletin_2022_2024.pdf",
+    "type": "government",
+    "verified": true,
+    "verified_via": "opened"
+   }
+  },
+  {
+   "id": "female-lfpr-gap",
+   "label": "Women (15+) in the labour force (2023-24)",
+   "value": "India 41.7%; highest state Meghalaya 71.8%; lowest state Haryana 24.2%",
+   "detail": "PLFS July 2023-June 2024, usual status (ps+ss), rural plus urban: Sikkim 68.2%, Himachal Pradesh 67.6%, Bihar 30.5%, Punjab 31.1%. Among UTs, Lakshadweep 17.1% and Delhi 18.5%. PLFS moved to a calendar-year design from 2025; newer annual figures were not checked.",
+   "source": {
+    "title": "Annual Report, Periodic Labour Force Survey, July 2023 - June 2024, Appendix A, Table 16: LFPR (%) by usual status (ps+ss) for each State/UT, age 15 years and above",
+    "publisher": "National Statistics Office, Ministry of Statistics and Programme Implementation",
+    "year": 2024,
+    "url": "https://www.mospi.gov.in/sites/default/files/publication_reports/AnnualReport_PLFS2023-24L2.pdf",
+    "type": "government",
+    "verified": true,
+    "verified_via": "opened"
+   }
+  },
+  {
+   "id": "mpi-gap",
+   "label": "People who are multidimensionally poor (2019-21)",
+   "value": "India 14.96%; Kerala 0.55%; Bihar 33.76%",
+   "detail": "NITI Aayog MPI 2023 using NFHS-5: India fell from 24.85% (2015-16) to 14.96% (2019-21). Next highest after Bihar: Jharkhand 28.81%, Meghalaya 27.79%, Uttar Pradesh 22.93%. Goa 0.84%, Tamil Nadu 2.20%.",
+   "source": {
+    "title": "National Multidimensional Poverty Index: A Progress Review 2023 (state-wise headcount ratios, NFHS-4 2015-16 and NFHS-5 2019-21)",
+    "publisher": "NITI Aayog (with OPHI and UNDP)",
+    "year": 2023,
+    "url": "https://www.niti.gov.in/sites/default/files/2023-08/India-National-Multidimentional-Poverty-Index-2023.pdf",
+    "type": "government",
+    "verified": true,
+    "verified_via": "opened"
+   }
+  },
+  {
+   "id": "learning-gap",
+   "label": "Class 3 government-school children who can read a Class 2 text (2024)",
+   "value": "India 23.4%; Himachal Pradesh 49.7%; Telangana 6.8%",
+   "detail": "ASER 2024 (rural): Kerala 44.4%, Odisha 37.7%, Maharashtra 37.0%; at the bottom Telangana 6.8%, Nagaland 7.1%, Arunachal Pradesh 7.2% (UT of Jammu and Kashmir 6.7%). Government schools only; rural households only.",
+   "source": {
+    "title": "Annual Status of Education Report (Rural) 2024: state-wise table, % of government-school children in Std III who can read Std II level text (2018, 2022, 2024), and National Findings",
+    "publisher": "ASER Centre / Pratham",
+    "year": 2025,
+    "url": "https://asercentre.org/wp-content/uploads/2022/12/ASER_2024_Final-Report_13_2_24-1.pdf",
+    "type": "evaluation",
+    "verified": true,
+    "verified_via": "opened"
+   }
+  },
+  {
+   "id": "income-gap",
+   "label": "Income per person by state (2023-24, current prices)",
+   "value": "Sikkim Rs 5,87,743; Bihar Rs 62,201; India Rs 1,88,892",
+   "detail": "Per capita NSDP 2023-24 (state DES data in Economic Survey 2025-26): Goa Rs 5,85,953, Telangana Rs 3,47,714, Uttar Pradesh Rs 97,364. Sikkim's figure is 9.4 times Bihar's. The India figure is per capita net national income 2023-24 (first revised estimate, Table 1.1). In 2024-25, among states with data, Telangana (Rs 3,87,623) is 5.6 times Bihar (Rs 69,321).",
+   "source": {
+    "title": "Economic Survey 2025-26, Statistical Appendix, Table 1.11A: Per Capita Net State Domestic Product at Current Prices (2011-12 series), as on 01.08.2025",
+    "publisher": "Ministry of Finance, Government of India",
+    "year": 2026,
+    "url": "https://www.indiabudget.gov.in/economicsurvey/doc/stat/tab1.11a.pdf",
+    "type": "government",
+    "verified": true,
+    "verified_via": "opened"
+   }
+  },
+  {
+   "id": "births-2024",
+   "label": "Babies born in a year",
+   "value": "About 2.56 crore live births (2024)",
+   "detail": "Crude birth rate 18.3 per 1,000 (SRS 2024) x projected population 1,398,598 thousand (1 March 2024, Technical Group) = about 25.59 million live births. This is an estimate from two official figures, not a registered count.",
+   "source": {
+    "title": "SRS Bulletin, Vol. 59 No. 1 (Reference Year 2024, May 2026), Table 1: Birth Rate, Death Rate, Natural Growth Rate and Infant Mortality Rate, 2024",
+    "publisher": "Office of the Registrar General of India, Ministry of Home Affairs",
+    "year": 2026,
+    "url": "https://censusindia.gov.in/nada/index.php/catalog/47150/download/51394/SRS_Bulletin_2024_Vol_59_No_1.pdf",
+    "type": "government",
+    "verified": true,
+    "verified_via": "opened"
+   }
+  },
+  {
+   "id": "infant-deaths-averted",
+   "label": "Infant deaths that could be avoided each year if India matched Kerala",
+   "value": "About 4.1 lakh a year (about 2.8 lakh at Maharashtra's level)",
+   "detail": "Arithmetic: 25.59 million births x 24/1,000 = about 6.14 lakh infant deaths in 2024. At Kerala's IMR of 8: 25.59 million x 8/1,000 = about 2.05 lakh, so about 4.10 lakh fewer. At Maharashtra's 13: about 3.33 lakh, so about 2.82 lakh fewer. Caveats: Kerala's IMR interval is 3-12; IMR also reflects income, education and fertility, not only policy; births estimated from CBR x population.",
+   "source": {
+    "title": "SRS Bulletin, Vol. 59 No. 1 (Reference Year 2024, May 2026), Table 1: Birth Rate, Death Rate, Natural Growth Rate and Infant Mortality Rate, 2024",
+    "publisher": "Office of the Registrar General of India, Ministry of Home Affairs",
+    "year": 2026,
+    "url": "https://censusindia.gov.in/nada/index.php/catalog/47150/download/51394/SRS_Bulletin_2024_Vol_59_No_1.pdf",
+    "type": "government",
+    "verified": true,
+    "verified_via": "opened"
+   }
+  },
+  {
+   "id": "maternal-deaths-averted",
+   "label": "Mothers' deaths that could be avoided each year if India matched Kerala",
+   "value": "About 16,000 a year",
+   "detail": "Arithmetic: 25.59 million births x 87/1,00,000 = about 22,300 maternal deaths a year; at Kerala's MMR of 24 it would be about 6,100, so about 16,100 fewer. MMR is a 2022-24 pooled estimate and Kerala's interval is 0-50, so treat this as an order of magnitude.",
+   "source": {
+    "title": "Special Bulletin on Maternal Mortality in India 2022-24 (SRS, May 2026), Table 1",
+    "publisher": "Office of the Registrar General of India, Ministry of Home Affairs",
+    "year": 2026,
+    "url": "https://censusindia.gov.in/nada/index.php/catalog/47151/download/51395/SRS_MMR_Bulletin_2022_2024.pdf",
+    "type": "government",
+    "verified": true,
+    "verified_via": "opened"
+   }
+  }
+ ]
+}

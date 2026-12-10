@@ -2,26 +2,21 @@
 <html lang="en-IN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>India States Playbook: proven in one state, ready for all</title>
-  <meta name="description" content="An open-source, source-backed catalogue of policies that worked in one Indian state, the evidence behind them, what they would do for India if scaled, and how to implement them.">
-  <meta name="theme-color" content="#14213d">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>India States Playbook</title>
+  <meta name="claude:search" content="An open-source website of policies that worked in one Indian state, with the evidence, sources, and what each would do if all of India adopted it. Readers browse ideas by topic, see a tile map of which states use each idea, cost a national package in a calculator, and print briefs. Indigo and turmeric design with large type. A policy playbook, evidence catalogue and explainer.">
+  <meta name="description" content="Proven ideas from India's states, with the evidence, the sources, and what each would do for every Indian if the whole country adopted it. Open source and open data.">
+  <meta name="theme-color" content="#1d2668">
   <meta property="og:title" content="India States Playbook">
-  <meta property="og:description" content="Policies that worked in one Indian state, with the evidence, the national impact and an implementation playbook. Open data, open source.">
+  <meta property="og:description" content="Ideas that worked in one Indian state, with the evidence, the national impact and a step-by-step playbook. Open data, open source.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="img/og.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/aneklatin-latin-e65403.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/mukta-latin-7c5ad6.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
-  <script>
-    // Apply the saved theme before first paint, so the page never flashes the wrong colours.
-    (function () {
-      try {
-        var t = localStorage.getItem('isp-theme');
-        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
-      } catch (e) {}
-    })();
-  </script>
+  <script src="js/boot.js"></script>
   <script type="module" src="js/app.js"></script>
 </head>
 <body>
@@ -29,29 +24,32 @@
   <header class="site-header">
     <div class="wrap header-row">
       <a class="brand" href="#/" aria-label="India States Playbook, home">
-        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="12" height="12" rx="3"/><rect x="18" y="2" width="12" height="12" rx="3" opacity=".45"/><rect x="2" y="18" width="12" height="12" rx="3" opacity=".45"/><rect x="18" y="18" width="12" height="12" rx="3" opacity=".45"/></svg>
-        <span><strong>India States Playbook</strong><small>Proven in one state. Ready for all.</small></span>
+        <svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="14" height="14" rx="4" fill="#2b3990"/><rect x="19" y="1" width="14" height="14" rx="4" fill="#f2b233"/><rect x="1" y="19" width="14" height="14" rx="4" fill="#f2b233"/><rect x="19" y="19" width="14" height="14" rx="4" fill="#aeb8f0"/></svg>
+        <span><b>India States Playbook</b><small>Good ideas from one state, for every state</small></span>
       </a>
-      <button class="menu-btn" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <button class="more-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav" class="site-nav" aria-label="Main">
-        <a href="#/playbook" data-nav="playbook">Playbook</a>
-        <a href="#/impact" data-nav="impact">Impact builder</a>
-        <a href="#/states" data-nav="states">States</a>
-        <a href="#/precedents" data-nav="precedents">Precedents</a>
-        <a href="#/method" data-nav="method">Method</a>
-        <a href="#/contribute" data-nav="contribute">Contribute</a>
-        <button class="theme-btn" type="button" aria-label="Switch colour theme" title="Switch colour theme">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
-        </button>
+        <a href="#/ideas" data-nav="ideas">All ideas</a>
+        <a href="#/states" data-nav="states">My state</a>
+        <a href="#/impact" data-nav="impact">Calculator</a>
+        <a href="#/precedents" data-nav="precedents">Done before</a>
+        <a href="#/method" data-nav="method">How we check</a>
+        <a href="#/contribute" data-nav="contribute">Help improve</a>
+        <div class="textsize" role="group" aria-label="Text size">
+          <span>Text size</span>
+          <button type="button" data-size="1" aria-label="Smaller text" aria-pressed="false">A</button>
+          <button type="button" data-size="2" aria-label="Normal text" aria-pressed="true">A</button>
+          <button type="button" data-size="3" aria-label="Larger text" aria-pressed="false">A</button>
+        </div>
       </nav>
     </div>
   </header>
 
   <main id="main" tabindex="-1">
-    <div class="wrap loading" id="view">
+    <div id="view" class="loading">
       <p>Loading the playbook…</p>
       <noscript>
-        <p>This site needs JavaScript to show the interactive playbook. All the data is open:
+        <p>This site needs JavaScript for its interactive pages. All the data is open:
         <a href="data/policies.json">data/policies.json</a>, <a href="data/precedents.json">data/precedents.json</a>
         and <a href="data/context.json">data/context.json</a>.</p>
       </noscript>
@@ -63,8 +61,8 @@
       <div>
         <strong>India States Playbook</strong>
         <p>An independent, open-source project. Not affiliated with the Government of India or any state government,
-        party or company. Every figure links to its source; estimates of national impact are indicative and their
-        assumptions are shown.</p>
+        party or company. Every figure links to its source. Estimates of national impact are indicative and show their
+        working.</p>
       </div>
       <div>
         <strong>Open data</strong>
@@ -77,11 +75,18 @@
       </div>
       <div>
         <strong>Licences</strong>
-        <p>Code: MIT. Data and text: CC BY 4.0. Cite as “India States Playbook (open-source), accessed &lt;date&gt;”.</p>
-        <p><a href="#/contribute">Report an error or add a policy</a></p>
+        <p>Code: MIT. Data and text: CC BY 4.0. Typefaces: Anek Latin and Mukta by Ek Type (SIL Open Font Licence).</p>
+        <p><a href="#/contribute">Report an error or suggest an idea</a></p>
       </div>
     </div>
   </footer>
+
+  <nav class="tabbar" aria-label="Quick links">
+    <a href="#/" data-nav=""><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20h-5.5v-5.5h-5V20H4z"/></svg>Home</a>
+    <a href="#/ideas" data-nav="ideas"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.6"/><rect x="13" y="13" width="7" height="7" rx="1.6"/></svg>Ideas</a>
+    <a href="#/states" data-nav="states"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.2a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.5"/></svg>My state</a>
+    <a href="#/impact" data-nav="impact"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7h7M8.5 11.5h.1M12 11.5h.1M15.5 11.5h.1M8.5 15h.1M12 15h.1M15.5 15h.1M8.5 18h.1M12 18h3.5"/></svg>Calculator</a>
+  </nav>
   <div class="tooltip" role="tooltip" hidden></div>
 </body>
 </html>

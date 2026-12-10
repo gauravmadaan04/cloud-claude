@@ -77,6 +77,13 @@ for (const [i, p] of (pol.policies || []).entries()) {
     ref(r.source, `result ${j}`);
   }
   ref(p.cost?.source, 'cost');
+  if (p.hero) {
+    if (!isStr(p.hero.value) || !isStr(p.hero.label)) err(at, 'hero needs value and label');
+    else if (p.hero.value.length > 14) warn(at, `hero.value "${p.hero.value}" is long for a big number`);
+    ref(p.hero.source, 'hero');
+  } else warn(at, 'no hero (big-number headline)');
+  if (p.name && p.name.length > 70) warn(at, `name is ${p.name.length} characters; aim for 60`);
+  ref(p.impact?.reach_source, 'impact.reach_source');
   ref(p.scaling?.target_source, 'scaling.target_source');
   for (const r of p.replicated_in || []) {
     ref(r.source, `replicated_in ${r.state}`);
