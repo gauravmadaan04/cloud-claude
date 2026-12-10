@@ -1,27 +1,32 @@
 # India States Playbook
 
-**Proven in one state. Ready for all.**
+**Good ideas from one state can help every Indian.**
 
 An open-source, source-backed catalogue of policies that worked in one Indian state, the evidence behind them, what
 they would mean if every state adopted them, and a step-by-step playbook to make that happen.
 
-India's states have run some of the country's most successful experiments: Maharashtra's employment guarantee became
-MGNREGA, Tamil Nadu's school meals became PM-POSHAN. Many more proven ideas still sit in one state. This project
-collects them in one place with the data, so governments, journalists and citizens can act on them.
+India's states have run some of the country's most successful experiments: Maharashtra's employment guarantee
+(1972) came three decades before the national rural jobs law. Many more proven ideas still sit in one state. This
+project collects them in one place with the data, so governments, journalists and citizens can act on them.
+
+It is written for everyone, including readers aged 60 and over: large type with a text-size control, plain words,
+a proof meter instead of jargon, a "Listen" button on every idea, and pages that print as briefs.
 
 ## What is on the site
 | Page | What it does |
 |---|---|
-| **Playbook** | Every policy, filterable by sector, origin state, evidence grade, national status and cost. |
-| **Policy pages** | What it is, results with sources, why it worked, who copied it, the national gap, a costed national estimate, implementation steps, KPIs, risks, caveats. Printable as a brief. |
-| **Impact builder** | Pick policies, set how much of the origin effect carries over, and see national cost (₹ crore and % of GDP), reach and expected results. Shareable links and CSV export. |
-| **States** | Tile map of all 36 states and UTs: what each started, what it copied, and its biggest opportunities. Full adoption matrix. |
-| **Precedents** | State ideas that later became national schemes, and how long India waited. |
-| **Method** | Evidence grades, how estimates are made, limits. |
+| **Home** (`#/`) | An animated tile map shows each idea travelling from the state that started it to the states that copied it, the gap between India's best and worst states, topics, the strongest-proof ideas, and lessons. |
+| **All ideas** (`#/ideas`) | Search and topic filters, plus "not yet in my state", origin, proof, all-India status and cost. |
+| **Idea pages** (`#/policy/<id>`) | "In one minute" summary with a Listen button, results with sources, why it worked, which states do it, "if all of India did this" with the arithmetic, numbered steps, numbers to track, risks, caveats, sources. Prints as a brief. |
+| **Calculator** (`#/impact`) | Ready-made packages or your own picks; a slider for how well other states copy it; yearly cost (₹ crore, per Indian, share of all government spending), reach and expected results. Shareable links and CSV. |
+| **My state** (`#/states`) | Choose a state: what it started, what it copied and the best ideas it could copy next. Full adoption matrix. |
+| **Done before** (`#/precedents`) | State ideas that later became all-India schemes, and how long India waited. |
+| **How we check** (`#/method`) | The proof meter, how estimates are made, limits. |
 
 ## Principles
-1. **Every number has a source.** Results carry an evidence grade (A causal study, B evaluation, C reported, ± contested)
-   and a verification flag.
+1. **Every number has a source.** Each idea carries a proof meter (Strong proof = causal study, Good proof = evaluation,
+   Some proof = reported figures, Disputed = studies disagree) and each result a verification flag. Every figure was
+   re-checked against its source by an independent pass before publication.
 2. **Honest estimates.** National impact = reach × baseline × measured effect × a replication factor (50% by default,
    adjustable). The arithmetic is printed on every policy page. Costs are gross and dated.
 3. **Failures too.** "Lesson" entries document famous policies that did not work or had serious side effects.
@@ -51,8 +56,14 @@ pre-filled GitHub issue.
 | `data/precedents.json` | State-to-national precedents |
 | `data/context.json` | National reference figures: gaps between states, GDP and spending |
 | `data/states.json` | 28 states and 8 UTs with tile-map positions |
+| `data/schema/policy.schema.json` | Field-by-field description of a policy entry |
 
 The site also exports `policies.csv` from the footer.
+
+## Design
+Self-hosted typefaces Anek Latin and Mukta (Ek Type, SIL Open Font Licence) in `fonts/`, chosen because they also cover
+Devanagari for future Hindi pages. Colours: indigo, turmeric and kumkum red, with chart colours checked for colour-blind
+readers. Dark mode follows the device setting. No external requests: no trackers, no CDNs.
 
 ## Contributing
 Corrections and new policies are very welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Ground rules:
