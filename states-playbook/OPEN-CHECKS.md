@@ -16,6 +16,11 @@ independent fact-check pass; "the brief" means the research instructions.
 - Women's cash transfers: the one impact study is an EAC-PM working paper by SBI economists, not peer-reviewed. Replace or add stronger evidence when it appears.
 - Kanyashree: whether West Bengal's new government (2026) keeps the scheme unchanged was not confirmed.
 - Approval surveys (Haryana feeders, Jharkhand ration biometrics) are shown as 'How people rated it', not as vote evidence. Add election studies where they exist.
+- Vote estimate: the research pass on votes was stopped before it set the ranges, so the editor set the rise in support for each kind of policy from the 33 studies it had collected (data/votes.json). Safety, faster services, rules and reserved seats have no direct studies and borrow cautiously from local works. A researcher should review the ranges and add Indian studies as they appear.
+- Vote estimate: the 'size of the change' weights (a new benefit counts in full, a better version half, a small improvement one fifth) and the credit values (state-branded 0.9, shared 0.5, back-office 0.25) are editorial judgements based on the studies cited on the Method page. Challenge any that look wrong for a given idea.
+- Vote estimate: each idea's share of voters is the share for all of India. In a given state the share can be higher or lower (more ration-card holders, fewer government schools), and some states already run a version, so their extra gain is smaller.
+- Vote estimate: several reach figures rest on the research pass's own assumptions (children per household, how many families use a service, the share of people with high blood pressure who would get home delivery). Each is stated in the idea's 'How we worked this out'.
+- New ideas: only 8 were researched before the research pass was stopped. Candidates not yet checked: reading glasses for adults over 40 (Telangana's Kanti Velugu eye camps are reported to have given free glasses statewide, so it may belong among state ideas instead), school eye tests with free glasses, hearing aids for older people, and paying farmers not to burn stubble (a Punjab trial).
 
 ## Money, timing and politics: agri and env
 
@@ -152,3 +157,55 @@ independent fact-check pass; "the brief" means the research instructions.
 - Externally aided projects: Statement 18 (₹47,753 crore loans + ₹15,745 crore grants to states, BE 2026-27) is wider than Statement 19's list of major state-sector projects (₹54,410 crore BE 2026-27).
 - Examples from news sources (Mo School 2022, Keonjhar ragi laddoos 2022, Kerala schools 2018, Indore user fees 2019, BOCW 2023) are older and should be checked for current status before publishing.
 - The ADB MSKVY 2.0 slides carry an 'internal' footer but are posted publicly on ADB's events site.
+
+## Seat margins
+
+- Source for all 31 elections: Election Commission of India statistical reports (files "10 - Detailed Results", "6 - Electors Data Summary", "12 - AC Wise Voters Information"), downloaded as XLSX from the eci.gov.in backend on 2026-12-10. TCPD Lok Dhaba was not used: lokdhaba.ashoka.edu.in (and web.archive.org) could not be reached from this environment. No Wikipedia data used. No web searches were needed.
+- Latest general assembly election per state as of Dec 2026. UP, Punjab, Uttarakhand, Goa, Manipur (due early 2027) and Gujarat, Himachal (due late 2027) therefore use their 2022 results. Only general-election results are used; later by-elections are excluded.
+- Margin in votes = winner total votes minus runner-up total votes (EVM + postal; NOTA never counts as runner-up). Margin % = that margin divided by total votes counted in the seat (all candidates + NOTA), x 100. This denominator is the same one ECI uses for its per-candidate "% over valid votes + NOTA". votes_cast is the sum of these per-seat totals and matches the ECI state summary (valid votes + NOTA) for all 31 elections.
+- margins_pct are rounded to one decimal; median_margin_pct and the lt1..lt10 counts are computed from unrounded margins, so a seat shown as 1.0 can count in lt1 (true value 0.95-0.999).
+- Seats elected unopposed have no margin and are left out of the margin arrays and statistics (seats keeps the official total; seats_with_margin is the count used): Arunachal Pradesh 2024 had 10 BJP members elected unopposed (AC 3, 7, 13, 15, 17, 20, 23, 43, 45, 46); Nagaland 2023 had 1 (AC 31 Akuluto, BJP).
+- Seats polled later are included where ECI publishes an "including" report: Rajasthan 2023 includes AC-03 Karanpur (polled January 2024), Meghalaya 2023 includes AC-23 Sohiong (polled May 2023), West Bengal 2026 uses the report including AC-144.
+- Meghalaya 2023: the Detailed Results file has no NOTA rows except for AC-23, so NOTA per seat was added from the AC Wise Voters Information file; after this, per-seat totals match that file for all 60 seats (as they do for every seat in every other election).
+- Checks: parsed seat counts equal the official totals in every election; per-seat totals equal ECI AC-wise valid votes + NOTA for every seat; known close results reproduced exactly: Bihar 2025 Sandesh 27 and Ramgarh 30 votes, Karnataka 2023 Jayanagar 16, Haryana 2024 Uchana Kalan 32, Delhi 2025 Sangam Vihar 344, Nagaland 2023 Western Angami 7, Maharashtra 2024 Malegaon Central 162; Tamil Nadu 2026 Tiruppattur was won by 1 vote.
+- turnout_pct is ECI poll percentage (electors who voted incl. postal / electors incl. service voters). West Bengal 2026 (93.7%) and Tamil Nadu 2026 (86.0%) are very high, probably reflecting electoral-roll revision (SIR) before the polls; these are the official ECI figures but worth a second look before publishing.
+- ruling_before / ruling_returned are from general knowledge plus the seat tallies in these files; alliance cases are explained in ruling_note. J&K 2024 is null (no elected government before the election). Tamil Nadu 2026: TVK was the largest party without a majority; ruling DMK alliance lost, government formation not verified here. Puducherry 2026: AINRC+BJP have exactly 16 of 30. Madhya Pradesh and Karnataka had mid-term changes of government before the election (see notes).
+- source.year is the election year; ECI published the reports some months after counting. source.url is the ECI statistical-report page; source.file_url is the direct Detailed Results XLSX link.
+- Pooled figures treat every contested seat equally, so large states dominate (UP alone is about 10% of seats).
+
+## Voters each idea reaches: 1
+
+- Defaults: 3.0 voters per household (97.97 crore electors ÷ about 32.5 crore households) and 4.4 people per household (NFHS-5) when only a count of people was available.
+- Two Lokniti-CSDS surveys ask exactly the brief's question ('In the last five years, have you or someone from your family benefited…'): Delhi free bus rides 49.5% of voters in Feb 2020, 64.6% in 2025; West Bengal Kanyashree 34.0% in 2021. Self-reports may overstate (confusion between schemes) but are useful checks on the cohort arithmetic.
+- Indore and Ambikapur overlap if both are shown: Indore is counted for all city households (entry scale, upper bound), Ambikapur for towns under 1 lakh only. Do not add them. Both use the playbook's 48 crore city-resident figure from the Indore funding note, which is not tied to a source URL.
+- Assumptions to check: sibling divisors (TaRL 1.5, breakfast 2.0, Kanyashree 1.25, bicycles 4.65→4.2 crore as in the brief); doorstep services 2 bookings per user household; free bus 'half of Delhi's 2025 rate' nationally; MSKVY about 22 lakh households for 23.8 lakh pumps.
+- Tamil Nadu women's hostels: reach is illustrative (the funding note's 1 lakh beds), not a scale from the impact or scaling block.
+- Nulls: van panchayats (no scale), Kerala maternal death review (an audit, no direct recipients), Odisha cyclone model (no count of coastal households; storm-dependent), Tamil Nadu rainwater harvesting (benefit unmeasured and shared).
+- Type choices: free bus travel is 'private-goods' (a free service to a person; no new buses), Karnataka's unified market is 'rules-reforms' (a licence and auction change that costs commission agents).
+- Web searches used: 1 of 3.
+
+## Voters each idea reaches: 2
+
+- Four ids have null reach on purpose: Surat permit market and Telangana phone checks (audit/market, no countable recipients), Ahmedabad heat plan (alerts are not felt as a benefit; services used have no counts) and Kerala Haritha Karma Sena (no national count of homes lacking dry-waste pickup; an upper bound is in basis).
+- Birth-linked schemes (Mamata, KCR Kit, Meghalaya) assume about 1 in 6 (1 in 5 for home births) of births in a five-year term are a mother's second within that term, and 5% of mothers share a household; these are our assumptions, not sourced figures.
+- Mamata and KCR Kit overlap heavily with each other and with PMMVY; reach is not additive across ideas.
+- Large reach figures (PDS 18.5 crore, TNMSC 14 crore, Makkalai 9.5 crore households) count households served, not households whose lives change much; the per-household gain is small for PDS (about 0.4 kg grain a person a month) and TNMSC (fewer stock-outs). The vote model should use a small effect per beneficiary for these.
+- Three figures rest on documents seen only in search-engine copies: NFHS-5 source-of-care shares (Lok Sabha answer, used for Aardram and TNMSC), CEA feeder and consumer counts (Jyotigram), and Kerala HKS fee income. Check them before publishing.
+- Uptake below 100% is not applied (the brief's scale is the entry's); where the entry gives uptake (Mamata 54%, Meghalaya about a quarter of home births moved) it is stated in basis.
+- Delhi EV reach counts incentive recipients at today's EV sales; a Delhi-style registration ban would make about 2 crore petrol two-wheeler buyers a year losers as much as gainers.
+
+## Voters each idea reaches: 3
+
+- Household-per-child ratios are our assumptions, not sourced: 1.3 children per household for anganwadi ages over 7 cohorts, 1.6 for Classes 1-5 over 9 cohorts, 1.8 for all school ages over 16 cohorts, and a 10% sibling cut for college students. Smaller ratios would raise the counts.
+- Several reach figures rest on a stated 'about half' assumption (SHE Teams: households with a woman passing hotspots; women's stations: share of cases filed there; groundwater: farmers who irrigate from wells and use the budget; right to services: households filing at least one application). These are the weakest numbers.
+- tn-illam-thedi-kalvi uses the entry's 57.3% take-up from the post-COVID catch-up year; normal-year take-up is likely lower. The entry's own funding block plans for 3 crore children a year, which would roughly halve the reach.
+- right-to-public-services-guarantee and kerala-public-education-rejuvenation-kite are gross reach: many states already have service-guarantee laws and ICT classrooms, so the extra reach from adopting these ideas is much smaller.
+- kerala-community-palliative-care relies on s1's line that Kerala 'provides nearly two-thirds of India's PC services' together with the 2-4% national coverage figures; this is weak, and the five-year multiplier of 3x yearly patients is our assumption.
+- haryana-mhara-gaon-jagmag-gaon counts only the four states below 20 rural hours (FY2023-24), using remembered Census 2011 rural household counts (UP ~2.55 crore, Haryana ~30 lakh, J&K ~15 lakh, Nagaland ~3 lakh). Please check these against Census tables; states at 20-23 hours would add more.
+- telangana-mission-kakatiya uses about 2.5 acres (1 ha) per farm household, near the national average holding (Agriculture Census 2015-16: 1.08 ha, not opened here).
+- Null reach: gujarat audit and TN public health cadre (no direct household beneficiaries), Kerala People's Plan (moves existing money, no new beneficiaries), Nagaland communitisation (no defined or counted target).
+- Sites that blocked fetching here: pib.gov.in and education.gov.in (403), rsdebate.nic.in (redirect), eparlib.nic.in (not allowed). The quotes from the Rajya Sabha reply and the AISHE report came from search-result text.
+
+## New ideas for India: a
+
+- Dropped as a 'new' idea: food baskets for TB household contacts. The RATIONS trial (Lancet 2023, PMID 37567200) is strong (A), but the Centre's Ni-kshay Mitra guidance has included household contacts in a 'family food basket' since 1 Nov 2024 (https://communitysupport.ni-kshay.mohfw.gov.in/Recommendation_Monthly_Food_Basket.pdf). It relies on donors, so a state could still turn it into a funded guarantee; worth a later round as a state top-up, not as a new idea.

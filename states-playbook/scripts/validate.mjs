@@ -237,6 +237,8 @@ if (votes) {
     if (!states.some((s) => s.code === code)) err(at, 'unknown state code');
     if (!Array.isArray(e.margins_pct) || !e.margins_pct.every((m) => isNum(m) && m >= 0 && m <= 100)) err(at, 'margins_pct must be numbers from 0 to 100');
     if (!isNum(e.mean_votes_per_seat)) err(at, 'mean_votes_per_seat must be a number');
+    if (!Array.isArray(e.margins_votes) || e.margins_votes.length !== (e.margins_pct || []).length || !e.margins_votes.every((m) => Number.isInteger(m) && m >= 0)) err(at, 'margins_votes must be whole numbers, one per seat');
+    if (e.seat_names?.length && e.seat_names.length !== e.margins_votes?.length) err(at, 'seat_names must match margins');
     if (isNum(e.seats) && Math.abs(e.seats - (e.margins_pct || []).length) > 2) warn(at, `${(e.margins_pct || []).length} margins for ${e.seats} seats`);
     if (!e.source?.url) warn(at, 'no source');
   }

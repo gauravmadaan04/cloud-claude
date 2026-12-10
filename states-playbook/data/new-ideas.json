@@ -1,0 +1,1570 @@
+{
+ "updated": "2026-12-10",
+ "ideas": [
+  {
+   "id": "low-sodium-potassium-salt-ration-shops",
+   "name": "Heart-friendly potassium salt at ration shops",
+   "short": "Ration shops sell low-sodium potassium salt at the price of ordinary salt.",
+   "sector": "Health",
+   "what": "Ration shops stock iodised salt in which about a quarter of the sodium is replaced by potassium (70-75% sodium chloride, 25-30% potassium chloride), sold at the price of ordinary salt; the state pays the price gap. ASHAs and NCD clinics tell people with high blood pressure to switch, and warn people with kidney disease or on potassium-raising medicines not to use it.",
+   "tested_in": "600 villages in rural China, cluster-randomised trial (SSaSS), 2014-2021, about 21,000 people; and 7 villages of Siddipet district, Telangana, randomised double-blind trial (SSiIS), 3 months",
+   "status_india": "never-at-state-scale",
+   "status_note": "No state was found that puts potassium-enriched salt in ration shops as a health measure: an April 2026 expert white paper and consensus (George Institute, Resolve to Save Lives) still urges governments to start, and says such salt is only 0.4% of India's market. Closest version: Tamil Nadu's 'Amma Salt' range (2014) included a 'low sodium' salt sold through state outlets, but it was a cheap-salt brand, not a blood-pressure programme, and its formula and current sales were not found. Checked with web searches and the white paper.",
+   "evidence_level": "A",
+   "evidence_note": "A very large cluster-randomised trial (NEJM 2021) found fewer strokes, heart events and deaths, but in a high-risk group (people over 60 with high blood pressure or a past stroke) in China. The only Indian trial (Telangana) measured blood pressure for 3 months, not strokes or deaths, and excluded kidney patients. Effects in the general Indian population will be smaller.",
+   "results": [
+    {
+     "metric": "Strokes",
+     "value": "−14%",
+     "detail": "29.1 vs 33.7 strokes per 1,000 person-years with the salt substitute vs ordinary salt (rate ratio 0.86), over about 4.7 years.",
+     "source": "s1"
+    },
+    {
+     "metric": "Deaths from any cause",
+     "value": "−12%",
+     "detail": "39.3 vs 44.6 deaths per 1,000 person-years (rate ratio 0.88).",
+     "source": "s1"
+    },
+    {
+     "metric": "Major heart and blood-vessel events",
+     "value": "−13%",
+     "detail": "49.1 vs 56.3 events per 1,000 person-years (rate ratio 0.87).",
+     "source": "s1"
+    },
+    {
+     "metric": "Serious harm from high potassium",
+     "value": "No rise",
+     "detail": "3.35 vs 3.30 serious events per 1,000 person-years (rate ratio 1.04, not significant).",
+     "source": "s1"
+    },
+    {
+     "metric": "Systolic blood pressure, Telangana trial",
+     "value": "−4.6 mmHg",
+     "detail": "Hypertensive adults in 7 Siddipet villages who switched to a 70:30 salt for 3 months; participants noticed no change in taste.",
+     "source": "s2"
+    }
+   ],
+   "hero": {
+    "value": "−14%",
+    "label": "fewer strokes among older people with high BP who used potassium salt (China trial)",
+    "source": "s1"
+   },
+   "impact": {
+    "reach": 406750000,
+    "reach_unit": "people in ration-card families, if half of NFSA families switch",
+    "annual_cost_cr": 2820,
+    "cost_note": "Assumes half of 81.35 crore ration-card members switch (40.7 crore people). Indians eat 8-11 g salt a day, about 80% added at home (s3): 9.5 g × 80% = 7.6 g a day = 2.77 kg a person a year, so 40.7 crore × 2.77 kg = 113 crore kg. Ordinary iodised salt retails at about ₹25 a kg (s4) and low-sodium salt costs roughly twice as much (s2), so the gap is about ₹25 a kg: 113 crore kg × ₹25 = about ₹2,820 crore a year for all of India. Bulk buying of potassium chloride should narrow the gap; this is an estimate, not a quote.",
+    "outcome_value": null,
+    "outcome_unit": "strokes and deaths prevented",
+    "outcome_note": "Not converted to an all-India number because the trial group was much older and sicker than the average ration-card member. For scale only: in the trial, for every 1,000 high-risk older people who used the salt for a year there were about 4.5 fewer strokes and 5.3 fewer deaths (s1). An Indian modelling study cited in the white paper estimated a nationwide switch could prevent about 8-14% of yearly heart and stroke deaths (s2)."
+   },
+   "benefits": {
+    "short_term": [
+     {
+      "text": "Families get the new salt at the old price in their monthly ration",
+      "when": "within 6-9 months of the order",
+      "basis": "expected",
+      "source": null
+     },
+     {
+      "text": "Blood pressure of people with hypertension falls by about 4-5 points (mmHg)",
+      "when": "within 3 months of switching",
+      "basis": "measured",
+      "source": "s2"
+     }
+    ],
+    "long_term": [
+     {
+      "text": "Fewer strokes and heart attacks among older people with high blood pressure",
+      "when": "over 2-5 years",
+      "basis": "measured",
+      "source": "s1"
+     },
+     {
+      "text": "Fewer deaths from any cause among high-risk older people",
+      "when": "over about 5 years",
+      "basis": "measured",
+      "source": "s1"
+     }
+    ]
+   },
+   "funding": {
+    "strain": "light",
+    "strain_why": "About ₹2,800 crore a year for all of India even at 50% uptake, less if the state pays only for households with a registered BP patient.",
+    "new_money_cr": 2820,
+    "new_money_note": "See cost note; a state can start with households of registered hypertension patients only.",
+    "routes": [
+     {
+      "route": "state-budget",
+      "scheme": null,
+      "how": "Pay the price gap to the state civil supplies corporation that buys and packs the salt.",
+      "source": null
+     },
+     {
+      "route": "central-scheme",
+      "scheme": "NHM non-communicable disease programme (NP-NCD)",
+      "how": "Use NCD screening and ASHA visits to advise BP patients to switch and to warn kidney patients; awareness material can come from NHM health-promotion budgets.",
+      "source": null
+     },
+     {
+      "route": "reallocation",
+      "scheme": "Existing state salt or 'cheap essentials' subsidies",
+      "how": "Where a state already sells subsidised salt (as Tamil Nadu did with Amma Salt), switch part of that stock to the potassium formula.",
+      "source": "s5"
+     }
+    ],
+    "start_small": "Start in two districts for one year, giving the salt free to households of patients already on BP treatment, and check BP records and any high-potassium hospital cases before going statewide."
+   },
+   "politics": {
+    "pitch": "Same namak, same price, kinder to your heart",
+    "who": [
+     {
+      "group": "seniors",
+      "why": "Older people with high blood pressure gain most: fewer strokes and deaths in the trial."
+     },
+     {
+      "group": "rural-poor",
+      "why": "They buy salt at the ration shop and cannot afford premium 'lite' salts that cost about twice as much."
+     },
+     {
+      "group": "patients",
+      "why": "People with high BP get a simple change that lowers it without extra pills."
+     }
+    ],
+    "visible_in": "Monthly ration shop visit; a new pack on the kitchen shelf",
+    "visible_months": 9,
+    "visibility": "high",
+    "watch_out": "The health gain is invisible to each family (a stroke that never happens), so credit depends on the pack and the message. One publicised case of high potassium in a kidney patient could sink it: labels and ASHA warnings must come first."
+   },
+   "votes": {
+    "type": "private-goods",
+    "felt_as": "household",
+    "beneficiary_households": 94000000,
+    "beneficiary_voters": 282000000,
+    "basis": "Half of 81.35 crore NFSA members (40.7 crore people) ÷ about 4.3 people a household (141 crore people ÷ 32.5 crore households) = about 9.4 crore households × 3.0 voters.",
+    "credit": "state",
+    "credit_note": null,
+    "losers": [
+     {
+      "who": "People with serious kidney disease or on potassium-sparing drugs",
+      "voters": null,
+      "why": "They must not use it; if not warned they could be harmed."
+     },
+     {
+      "who": "Makers of premium 'lite' salt brands",
+      "voters": null,
+      "why": "Cheap state salt competes with their higher-priced products."
+     }
+    ],
+    "sources": [],
+    "intensity": "small",
+    "intensity_note": "Families already buy salt; the gain is health they do not see, so it counts one fifth."
+   },
+   "first_steps": [
+    "Ask the state food-safety and health departments to fix the formula (70-75% sodium chloride, 25-30% potassium chloride, iodised) and the kidney warning label.",
+    "Have the state civil supplies or salt corporation tender for bulk supply, with batch testing for iodine and potassium.",
+    "Train ASHAs and NCD clinic staff to advise BP patients to switch and to tell kidney patients and those on potassium-raising medicines to avoid it.",
+    "Start in two districts with households of registered BP patients; track BP readings and hospital cases of high potassium.",
+    "If safe and popular after a year, offer it to all ration-card households at the price of ordinary salt."
+   ],
+   "risks": [
+    "People with advanced kidney disease can be harmed by extra potassium, and many do not know they have it.",
+    "The China trial was in older, high-risk people; gains for younger, healthier Indians will be smaller.",
+    "If the subsidised salt is resold in open markets, costs rise and targeting fails.",
+    "Potassium chloride is mostly imported, so prices can swing."
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "Effect of Salt Substitution on Cardiovascular Events and Death (SSaSS)",
+     "publisher": "New England Journal of Medicine",
+     "year": 2021,
+     "url": "https://doi.org/10.1056/NEJMoa2105675",
+     "type": "peer-reviewed"
+    },
+    {
+     "id": "s2",
+     "title": "White paper: potassium-enriched low-sodium salt substitutes in India (includes the Salt Substitute in India Study, Siddipet, Telangana)",
+     "publisher": "The George Institute for Global Health India and Resolve to Save Lives",
+     "year": 2026,
+     "url": "https://resolvetosavelives.org/wp-content/uploads/2026/04/White-Paper_Print-Version.pdf",
+     "type": "report"
+    },
+    {
+     "id": "s3",
+     "title": "Experts recommend potassium-enriched low-sodium salt substitutes to tackle hypertension and heart disease in India",
+     "publisher": "The George Institute for Global Health",
+     "year": 2026,
+     "url": "https://www.georgeinstitute.org/news-and-media/news/experts-recommend-potassium-enriched-low-sodium-salt-substitutes-to-tackle-hypertension-and-heart",
+     "type": "report"
+    },
+    {
+     "id": "s4",
+     "title": "Retail price, iodised salt pack, North Zone (Department of Consumer Affairs data): ₹25.15 a kg, Nov 2026",
+     "publisher": "CEIC (data from the Department of Consumer Affairs)",
+     "year": 2026,
+     "url": "https://www.ceicdata.com/en/india/retail-price-department-of-consumer-affairs-agriculture-commodities-month-end-by-zone",
+     "type": "data"
+    },
+    {
+     "id": "s5",
+     "title": "'Amma salt' to be launched today (three varieties including Low Sodium, by Tamil Nadu Salt Corporation)",
+     "publisher": "Deccan Herald",
+     "year": 2014,
+     "url": "https://www.deccanherald.com/india/amma-salt-launched-today-2210865",
+     "type": "news"
+    },
+    {
+     "id": "s6",
+     "title": "Rationalising Public Distribution System in India (813.5 million people get free grain)",
+     "publisher": "ICRIER",
+     "year": 2024,
+     "url": "https://icrier.org/publications/rationalising-public-distribution-system-in-india/",
+     "type": "report"
+    }
+   ]
+  },
+  {
+   "id": "immunisation-ambassadors-reminders-small-rewards",
+   "name": "Village vaccine champions, reminders and small rewards",
+   "short": "Trusted villagers, phone reminders and small rising rewards help babies finish their vaccines.",
+   "sector": "Health",
+   "what": "In districts where many babies miss later vaccines, villagers name six people who are good at spreading news; they get a monthly call or SMS to remind neighbours about vaccine days. Parents get an SMS before each due dose. In the poorest, lowest-coverage blocks, parents also get a small reward that grows with each dose (₹10, ₹10, ₹10, ₹60, ₹160 in mobile credit or cash), paid when the nurse records the vaccine.",
+   "tested_in": "Udaipur district, Rajasthan, cluster-randomised trial in 134 villages, 2004-2007 (lentils and plates as rewards); seven low-coverage districts of Haryana, randomised trial with the state government, 140 PHCs and 755 sub-centres, 2016-2018",
+   "status_india": "pilot-only",
+   "status_note": "Both trials ran inside government immunisation programmes. J-PAL says the Haryana government was working with researchers to scale the cheapest package (ambassadors plus reminders) across the state; no source was found confirming a statewide roll-out or any state paying rising rewards for completed vaccination. Checked with a web search and the J-PAL evaluation page.",
+   "evidence_level": "A",
+   "evidence_note": "Two large randomised trials in Indian villages, one peer-reviewed in the BMJ. Coverage is much higher today (82.6% fully vaccinated in NFHS-6 vs 39-40% at the Haryana and Udaipur baselines), so gains will be smaller and should be aimed at low-coverage pockets; in some higher-coverage Haryana villages the full package even had a negative effect.",
+   "results": [
+    {
+     "metric": "Children aged 1-3 fully immunised (Udaipur)",
+     "value": "39% vs 18% vs 6%",
+     "detail": "Villages with reliable monthly camps plus small rewards (1 kg lentils per visit, plates on completion) vs camps alone vs control.",
+     "source": "s1"
+    },
+    {
+     "metric": "Cost per immunisation (Udaipur)",
+     "value": "₹1,102 vs ₹2,202",
+     "detail": "Adding rewards halved the cost per vaccine given, because the nurse's fixed costs were spread over more children.",
+     "source": "s1"
+    },
+    {
+     "metric": "Children completing the schedule (Haryana, full package)",
+     "value": "+55%",
+     "detail": "Ambassadors plus rising rewards plus SMS reminders: 4.02 more measles vaccinations per village per month than comparison villages.",
+     "source": "s2"
+    },
+    {
+     "metric": "Village ambassadors alone (Haryana)",
+     "value": "+26%",
+     "detail": "1.89 more children per village per month completed the schedule vs 7.32 in comparison villages. SMS reminders alone had no effect.",
+     "source": "s2"
+    },
+    {
+     "metric": "On-time measles vaccination in the villages that gained most (Haryana)",
+     "value": "13% → 61%",
+     "detail": "The package worked best in poorer villages with low starting coverage.",
+     "source": "s2"
+    },
+    {
+     "metric": "Vaccinations per rupee, ambassadors + SMS (Haryana)",
+     "value": "+9.1%",
+     "detail": "The cheapest package delivered more vaccinations per unit of money than the normal programme.",
+     "source": "s2"
+    }
+   ],
+   "hero": {
+    "value": "+55%",
+    "label": "more babies completed their vaccines with champions, reminders and rising rewards (Haryana trial)",
+    "source": "s2"
+   },
+   "impact": {
+    "reach": 6400000,
+    "reach_unit": "babies a year in the lowest-coverage quarter of India",
+    "annual_cost_cr": 220,
+    "cost_note": "India has about 2.56 crore births a year (birth rate 18.3 per 1,000, SRS 2024, × about 140 crore people) (s3). Aiming at the lowest-coverage quarter: 64 lakh babies × ₹250 maximum reward = ₹160 crore; SMS and voice reminders at an assumed ₹10 a child = ₹6.4 crore; software, posters and staff time assumed at about ₹50 crore. Total about ₹220 crore a year for all of India. Reward amounts are from the Haryana trial (s2); the other costs are our assumptions.",
+    "outcome_value": 320000,
+    "outcome_unit": "more children fully vaccinated each year",
+    "outcome_note": "Cautious assumption: a 5-percentage-point rise in full vaccination among the 64 lakh targeted babies (far below the Haryana and Udaipur effects, because coverage is now higher) = 3.2 lakh more fully vaccinated children a year."
+   },
+   "benefits": {
+    "short_term": [
+     {
+      "text": "Parents get a reminder before each dose and a small reward when the nurse records it",
+      "when": "from the first month",
+      "basis": "expected",
+      "source": null
+     },
+     {
+      "text": "More babies finish all five basic vaccines, especially the last (measles) dose",
+      "when": "within 1-2 years",
+      "basis": "measured",
+      "source": "s2"
+     }
+    ],
+    "long_term": [
+     {
+      "text": "Fewer measles and other vaccine-preventable illnesses and deaths among young children",
+      "when": "2-5 years",
+      "basis": "expected",
+      "source": null
+     },
+     {
+      "text": "Lower cost per vaccine delivered, because nurses' camps serve more children",
+      "when": "within 1-2 years",
+      "basis": "measured",
+      "source": "s1"
+     }
+    ]
+   },
+   "funding": {
+    "strain": "light",
+    "strain_why": "About ₹220 crore a year for all of India even with rewards in a quarter of districts; ambassadors plus SMS alone cost very little.",
+    "new_money_cr": 220,
+    "new_money_note": "Rewards are the main cost; a state can start with ambassadors and SMS only, which cost far less.",
+    "routes": [
+     {
+      "route": "central-scheme",
+      "scheme": "National Health Mission (routine immunisation and state programme implementation plan)",
+      "how": "Propose ambassadors, reminders and rewards for low-coverage blocks in the state's NHM plan.",
+      "source": null
+     },
+     {
+      "route": "state-budget",
+      "scheme": null,
+      "how": "Pay the rewards from the state health budget in the worst-covered blocks.",
+      "source": null
+     },
+     {
+      "route": "csr",
+      "scheme": null,
+      "how": "Telecom firms or companies can fund mobile-credit rewards and voice calls.",
+      "source": null
+     }
+    ],
+    "start_small": "Start with ambassadors and SMS reminders in the five districts with the lowest full-vaccination rates, and add rising rewards only in blocks where coverage stays low after six months."
+   },
+   "politics": {
+    "pitch": "Every baby fully protected: we remind you, and reward you for finishing",
+    "who": [
+     {
+      "group": "mothers",
+      "why": "They get reminders and a small reward for each completed dose."
+     },
+     {
+      "group": "rural-poor",
+      "why": "Coverage is lowest, and gains largest, in poorer villages."
+     },
+     {
+      "group": "parents",
+      "why": "Fewer sick children and fewer missed workdays."
+     }
+    ],
+    "visible_in": "SMS before each vaccine day; reward credited after each dose",
+    "visible_months": 3,
+    "visibility": "medium",
+    "watch_out": "Rewards that are the same for every dose did not work in Haryana; they must rise toward the last dose. Nurses could be pushed to record vaccines that were not given, so random household checks are needed."
+   },
+   "votes": {
+    "type": "health-care",
+    "felt_as": "personal",
+    "beneficiary_households": 30000000,
+    "beneficiary_voters": 90000000,
+    "basis": "64 lakh babies a year × 5 years = 3.2 crore babies; some families have two in five years, so about 3 crore households × 3.0 voters.",
+    "credit": "shared",
+    "credit_note": null,
+    "losers": [],
+    "sources": [],
+    "intensity": "better",
+    "intensity_note": "Vaccines are already free; reminders and small rewards help families finish them."
+   },
+   "first_steps": [
+    "Rank blocks by full-vaccination rate from NFHS-6 and the state's vaccine registry; pick the lowest-coverage blocks.",
+    "In each village, ask about 17 people to name who is good at spreading news; recruit the six named most often as vaccine champions.",
+    "Set up automatic SMS or voice reminders to parents two days before each due dose, and a monthly call to champions.",
+    "In the poorest blocks, pay rising rewards (₹10, ₹10, ₹10, ₹60, ₹160) on the day the nurse records each dose.",
+    "Check a random sample of homes each quarter to confirm vaccines were really given, and publish block coverage every six months."
+   ],
+   "risks": [
+    "Coverage is now far higher than at the trial baselines, so the extra gain may be small outside low-coverage pockets.",
+    "Flat rewards did not work in Haryana, and the package had negative effects in some higher-coverage villages.",
+    "Pressure to show results can lead to false entries in the vaccine register.",
+    "Phone reminders miss families without a working phone."
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "Improving immunisation coverage in rural India: clustered randomised controlled evaluation of immunisation campaigns with and without incentives",
+     "publisher": "BMJ",
+     "year": 2010,
+     "url": "https://doi.org/10.1136/bmj.c2220",
+     "type": "peer-reviewed"
+    },
+    {
+     "id": "s2",
+     "title": "Improving Immunization Coverage Through Incentives, Reminders, and Social Networks in India (evaluation summary of Banerjee, Chandrasekhar, Duflo et al., 'Selecting the Most Effective Nudge')",
+     "publisher": "J-PAL",
+     "year": 2021,
+     "url": "https://www.povertyactionlab.org/evaluation/improving-immunization-coverage-through-incentives-reminders-and-social-networks-india",
+     "type": "study"
+    },
+    {
+     "id": "s3",
+     "title": "SRS Bulletin Vol. 59 No. 1 (2024): birth rate 18.3 per 1,000",
+     "publisher": "Office of the Registrar General of India",
+     "year": 2026,
+     "url": "https://censusindia.gov.in/nada/index.php/catalog/47150/download/51394/SRS_Bulletin_2024_Vol_59_No_1.pdf",
+     "type": "government"
+    },
+    {
+     "id": "s4",
+     "title": "National Family Health Survey (NFHS-6) 2023-24: India and State/UT Fact Sheets (children 12-23 months fully vaccinated: 82.6%, NFHS-5 76.6%)",
+     "publisher": "IIPS / Ministry of Health and Family Welfare",
+     "year": 2026,
+     "url": "https://www.nfhsiips.in/nfhsuser/assets/National%20Family%20Health%20Survey%20(NFHS-6)%202023-2024%20Fact%20Sheets.pdf",
+     "type": "survey"
+    }
+   ]
+  },
+  {
+   "id": "lay-counsellor-talk-therapy-depression",
+   "name": "Trained local counsellors treat depression at health centres",
+   "short": "Local counsellors give six to eight talk-therapy sessions for depression, near home.",
+   "sector": "Health",
+   "what": "Each block gets trained local counsellors (graduates, not doctors) attached to primary health centres. Adults screened with moderate or severe depression get 6-8 sessions of a simple, proven 'healthy activity' therapy, mostly at home or by phone, with weekly supervision; severe cases still go to a doctor.",
+   "tested_in": "10 primary health centres in Goa, randomised controlled trial (Healthy Activity Program), 2013-2015, 495 adults, with 12-month follow-up",
+   "status_india": "pilot-only",
+   "status_note": "The Goa trials were run by the NGO Sangath inside Goa's government health centres. A web search found no state using lay counsellors to deliver structured talk therapy across its primary health centres. Most public mental health care still depends on scarce psychiatrists and medicines.",
+   "evidence_level": "A",
+   "evidence_note": "A well-run randomised trial in Indian primary care (Lancet 2017) with gains lasting 12 months (PLoS Medicine 2017). One state (Goa), one NGO with strong supervision; results may shrink when a government runs it at scale with weaker training and supervision.",
+   "results": [
+    {
+     "metric": "Recovered from depression at 3 months",
+     "value": "64% vs 39%",
+     "detail": "Share with a PHQ-9 score below 10, therapy plus usual care vs usual care alone (adjusted ratio 1.61).",
+     "source": "s1"
+    },
+    {
+     "metric": "Recovered at 12 months",
+     "value": "+36%",
+     "detail": "Remission still 1.36 times higher at 12 months; gains held after therapy ended.",
+     "source": "s2"
+    },
+    {
+     "metric": "Suicidal thoughts or attempts at 3 months",
+     "value": "−39%",
+     "detail": "Adjusted ratio 0.61.",
+     "source": "s1"
+    },
+    {
+     "metric": "Physical violence from partner (women), 3 months",
+     "value": "−47%",
+     "detail": "Adjusted ratio 0.53; this difference was no longer significant at 12 months.",
+     "source": "s1"
+    },
+    {
+     "metric": "Sessions needed",
+     "value": "6",
+     "detail": "Median of 6 sessions of 30-40 minutes; 91% of follow-up sessions were at the patient's home.",
+     "source": "s1"
+    },
+    {
+     "metric": "Cost of the therapy per patient",
+     "value": "Intl$66",
+     "detail": "Health-system cost of the programme per patient in 2015 international dollars; 87% chance of being cost-effective at 3 months, 95% at 12 months.",
+     "source": "s1"
+    }
+   ],
+   "hero": {
+    "value": "64% vs 39%",
+    "label": "recovered from depression in 3 months with a local counsellor vs usual care (Goa trial)",
+    "source": "s1"
+   },
+   "impact": {
+    "reach": 1000000,
+    "reach_unit": "adults with moderate or severe depression treated a year (assumed scale)",
+    "annual_cost_cr": 250,
+    "cost_note": "The trial's programme cost was Intl$66 per patient (s1) × 19.1 rupees per international dollar for 2015 (World Bank PPP factor, s3) = about ₹1,260 per patient in 2015 prices. We round up to ₹2,500 per patient for today's pay, training and supervision (our assumption). Treating 10 lakh adults a year = ₹250 crore for all of India. At about 170 patients a counsellor a year (6 sessions each, about 1,000 sessions a year, our assumption), that needs roughly 6,000 counsellors.",
+    "outcome_value": 125000,
+    "outcome_unit": "more adults recovered from depression a year",
+    "outcome_note": "In the trial, 25 more people per 100 treated recovered at 3 months (64% vs 39%). We halve this for government delivery at scale: 10 lakh × 12.5% = about 1.25 lakh more recoveries a year. Cautious; not a measured all-India number."
+   },
+   "benefits": {
+    "short_term": [
+     {
+      "text": "People with depression get regular, free counselling at home or nearby instead of nothing",
+      "when": "within 6 months of hiring",
+      "basis": "expected",
+      "source": null
+     },
+     {
+      "text": "Many more patients recover within three months",
+      "when": "3 months after starting therapy",
+      "basis": "measured",
+      "source": "s1"
+     },
+     {
+      "text": "Fewer suicidal thoughts and attempts",
+      "when": "within 3 months",
+      "basis": "measured",
+      "source": "s1"
+     }
+    ],
+    "long_term": [
+     {
+      "text": "Recovery lasts at least a year after therapy ends",
+      "when": "12 months",
+      "basis": "measured",
+      "source": "s2"
+     },
+     {
+      "text": "Fewer days out of work during treatment",
+      "when": "within 3 months",
+      "basis": "measured",
+      "source": "s1"
+     }
+    ]
+   },
+   "funding": {
+    "strain": "light",
+    "strain_why": "About ₹250 crore a year to treat 10 lakh adults, mostly counsellor salaries.",
+    "new_money_cr": 250,
+    "new_money_note": "Assumed scale; a state can start with a few districts.",
+    "routes": [
+     {
+      "route": "central-scheme",
+      "scheme": "National Health Mission / District Mental Health Programme",
+      "how": "Propose counsellor posts and training in the state's NHM plan for mental health at health and wellness centres.",
+      "source": null
+     },
+     {
+      "route": "state-budget",
+      "scheme": null,
+      "how": "Pay counsellor salaries and supervision from the state health budget.",
+      "source": null
+     },
+     {
+      "route": "csr",
+      "scheme": null,
+      "how": "Companies or foundations can fund training and supervision partners in the first years.",
+      "source": null
+     }
+    ],
+    "start_small": "Hire and train counsellors for 10-20 health centres in two districts with a supervising partner, measure recovery with the same PHQ-9 questionnaire, then expand."
+   },
+   "politics": {
+    "pitch": "Someone to talk to, free, near home, when life feels too heavy",
+    "who": [
+     {
+      "group": "women",
+      "why": "Women are a large share of primary-care patients with depression, and partner violence fell in the trial."
+     },
+     {
+      "group": "patients",
+      "why": "People who now get no help, or only pills, get therapy that works."
+     },
+     {
+      "group": "youth",
+      "why": "Young adults facing stress, joblessness or exam failure can be reached early."
+     }
+    ],
+    "visible_in": "Counsellor visits at home or the health centre over 2-3 months",
+    "visible_months": 9,
+    "visibility": "medium",
+    "watch_out": "Stigma means people may not talk openly about using it, which limits word-of-mouth credit. Quality falls fast without supervision; untrained 'counsellors' would waste the money."
+   },
+   "votes": {
+    "type": "health-care",
+    "felt_as": "personal",
+    "beneficiary_households": 5000000,
+    "beneficiary_voters": 15000000,
+    "basis": "10 lakh patients a year × 5 years = 50 lakh households (assuming one patient a household) × 3.0 voters.",
+    "credit": "state",
+    "credit_note": null,
+    "losers": [],
+    "sources": [],
+    "intensity": "new",
+    "intensity_note": "Treatment for depression near home, which most people cannot get today."
+   },
+   "first_steps": [
+    "Adopt the Healthy Activity Program manual (open-access) and agree a training and supervision partner.",
+    "Recruit local graduates as counsellors, train them for a few weeks with practice cases, and attach them to health centres.",
+    "Have ASHAs and health-centre staff screen adults with the PHQ-9 questionnaire and refer those with moderate or severe scores.",
+    "Set up weekly group supervision with recorded sessions checked for quality.",
+    "Report recovery rates by district every six months and expand where results hold."
+   ],
+   "risks": [
+    "Training and supervision may be cut to save money, and therapy quality then drops.",
+    "Stigma may keep people from coming forward, especially men.",
+    "The trial excluded pregnant women and people with urgent medical needs; they need other routes.",
+    "A government roll-out may not match the results of a trial run by a skilled NGO."
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "The Healthy Activity Program (HAP), a lay counsellor-delivered brief psychological treatment for severe depression, in primary care in India: a randomised controlled trial",
+     "publisher": "The Lancet",
+     "year": 2017,
+     "url": "https://doi.org/10.1016/S0140-6736(16)31589-6",
+     "type": "peer-reviewed"
+    },
+    {
+     "id": "s2",
+     "title": "Sustained effectiveness and cost-effectiveness of the Healthy Activity Programme for depression in primary care: 12-month follow-up of a randomised controlled trial in India",
+     "publisher": "PLoS Medicine",
+     "year": 2017,
+     "url": "https://doi.org/10.1371/journal.pmed.1002385",
+     "type": "peer-reviewed"
+    },
+    {
+     "id": "s3",
+     "title": "PPP conversion factor, GDP (LCU per international $), India",
+     "publisher": "World Bank",
+     "year": 2025,
+     "url": "https://api.worldbank.org/v2/country/IND/indicator/PA.NUS.PPP?date=2015:2024&format=json",
+     "type": "data"
+    }
+   ]
+  },
+  {
+   "id": "lead-free-spices-testing-drive",
+   "name": "Stop lead colour being added to turmeric and spices",
+   "short": "Food inspectors test turmeric in markets and mills for lead, with fines and public warnings.",
+   "sector": "Health",
+   "what": "The state food safety department uses handheld lead testers in wholesale spice markets and turmeric polishing mills, fines or shuts units that add yellow lead chromate pigment, and runs posters and news campaigns telling traders and buyers that bright colour can mean poison. Results are published district by district.",
+   "tested_in": "Bangladesh, nationwide enforcement drive by the Bangladesh Food Safety Authority with Stanford researchers, 2019-2021 (before-after study)",
+   "status_india": "never-at-state-scale",
+   "status_note": "A 2020-21 study of 23 South Asian cities found turmeric with over 1,000 micrograms of lead per gram in Patna, Bihar. No Indian state was found running a dedicated lead-in-spices crackdown with handheld testers and public warnings; routine food-safety sampling exists but is not aimed at lead chromate. Checked with a web search.",
+   "evidence_level": "B",
+   "evidence_note": "Strong before-after measurements across the whole country (631 market samples, 33 mills) in a peer-reviewed paper, but no comparison group, and blood lead was measured in only 15 mill workers. The Indian problem seems concentrated in some places (e.g. Patna), so a state must first test to find out how big its problem is.",
+   "results": [
+    {
+     "metric": "Market turmeric samples with detectable lead",
+     "value": "47% → 0%",
+     "detail": "Bangladesh's largest turmeric wholesale market, 2019 vs 2021 (631 samples).",
+     "source": "s1"
+    },
+    {
+     "metric": "Turmeric mills with lead chromate pigment on site",
+     "value": "30% → 0%",
+     "detail": "Mills across the country, 2017 vs 2021 (33 mills).",
+     "source": "s1"
+    },
+    {
+     "metric": "Blood lead of mill workers",
+     "value": "−30%",
+     "detail": "Median fall 16 months after the drive; the highest 10% fell from 18.2 to 9.2 µg/dL (15 workers only).",
+     "source": "s1"
+    },
+    {
+     "metric": "Turmeric lead in Patna, Bihar",
+     "value": "over 1,000 µg/g",
+     "detail": "Samples from Patna were among the worst of 356 samples from 23 cities in India, Pakistan, Sri Lanka and Nepal (2020-21); modelled child blood lead up to 10 times the US CDC level of concern.",
+     "source": "s2"
+    }
+   ],
+   "hero": {
+    "value": "47% → 0%",
+    "label": "share of market turmeric with lead after Bangladesh's testing drive",
+    "source": "s1"
+   },
+   "impact": {
+    "reach": null,
+    "reach_unit": "everyone who eats turmeric in the state",
+    "annual_cost_cr": 200,
+    "cost_note": "No Indian cost found. Our assumption per state: four handheld lead analysers (about ₹30 lakh each, about ₹1.2 crore, one-time), food-safety staff time and laboratory checks about ₹3 crore a year, and a poster and media campaign about ₹2 crore a year: roughly ₹6 crore a year per state, about ₹200 crore for all states and UTs. Treat as a rough guide.",
+    "outcome_value": null,
+    "outcome_unit": "children protected from lead",
+    "outcome_note": "Not estimated: India has no state-wise data on how much of children's blood lead comes from spices. A state should first test spices and children's blood in suspected districts."
+   },
+   "benefits": {
+    "short_term": [
+     {
+      "text": "Lead-coloured turmeric disappears from markets once traders know they will be tested and fined",
+      "when": "within 1-2 years",
+      "basis": "measured",
+      "source": "s1"
+     },
+     {
+      "text": "Blood lead falls in mill workers and families",
+      "when": "within about 16 months",
+      "basis": "measured",
+      "source": "s1"
+     }
+    ],
+    "long_term": [
+     {
+      "text": "Less lead damage to children's brains, learning and later earnings",
+      "when": "over many years",
+      "basis": "expected",
+      "source": null
+     }
+    ]
+   },
+   "funding": {
+    "strain": "light",
+    "strain_why": "Mostly inspectors' time, a few testing devices and a media campaign: a few crore rupees a year per state.",
+    "new_money_cr": 200,
+    "new_money_note": "All-India total of the per-state assumption above.",
+    "routes": [
+     {
+      "route": "central-scheme",
+      "scheme": "FSSAI support to state food testing laboratories",
+      "how": "Use central support for state food labs and mobile testing vans to buy lead analysers.",
+      "source": null
+     },
+     {
+      "route": "state-budget",
+      "scheme": null,
+      "how": "Pay for market sweeps and the awareness campaign from the state food safety budget.",
+      "source": null
+     },
+     {
+      "route": "own-revenue",
+      "scheme": null,
+      "how": "Fines collected from adulterators can part-fund testing.",
+      "source": null
+     }
+    ],
+    "start_small": "Test turmeric and chilli powder in the state's main wholesale spice markets for three months to see how common lead is before deciding how big the drive needs to be."
+   },
+   "politics": {
+    "pitch": "Your haldi tested and safe: no poison for colour",
+    "who": [
+     {
+      "group": "parents",
+      "why": "Lead harms young children's brains most; parents want safe food."
+     },
+     {
+      "group": "everyone",
+      "why": "Turmeric is eaten daily in almost every home."
+     },
+     {
+      "group": "businesses",
+      "why": "Honest spice traders gain when cheats are caught and buyers trust the market."
+     }
+    ],
+    "visible_in": "News of raids and test results; posters in markets",
+    "visible_months": 6,
+    "visibility": "low",
+    "watch_out": "Benefits are invisible to each family, so credit depends on publicity. A campaign that scares people about all turmeric could hurt farmers and honest traders; messages must say what to look for."
+   },
+   "votes": {
+    "type": "safety",
+    "felt_as": "shared",
+    "beneficiary_households": null,
+    "beneficiary_voters": null,
+    "basis": "A shared benefit for all households that buy loose or local turmeric; not counted as direct beneficiaries.",
+    "credit": "state",
+    "credit_note": null,
+    "losers": [
+     {
+      "who": "Spice polishers and traders who add lead pigment",
+      "voters": null,
+      "why": "Fines and closures; their duller turmeric may sell for less at first."
+     }
+    ],
+    "sources": []
+   },
+   "first_steps": [
+    "Order a three-month survey of turmeric and chilli powder in wholesale markets and polishing mills, using handheld lead analysers and lab confirmation.",
+    "Publish the results and warn traders that adding lead chromate is a crime under food-safety law, with a short grace period.",
+    "Run market sweeps with on-the-spot testing; seize stock and fine or close repeat offenders.",
+    "Put up posters in markets and run local-language news and radio spots on why 'too bright' turmeric is dangerous.",
+    "Test blood lead in a sample of children in the worst districts before and after, to measure the gain."
+   ],
+   "risks": [
+    "The problem may be small in many states; testing first avoids wasting effort.",
+    "Traders may switch to other harmful dyes unless testing covers them too.",
+    "Corruption at inspection points can turn testing into bribe-taking.",
+    "The Bangladesh result is a before-after study without a comparison group."
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "Food safety policy enforcement and associated actions reduce lead chromate adulteration in turmeric across Bangladesh",
+     "publisher": "Environmental Research",
+     "year": 2023,
+     "url": "https://doi.org/10.1016/j.envres.2023.116328",
+     "type": "peer-reviewed"
+    },
+    {
+     "id": "s2",
+     "title": "Evidence of turmeric adulteration with lead chromate across South Asia (Forsyth, Mistree, Nash, Angrish, Luby)",
+     "publisher": "Stanford Freeman Spogli Institute (publication page)",
+     "year": 2024,
+     "url": "https://fsi.stanford.edu/node/36768",
+     "type": "peer-reviewed"
+    },
+    {
+     "id": "s3",
+     "title": "Stanford researcher finds lead in South Asian turmeric and jumpstarts a bigger movement",
+     "publisher": "Stanford King Center on Global Development",
+     "year": 2020,
+     "url": "https://kingcenter.stanford.edu/news/stanford-researcher-finds-lead-south-asian-turmeric-and-jumpstarts-bigger-movement",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "id": "weekly-mother-baby-play-groups",
+   "name": "Weekly play groups that coach mothers of babies",
+   "short": "A trained local woman runs weekly play sessions for mothers and babies aged 7-30 months.",
+   "sector": "Education",
+   "what": "In each village, a trained local woman runs a 90-minute weekly session at the anganwadi for 7-8 mothers and their babies (from about 7 months to 2½ years). She shows simple play, talk and picture-book activities, and lends home-made toys that are swapped each week. She runs about eight groups a week and is supervised by a mentor.",
+   "tested_in": "Cuttack and nearby districts of Odisha, cluster-randomised trial in 192 villages with Pratham, 2015-2017, 1,449 mothers and children",
+   "status_india": "pilot-only",
+   "status_note": "The Centre's Navchetana framework (2024) gives anganwadi workers month-by-month stimulation activities for children under 3, but it adds no dedicated facilitator or weekly group sessions. A web search found no state running trained-facilitator mother-baby play groups at scale; the Odisha trials were research projects with Pratham.",
+   "evidence_level": "A",
+   "evidence_note": "A large, well-designed cluster-randomised trial in rural Odisha (Pediatrics 2020). Gains came mostly in the first year, and long-term effects in India are not yet known; abroad (Jamaica) similar programmes raised adult earnings, but such long-run results may not repeat.",
+   "results": [
+    {
+     "metric": "Child thinking (cognition) score",
+     "value": "+0.28 SD",
+     "detail": "Group sessions vs control after 2 years (home visits: +0.32 SD).",
+     "source": "s1"
+    },
+    {
+     "metric": "Child language score",
+     "value": "+0.30 SD",
+     "detail": "Group sessions vs control (home visits: +0.24 SD).",
+     "source": "s1"
+    },
+    {
+     "metric": "Cost per child per year",
+     "value": "$38 vs $135",
+     "detail": "Groups cost 28% of home visits for similar average gains (one facilitator running 8 groups of 8 children a week).",
+     "source": "s1"
+    },
+    {
+     "metric": "Play activities at home",
+     "value": "+0.33 SD",
+     "detail": "Mothers in the group arm did more play activities with their children.",
+     "source": "s1"
+    },
+    {
+     "metric": "Nutrition advice alone",
+     "value": "No effect",
+     "detail": "The nutrition-education-only arm did not improve development or growth.",
+     "source": "s1"
+    }
+   ],
+   "hero": {
+    "value": "+0.3 SD",
+    "label": "better thinking and language in toddlers after weekly mother-baby groups (Odisha trial)",
+    "source": "s1"
+   },
+   "impact": {
+    "reach": 6400000,
+    "reach_unit": "babies a year in the poorest quarter of India",
+    "annual_cost_cr": 2560,
+    "cost_note": "$38 per child per year (s1) × ₹83.7 a dollar (2024, s2) = about ₹3,200; we allow ₹4,000 for today's wages and supervision. One year of groups for each of 64 lakh babies (a quarter of about 2.56 crore yearly births, SRS 2024, s3) = ₹2,560 crore a year for all of India. That would employ about 1 lakh local women facilitators (64 children each).",
+    "outcome_value": null,
+    "outcome_unit": "children with better early development",
+    "outcome_note": "Not turned into a count: the trial measured average test-score gains (about 0.3 SD), not a share of children 'helped'."
+   },
+   "benefits": {
+    "short_term": [
+     {
+      "text": "Mothers get a weekly session, toys and books to use at home",
+      "when": "from the first week",
+      "basis": "expected",
+      "source": null
+     },
+     {
+      "text": "Babies' thinking and language improve",
+      "when": "within the first year",
+      "basis": "measured",
+      "source": "s1"
+     },
+     {
+      "text": "Paid work for educated local young women as facilitators",
+      "when": "on launch",
+      "basis": "expected",
+      "source": null
+     }
+    ],
+    "long_term": [
+     {
+      "text": "Children start school readier to learn",
+      "when": "3-5 years",
+      "basis": "expected",
+      "source": null
+     }
+    ]
+   },
+   "funding": {
+    "strain": "light",
+    "strain_why": "About ₹2,560 crore a year for the poorest quarter of India's babies; below ₹5,000 crore but not small, so start in the poorest districts.",
+    "new_money_cr": 2560,
+    "new_money_note": "See cost note.",
+    "routes": [
+     {
+      "route": "central-scheme",
+      "scheme": "Saksham Anganwadi and Poshan 2.0 (Poshan Bhi Padhai Bhi / Navchetana)",
+      "how": "Fund facilitator training and play materials under the early childhood stimulation component of the anganwadi programme.",
+      "source": "s4"
+     },
+     {
+      "route": "state-budget",
+      "scheme": null,
+      "how": "Pay facilitator honoraria from the state women and child development budget.",
+      "source": null
+     },
+     {
+      "route": "dmf",
+      "scheme": "District Mineral Foundation",
+      "how": "Mining districts can fund groups in affected villages, since DMF allows spending on child welfare.",
+      "source": null
+     }
+    ],
+    "start_small": "Begin in the 2-3 districts with the worst child development or stunting rates, with an NGO partner to train and mentor facilitators, and test children after one year."
+   },
+   "politics": {
+    "pitch": "Every baby gets a head start, and every village a trained didi to help mothers",
+    "who": [
+     {
+      "group": "mothers",
+      "why": "They get weekly support, company and play materials."
+     },
+     {
+      "group": "women",
+      "why": "Facilitator jobs for local educated women, about one per 64 children."
+     },
+     {
+      "group": "rural-poor",
+      "why": "Poorer families gain most and can rarely buy toys or books."
+     }
+    ],
+    "visible_in": "Weekly sessions at the anganwadi; toys and books taken home",
+    "visible_months": 6,
+    "visibility": "high",
+    "watch_out": "Effects on children are slow and invisible to voters; credit comes from mothers' experience and the jobs. If facilitators are poorly trained or sessions skipped, it becomes another empty register."
+   },
+   "votes": {
+    "type": "schooling",
+    "felt_as": "personal",
+    "beneficiary_households": 30000000,
+    "beneficiary_voters": 90000000,
+    "basis": "64 lakh babies a year × 5 years = 3.2 crore; some families have two babies in five years, so about 3 crore households × 3.0 voters.",
+    "credit": "state",
+    "credit_note": null,
+    "losers": [],
+    "sources": [],
+    "intensity": "new",
+    "intensity_note": "A weekly session and toys for mothers and babies, which do not exist today."
+   },
+   "first_steps": [
+    "Adapt the Odisha group curriculum (based on Reach Up) and the Navchetana activities into one weekly session plan in the local language.",
+    "Recruit local women with secondary schooling as facilitators; train them for three weeks and assign one mentor per five facilitators.",
+    "Make toys and picture books from local materials and set up a weekly toy swap.",
+    "Run groups of 7-8 mothers and babies at the anganwadi; track attendance on a simple app.",
+    "Test a sample of children after one year and publish the results before expanding."
+   ],
+   "risks": [
+    "Quality may fall when a government scales it without close mentoring.",
+    "Mothers who work may miss weekly sessions.",
+    "Anganwadi workers may see facilitators as rivals; roles must be clear.",
+    "Long-term gains in India are not yet proven."
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "Group Sessions or Home Visits for Early Childhood Development in India: A Cluster RCT",
+     "publisher": "Pediatrics",
+     "year": 2020,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7786825/",
+     "type": "peer-reviewed"
+    },
+    {
+     "id": "s2",
+     "title": "Official exchange rate (LCU per US$), India",
+     "publisher": "World Bank",
+     "year": 2025,
+     "url": "https://api.worldbank.org/v2/country/IND/indicator/PA.NUS.FCRF?date=2016:2024&format=json",
+     "type": "data"
+    },
+    {
+     "id": "s3",
+     "title": "SRS Bulletin Vol. 59 No. 1 (2024): birth rate 18.3 per 1,000",
+     "publisher": "Office of the Registrar General of India",
+     "year": 2026,
+     "url": "https://censusindia.gov.in/nada/index.php/catalog/47150/download/51394/SRS_Bulletin_2024_Vol_59_No_1.pdf",
+     "type": "government"
+    },
+    {
+     "id": "s4",
+     "title": "'Navchetana - National Framework for Early Childhood Stimulation' released",
+     "publisher": "Vision IAS (summary of the Ministry of Women and Child Development framework)",
+     "year": 2024,
+     "url": "https://visionias.in/current-affairs/news-today/2024-04-19/social-issues/navchetana-national-framework-for-early-childhood-stimulation-ecs-released",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "id": "flood-cash-before-the-peak",
+   "name": "Flood relief cash paid before the flood peaks",
+   "short": "Pay flood relief days before the river peaks, using river forecasts, not months later.",
+   "sector": "Disaster Resilience",
+   "what": "Families in villages that river forecasts show will flood get part of their usual flood relief in their bank account two to five days before the water peaks. The rest is paid after the usual damage check. Lists and bank accounts are checked before the monsoon, so the money moves in hours.",
+   "tested_in": "Bangladesh (2020 Jamuna floods, quasi-experiment, 23,000+ households) and Bangladesh and Nepal (randomised trial in 438 villages, published 2025)",
+   "status_india": "never-at-state-scale",
+   "status_note": "Bihar pays ₹7,000 per flood-hit family by bank transfer, but after the flood: ₹456.12 crore to 6.51 lakh families on 20 August 2025 and ₹579.23 crore to 8.27 lakh families in September 2026. Searches for forecast-triggered payments before a flood in Bihar, Assam, Odisha or any other state found none.",
+   "evidence_level": "A",
+   "evidence_note": "A peer-reviewed study (World Bank Economic Review, 2026) found large gains, but its comparison group was not chosen at random. A randomised trial in Bangladesh and Nepal (2025 working paper, not yet peer-reviewed) confirms smaller but real gains in the hardest weeks, and no difference months later. Indian relief goes to all flood-hit families, not only the poorest, so gains per rupee may be smaller.",
+   "results": [
+    {
+     "metric": "Went a whole day without eating during the flood",
+     "value": "62% less likely",
+     "detail": "Families sent 4,500 taka (about two weeks of food spending) five days before the 2020 flood peak, compared with similar families not sent the money; from a later recall survey",
+     "source": "s2"
+    },
+    {
+     "metric": "Children eating three or more meals a day, three months later",
+     "value": "+5%",
+     "detail": "Same 2020 Bangladesh study; the money also led more families to move people and livestock to safety",
+     "source": "s2"
+    },
+    {
+     "metric": "Families with acceptable food security soon after the flood",
+     "value": "+4.2 percentage points",
+     "detail": "Randomised trial: same cash given within days of the flood trigger versus 1 to 1.5 months later",
+     "source": "s1"
+    },
+    {
+     "metric": "Worry and low mood score",
+     "value": "-0.10 standard deviations",
+     "detail": "Randomised trial; life satisfaction also rose by 0.18 standard deviations",
+     "source": "s1"
+    },
+    {
+     "metric": "Food security once both groups were paid",
+     "value": "No difference",
+     "detail": "The gain is in the worst weeks; early cash did not leave families worse off later",
+     "source": "s1"
+    }
+   ],
+   "hero": {
+    "value": "-62%",
+    "label": "chance of a whole day without food during the flood (Bangladesh)",
+    "source": "s2"
+   },
+   "impact": {
+    "reach": 827472,
+    "reach_unit": "flood-hit families paid relief in Bihar in one round (September 2026)",
+    "annual_cost_cr": 500,
+    "cost_note": "The relief itself is already paid; this idea only pays part of it earlier. New cost is families paid on a forecast whose homes then stay dry. If that adds 20% (our assumption) to Bihar's ₹579 crore round, about ₹116 crore. Adding Assam, Uttar Pradesh, West Bengal and others at a similar scale keeps India under about ₹500 crore a year.",
+    "outcome_value": null,
+    "outcome_unit": "families spared hunger in flood weeks",
+    "outcome_note": "We do not convert this into a number of families: the size of the gain in India is untested. The trial shows the same money does more good when it arrives before the peak."
+   },
+   "benefits": {
+    "short_term": [
+     {
+      "text": "Families buy food and move people and animals to safety before the water rises",
+      "when": "during the first flood season",
+      "basis": "measured",
+      "source": "s2"
+     },
+     {
+      "text": "Fewer families go hungry or fall into costly loans in the flood weeks",
+      "when": "during the first flood season",
+      "basis": "measured",
+      "source": "s1"
+     }
+    ],
+    "long_term": [
+     {
+      "text": "Fewer animals and household goods lost, so families recover faster",
+      "when": "months after the flood",
+      "basis": "measured",
+      "source": "s2"
+     },
+     {
+      "text": "Pre-checked family lists and bank accounts also speed up every later relief payment",
+      "when": "from the second year",
+      "basis": "expected",
+      "source": null
+     }
+    ]
+   },
+   "funding": {
+    "strain": "light",
+    "strain_why": "Same relief money, paid earlier; extra cost is only the share paid to families who do not flood.",
+    "new_money_cr": 500,
+    "new_money_note": "Upper estimate for India; about ₹116 crore for a Bihar-sized programme (see cost note).",
+    "routes": [
+     {
+      "route": "disaster-funds",
+      "scheme": "State Disaster Response Fund (gratuitous relief)",
+      "how": "Flood relief such as Bihar's ₹7,000 is already paid from disaster funds; the state rule changes when, not whether, it is paid",
+      "source": "s3"
+     },
+     {
+      "route": "state-budget",
+      "scheme": null,
+      "how": "Top up for families paid on a forecast who would not otherwise qualify",
+      "source": null
+     }
+    ],
+    "start_small": "Two flood-prone districts for one monsoon, with half the villages paid early and half paid at the usual time, and an independent evaluation."
+   },
+   "politics": {
+    "pitch": "Flood money in your account before the water comes, not months after.",
+    "who": [
+     {
+      "group": "rural-poor",
+      "why": "They lose the most to floods and borrow at high interest to survive them"
+     },
+     {
+      "group": "farmers",
+      "why": "Cash before the peak lets them move cattle and grain to safety"
+     }
+    ],
+    "visible_in": "the first flood season after the rule is written",
+    "visible_months": 12,
+    "visibility": "medium",
+    "watch_out": "If a forecast misses a village that then floods, families there will feel cheated; keep the usual after-flood payment for them."
+   },
+   "votes": {
+    "type": "disaster-relief",
+    "felt_as": "household",
+    "beneficiary_households": 2000000,
+    "beneficiary_voters": 6000000,
+    "basis": "Rough floor: Bihar alone paid 6.51 lakh families in 2025 and 8.27 lakh in one 2026 round; over five years and adding other flood states, at least 20 lakh distinct families (our assumption); voters = households × 3.0.",
+    "credit": "state",
+    "credit_note": null,
+    "losers": [
+     {
+      "who": "Families just outside the forecast area",
+      "voters": null,
+      "why": "They wait for the usual after-flood payment while neighbours are paid early"
+     }
+    ],
+    "sources": [],
+    "intensity": "better",
+    "intensity_note": "Flood relief is already paid; this pays part of it before the water rises."
+   },
+   "first_steps": [
+    "Map flood-prone villages to the river gauges and forecast points they depend on, and agree a written trigger (for example: forecast to cross danger level within five days).",
+    "Before each monsoon, check last years' relief lists and bank accounts with the families, so a payment can go out the same day.",
+    "Issue a state order letting part of the usual relief (say half) be paid on the forecast, with the rest after the damage check.",
+    "Pilot in two districts, paying half the villages early and half at the usual time, and have an independent team measure hunger, loans and losses.",
+    "Publish the results and the trigger rule, then extend to every flood-prone block."
+   ],
+   "risks": [
+    "Forecasts can miss: some paid villages stay dry and some unpaid ones flood; auditors may question payments without a damage check.",
+    "Relief rules may require damage assessment first; the state may need a clear order or norm change.",
+    "Bank branches and ATMs can be cut off in floods, so money sent too late cannot be withdrawn.",
+    "The trials paid poor families chosen in advance by an aid agency; Indian relief covers all flood-hit families, so gains per rupee may be smaller.",
+    "Payments that look like a handout in an election year would damage trust; the trigger must be automatic and public."
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "Fast Action for Floods: RCT Evidence on Forecast-based Cash Transfers from Bangladesh and Nepal (BFI Working Paper 2025-140)",
+     "publisher": "Becker Friedman Institute, University of Chicago",
+     "year": 2025,
+     "url": "https://bfi.uchicago.edu/wp-content/uploads/2025/11/BFI_WP_2025-140.pdf",
+     "type": "study"
+    },
+    {
+     "id": "s2",
+     "title": "The Importance of Being Early? Anticipatory Cash Transfers for Flood-Affected Households",
+     "publisher": "The World Bank Economic Review (Pople, Hill, Dercon, Brunckhorst)",
+     "year": 2026,
+     "url": "https://ora.ox.ac.uk/objects/uuid:ca0b464e-9c4d-4aab-9553-1124b4f79747/files/rmg74qp83d",
+     "type": "peer-reviewed"
+    },
+    {
+     "id": "s3",
+     "title": "Bihar CM Choudhary transfers ₹579 crore flood relief to 8.27 lakh families",
+     "publisher": "The Pioneer (PTI)",
+     "year": 2026,
+     "url": "https://dailypioneer.com/news/bihar-cm-samrat-choudhary-transfers-flood-relief-8-27-lakh-families",
+     "type": "news"
+    },
+    {
+     "id": "s4",
+     "title": "Bihar CM Nitish Kumar Releases ₹456 Crore Direct Benefit For Over 6.5 Lakh Flood-Hit Families In 12 Districts",
+     "publisher": "Free Press Journal",
+     "year": 2025,
+     "url": "https://freepressjournal.in/india/bihar-cm-nitish-kumar-releases-456-crore-direct-benefit-for-over-65-lakh-flood-hit-families-in-12-districts",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "id": "surprise-drink-driving-checkpoints",
+   "name": "Surprise drink-driving checks that move every night",
+   "short": "Police check drivers for alcohol at night, at a spot picked at random each time.",
+   "sector": "Mobility",
+   "what": "Every police station gets breathalysers and a list of three or more likely spots. On two or three nights a week, a team sets up a check between 7 and 10 pm at a spot chosen at random that evening, so drivers cannot learn and avoid it. Campaigns run for two to three months and are repeated during the year.",
+   "tested_in": "Rajasthan, randomised trial with the state police in 183 police stations across 11 districts, 2010",
+   "status_india": "pilot-only",
+   "status_note": "The Rajasthan trial is the only test we found. Big-city traffic police hold drink-driving drives, but we found no state that runs surprise, rotating checkpoints across all its police stations as the trial did (one search; not exhaustive).",
+   "evidence_level": "B",
+   "evidence_note": "A large randomised trial run with an Indian state police force, but the paper is a working paper, not yet peer-reviewed, so we grade it B. Effects were measured over a 2 to 3 month campaign and 3 months after; drivers drifted back once checks stopped.",
+   "results": [
+    {
+     "metric": "Night-time road deaths, all checkpoint stations",
+     "value": "-25%",
+     "detail": "During the campaign and the 90 days after it; about 70 deaths averted in the trial area",
+     "source": "s1"
+    },
+    {
+     "metric": "Night-time road deaths where the checkpoint moved by surprise",
+     "value": "-30%",
+     "detail": "Night-time accidents fell 29%; fixed checkpoints at the single 'best' spot had no effect",
+     "source": "s1"
+    },
+    {
+     "metric": "Daytime accidents near surprise checkpoints",
+     "value": "+10% (nearly)",
+     "detail": "Some drinkers likely shifted drinking earlier in the day; overall, surprise checks still cut accidents and deaths",
+     "source": "s1"
+    },
+    {
+     "metric": "Checkpoints actually held",
+     "value": "+44%",
+     "detail": "Dedicated reserve teams, GPS-tracked and promised better postings, held 28.4 percentage points more of their assigned checks than station staff",
+     "source": "s1"
+    }
+   ],
+   "hero": {
+    "value": "-30%",
+    "label": "night-time road deaths where checkpoints moved by surprise (Rajasthan)",
+    "source": "s1"
+   },
+   "impact": {
+    "reach": 14619,
+    "reach_unit": "rural and urban police stations in India (9,127 rural + 5,492 urban, 2024)",
+    "annual_cost_cr": null,
+    "cost_note": "Mostly existing police time on 2 to 3 evenings a week. New spending is breathalysers, printers and vehicle GPS, a one-time purchase whose price we did not source; fines collected offset part of it.",
+    "outcome_value": 2000,
+    "outcome_unit": "road deaths averted a year (rough)",
+    "outcome_note": "Rajasthan: about 70 deaths averted across 123 checkpoint stations in one campaign, about 0.57 per station. If each of India's 14,619 territorial stations ran one campaign a year at a quarter of that effect: 14,619 × 0.57 × 0.25 ≈ 2,080, about 1.2% of the 1,72,890 road deaths in 2023. Treat as a rough guide."
+   },
+   "benefits": {
+    "short_term": [
+     {
+      "text": "Fewer night-time crashes and deaths within weeks of checks starting",
+      "when": "during each campaign",
+      "basis": "measured",
+      "source": "s1"
+     },
+     {
+      "text": "Drunk drivers caught and vehicles impounded, which spreads word that checks are real",
+      "when": "first month",
+      "basis": "measured",
+      "source": "s2"
+     }
+    ],
+    "long_term": [
+     {
+      "text": "Fewer families losing an earning member to a night crash, if campaigns are repeated every year",
+      "when": "from the second year",
+      "basis": "expected",
+      "source": null
+     }
+    ]
+   },
+   "funding": {
+    "strain": "light",
+    "strain_why": "Uses police already on the payroll; equipment is a small one-time cost.",
+    "new_money_cr": null,
+    "new_money_note": "Equipment cost not sourced; likely small next to police budgets.",
+    "routes": [
+     {
+      "route": "state-budget",
+      "scheme": "Police modernisation head",
+      "how": "Buy breathalysers and GPS units for each station",
+      "source": null
+     },
+     {
+      "route": "own-revenue",
+      "scheme": "Motor vehicle fines",
+      "how": "Fines from drink-driving cases help pay for the equipment",
+      "source": null
+     }
+    ],
+    "start_small": "One campaign in five districts, with half the stations starting at once and half three months later, comparing night-time crash counts."
+   },
+   "politics": {
+    "pitch": "Fewer drunk drivers on our roads at night, and fewer sons and fathers lost.",
+    "who": [
+     {
+      "group": "commuters",
+      "why": "Night travellers, two-wheeler riders and pedestrians are the ones hit"
+     },
+     {
+      "group": "parents",
+      "why": "Young men are most at risk of night crashes"
+     }
+    ],
+    "visible_in": "the first campaign, through checkpoints on the road and crash numbers",
+    "visible_months": 3,
+    "visibility": "medium",
+    "watch_out": "Checkpoints can become spots for bribes or harassment; publish every check and catch in an app, and act on complaints."
+   },
+   "votes": {
+    "type": "safety",
+    "felt_as": "shared",
+    "beneficiary_households": null,
+    "beneficiary_voters": null,
+    "basis": "The benefit is fewer crashes for all road users; it cannot honestly be counted per household.",
+    "credit": "state",
+    "credit_note": null,
+    "losers": [
+     {
+      "who": "People who drink and drive",
+      "voters": null,
+      "why": "Fines, impounded vehicles and court cases"
+     },
+     {
+      "who": "Roadside bars and liquor shops on highways",
+      "voters": null,
+      "why": "Some evening trade may fall"
+     }
+    ],
+    "sources": []
+   },
+   "first_steps": [
+    "Give every police station breathalysers with printers and a one-day training on the drink-driving procedure.",
+    "Have each station list three or more likely checkpoint spots; a phone app picks the spot for each night at random and tells the team only that evening.",
+    "Run checks two or three nights a week for two to three months, then repeat later in the year, since drivers slip back when checks stop.",
+    "Use dedicated teams with GPS-tracked vehicles and log each check and each catch in the app.",
+    "Phase in district by district and publish night-time crash and death counts for covered and not-yet-covered stations."
+   ],
+   "risks": [
+    "Checkpoints may invite bribes or harassment, which would turn voters against the scheme.",
+    "Effects fade once a campaign ends; a one-off drive will not last.",
+    "Some drinking may shift to daytime; daytime accidents rose nearly 10% near surprise checks in the trial.",
+    "Station staff often skip extra duties; in the trial, dedicated teams held far more of their checks.",
+    "The trial paper is not yet peer-reviewed and covers one state in 2010."
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "Deterring Drunk Driving in India (evaluation summary)",
+     "publisher": "J-PAL",
+     "year": null,
+     "url": "https://www.povertyactionlab.org/print/pdf/node/1781?lang=en",
+     "type": "evaluation"
+    },
+    {
+     "id": "s2",
+     "title": "The Efficient Deployment of Police Resources: Theory and New Evidence from a Randomized Drunk Driving Crackdown in India (Banerjee, Duflo, Keniston, Singh)",
+     "publisher": "NBER Working Paper 26224 (draft copy hosted by University of Pennsylvania)",
+     "year": 2019,
+     "url": "https://economics.sas.upenn.edu/sites/default/files/filevault/event_papers/drunk_driving_03.2.pdf",
+     "type": "study"
+    },
+    {
+     "id": "s3",
+     "title": "Crime tracking system CCTNS active in 17,762 police stations: MHA",
+     "publisher": "Asianet Newsable (citing BPR&D Data on Police Organisations 2024)",
+     "year": 2026,
+     "url": "https://newsable.asianetnews.com/india/crime-tracking-system-cctns-active-in-17-762-police-stations-mha-articleshow-viknlwu",
+     "type": "news"
+    },
+    {
+     "id": "s4",
+     "title": "1.72 lakh people died in road accidents in 2023: Road Ministry report",
+     "publisher": "Siasat (PTI)",
+     "year": 2025,
+     "url": "https://www.siasat.com/1-72-lakh-people-died-in-road-accidents-in-2023-road-ministry-report-3264450/amp/",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "id": "mystery-complainants-police-stations",
+   "name": "Mystery complainants who test if police register cases",
+   "short": "Trained visitors pose as victims to check police stations register complaints politely.",
+   "sector": "Governance",
+   "what": "An independent team sends trained visitors to every police station a few times a year, posing as people reporting common crimes such as a stolen bike or phone. They note whether the complaint is written down and how they are treated, then reveal who they are so no false case stands. Station scores go to senior officers every month, alongside soft-skills training for station staff.",
+   "tested_in": "Rajasthan, randomised trial with the state police in 162 police stations serving several million people, around 2007",
+   "status_india": "pilot-only",
+   "status_note": "Rajasthan later gave soft-skills training to nearly its whole force of about 1 lakh (2016), but the decoy visits, the part that raised case registration, were not scaled. We found no state that runs mystery complainant checks of police stations as a standing programme.",
+   "evidence_level": "A",
+   "evidence_note": "Randomised trial, published in a peer-reviewed journal (American Economic Journal: Economic Policy, 2021). It is one state and an older study; three other reforms tested at the same time failed because they were not carried out, a warning that execution matters.",
+   "results": [
+    {
+     "metric": "Chance the next visitor's case is registered",
+     "value": "+22 percentage points (+46%)",
+     "detail": "Each decoy visit raised registration on the next visit from an average of 48%",
+     "source": "s2"
+    },
+    {
+     "metric": "Visitors who found police polite",
+     "value": "+7.9 to +11.5 percentage points",
+     "detail": "A 35% to 55% rise from a base of 20%",
+     "source": "s2"
+    },
+    {
+     "metric": "Victim satisfaction where half the station staff got soft-skills training",
+     "value": "+20 (J-PAL figure)",
+     "detail": "J-PAL describes this as more than doubling satisfaction from a base under 30%; training a quarter of staff did nothing",
+     "source": "s2"
+    },
+    {
+     "metric": "Crime victims who registered their crime (before the reforms)",
+     "value": "29%",
+     "detail": "Baseline crime survey; most did not trust the police to help",
+     "source": "s2"
+    }
+   ],
+   "hero": {
+    "value": "+46%",
+    "label": "chance a complaint gets registered after mystery visits (Rajasthan)",
+    "source": "s2"
+   },
+   "impact": {
+    "reach": 14619,
+    "reach_unit": "rural and urban police stations in India (2024)",
+    "annual_cost_cr": 26,
+    "cost_note": "Six visits a year to each of 14,619 stations = 87,714 visits. At ₹3,000 a visit for a visitor's day, travel and reporting (our assumption, not sourced): about ₹26 crore a year for India. Soft-skills training is extra but uses existing police academies.",
+    "outcome_value": null,
+    "outcome_unit": "more complaints registered",
+    "outcome_note": "No honest national number: the trial measured registration for visitors, not total cases. Expect registered crime figures to rise at first because more complaints get written down."
+   },
+   "benefits": {
+    "short_term": [
+     {
+      "text": "People who go to a police station are more likely to have their complaint written down",
+      "when": "within months of visits starting",
+      "basis": "measured",
+      "source": "s2"
+     },
+     {
+      "text": "More polite treatment of people at the station",
+      "when": "within months",
+      "basis": "measured",
+      "source": "s2"
+     }
+    ],
+    "long_term": [
+     {
+      "text": "More trust in the police, so more victims come forward",
+      "when": "after a few years",
+      "basis": "expected",
+      "source": null
+     }
+    ]
+   },
+   "funding": {
+    "strain": "light",
+    "strain_why": "About ₹26 crore a year for all of India on our assumed visit cost.",
+    "new_money_cr": 26,
+    "new_money_note": "See cost note; a mid-sized state would need a few crore.",
+    "routes": [
+     {
+      "route": "state-budget",
+      "scheme": "Home department (police) budget",
+      "how": "Contract an independent survey agency to run the visits",
+      "source": null
+     },
+     {
+      "route": "reallocation",
+      "scheme": null,
+      "how": "Shift part of police training funds to soft-skills courses, as Rajasthan did",
+      "source": "s2"
+     }
+    ],
+    "start_small": "Visits to all stations in three districts for a year, compared with three similar districts, with a victim survey at the end."
+   },
+   "politics": {
+    "pitch": "Go to any police station and your complaint will be written down, politely.",
+    "who": [
+     {
+      "group": "everyone",
+      "why": "Anyone can be a victim of theft or assault and need the police"
+     },
+     {
+      "group": "women",
+      "why": "Women often find it hardest to get a complaint registered"
+     }
+    ],
+    "visible_in": "how people are treated at police stations within the first year",
+    "visible_months": 12,
+    "visibility": "medium",
+    "watch_out": "More complaints registered means crime figures go up on paper. Say so in advance, or opponents will call it a crime wave."
+   },
+   "votes": {
+    "type": "service-delivery",
+    "felt_as": "personal",
+    "beneficiary_households": null,
+    "beneficiary_voters": null,
+    "basis": "Any household that approaches the police benefits; we did not find a sourced count of such households.",
+    "credit": "state",
+    "credit_note": null,
+    "losers": [
+     {
+      "who": "Police staff who refuse or delay complaints",
+      "voters": null,
+      "why": "They are caught and marked down"
+     }
+    ],
+    "sources": []
+   },
+   "first_steps": [
+    "Issue a home department order that authorises test complainants run by an independent agency, with a rule that they reveal themselves before any case is finalised.",
+    "Hire a survey agency and train visitors to report a few common crimes, such as a stolen bike or phone.",
+    "Visit every station about six times a year; score registration and courtesy, and send scores to the Superintendent of Police each month.",
+    "Give soft-skills training to at least half the staff of each station; a quarter was too few in the trial.",
+    "Phase in by district and publish the scores and a yearly victim survey."
+   ],
+   "risks": [
+    "Police may learn to spot the visitors and treat only them well.",
+    "Using false complaints needs clear legal cover; a badly written order could expose visitors to cases.",
+    "Higher registered crime may be read as rising crime, tempting leaders to quietly drop the checks.",
+    "Police unions may resist; in the trial, reforms that cut officers' freedom were simply not carried out.",
+    "The study is from one state about twenty years ago."
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "Improving Police Performance in Rajasthan, India: Experimental Evidence on Incentives, Managerial Autonomy, and Training (Banerjee, Chattopadhyay, Duflo, Keniston, Singh)",
+     "publisher": "American Economic Journal: Economic Policy 13(1)",
+     "year": 2021,
+     "url": "https://economics.mit.edu/sites/default/files/2022-08/pol.20190664.pdf",
+     "type": "peer-reviewed"
+    },
+    {
+     "id": "s2",
+     "title": "Police Performance and Public Perception in Rajasthan, India (evaluation summary)",
+     "publisher": "J-PAL",
+     "year": null,
+     "url": "https://www.povertyactionlab.org/print/pdf/node/1487",
+     "type": "evaluation"
+    },
+    {
+     "id": "s3",
+     "title": "Crime tracking system CCTNS active in 17,762 police stations: MHA",
+     "publisher": "Asianet Newsable (citing BPR&D Data on Police Organisations 2024)",
+     "year": 2026,
+     "url": "https://newsable.asianetnews.com/india/crime-tracking-system-cctns-active-in-17-762-police-stations-mha-articleshow-viknlwu",
+     "type": "news"
+    }
+   ]
+  }
+ ],
+ "found_state_versions": [
+  {
+   "idea": "Monthly food baskets for TB patients' household contacts (RATIONS trial, Jharkhand, Lancet 2023: 39-48% less TB among contacts)",
+   "state": "Meghalaya (and national Ni-kshay Mitra policy)",
+   "scheme": "Meghalaya as 'universal Ni-kshay Mitra': ₹2,000/month nutrition kit to every TB patient (2024), aim includes family members; the Centre's Ni-kshay Mitra 'family food basket' policy has included household contacts since 1 Nov 2024, but it depends on donors",
+   "year": 2024,
+   "url": "https://www.deccanherald.com/india/meghalaya/meghalaya-govt-acts-as-ni-kshay-mitra-adopts-all-tb-patients-in-state-3459147"
+  },
+  {
+   "idea": "Low-sodium salt sold through state outlets",
+   "state": "Tamil Nadu",
+   "scheme": "Amma Salt (Tamil Nadu Salt Corporation): double-fortified, iodised and 'low sodium' varieties sold through state outlets and ration shops; a cheap-salt brand, not a BP programme; current status not found",
+   "year": 2014,
+   "url": "https://www.deccanherald.com/india/amma-salt-launched-today-2210865"
+  }
+ ]
+}

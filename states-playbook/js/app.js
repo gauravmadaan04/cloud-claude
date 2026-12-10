@@ -7,7 +7,7 @@ import {
 import { ideaMap, cartogram, gapChart, dumbbellChart, costBars, seqColor, SEQ_LEGEND } from './charts.js';
 import { icon } from './icons.js';
 import { REPO_URL, DEFAULT_REPLICATION } from './config.js';
-import { VOTE_TYPES, VOTE_LEVELS, INTENSITY, voteEstimate, voteLevel, seatData, seatsInReach, combine, fmtPts, fmtVotes, seatSquares } from './votes.js';
+import { VOTE_TYPES, VOTE_LEVELS, INTENSITY, voteEstimate, voteLevel, seatData, seatsInReach, shareUnder, tippedSeats, combine, fmtPts, fmtVotes, seatSquares } from './votes.js';
 
 /* ---------- plain-language labels ---------- */
 
@@ -199,7 +199,7 @@ function feltChip(p) {
 let voteCode = '';
 try { voteCode = localStorage.getItem('isp-state') || ''; } catch { /* storage blocked */ }
 const seatsFor = (code = voteCode) => seatData(D.votes, code);
-const voteStateOptions = () => Object.entries(D.votes.elections || {}).filter(([, e]) => e.margins_pct?.length)
+const voteStateOptions = () => Object.entries(D.votes.elections || {}).filter(([, e]) => e.margins_votes?.length)
   .sort((a, b) => a[1].state.localeCompare(b[1].state));
 
 function voteChip(p) {
@@ -797,9 +797,17 @@ function votePanelBody(p, code = voteCode) {
       <div class="hot"><span class="l">Seats won by fewer votes</span><b>${S.code ? `${r.n} of ${r.of}` : `${Math.round(r.per100)} in 100`}</b><small>${esc(where)}</small></div>` : ''}
     </div>
     ${r ? `<figure class="vp-seats">${seatSquares(S, e.central, { title: where + ':' })}
-      <figcaption><span class="sw on"></span>${S.code ? 'Each square is one seat.' : 'Each square stands for 1 in every 100 seats.'} Gold seats were won by fewer votes than this idea could bring, by our central estimate.</figcaption></figure>` : ''}
+      <figcaption><span class="sw on"></span>${S.code ? 'Each square is one seat.' : 'Each square stands for 1 in every 100 seats.'} Gold seats were won by fewer votes than this idea could bring, by our central estimate.</figcaption></figure>
+    ${tipCloseSeats(S, e.central)}` : ''}
     <p class="vp-base">${icon('book', { size: 20 })}<span>${e.total ? `In <b>${e.positive} of ${e.total}</b> careful studies of similar policies (${esc(e.typeLabel.toLowerCase())}), the party in power gained votes.` : `No careful study has measured this kind of policy’s effect on votes, so this estimate borrows from similar policies.`}</span></p>
     ${lostWho.length ? `<p class="vp-loss">${icon('alert', { size: 20 })}<span>Counted against it: ${lostWho.map((l) => `${esc(l.who)} (about ${esc(fmtCount(l.voters))} voters)`).join('; ')}, who may lose something and vote against.</span></p>` : ''}`;
+}
+
+function tipCloseSeats(S, swing) {
+  const list = tippedSeats(S, swing, 10);
+  if (!list.length) return '';
+  const fmt = new Intl.NumberFormat('en-IN');
+  return `<p class="vp-names"><strong>Closest of these seats in ${esc(S.state)}:</strong> ${list.map((s) => `${esc(s.name)} (${esc(fmt.format(s.mv))} votes)`).join(', ')}${tippedSeats(S, swing, 999).length > list.length ? ' and more' : ''}.</p>`;
 }
 
 function votePanel(p) {
@@ -1421,6 +1429,12 @@ function leaderSource(src) {
   return list.map((x) => `<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.publisher || x.title || 'Source')}${x.year ? ` (${esc(x.year)})` : ''}</a>`).join(' · ');
 }
 
+/** Show the first few items; the rest sit behind a "Show more" fold (opened for printing and links). */
+function fold(items, show, cls, label, render) {
+  const rest = items.slice(show);
+  return `<div class="${cls}">${items.slice(0, show).map(render).join('')}</div>${rest.length ? `<details class="more fold"><summary>${icon('down', { size: 20 })}${esc(label)} (${rest.length} more)</summary><div class="${cls}" style="margin-top:16px">${rest.map(render).join('')}</div></details>` : ''}`;
+}
+
 function viewLeaders(params) {
   const Ld = D.leaders || {};
   const L = live();
@@ -1438,13 +1452,15 @@ function viewLeaders(params) {
     .map((r) => ({ id: r.id, label: r.name, value: r.size_cr, text: r.size_text || '' })).sort((a, b) => b.value - a.value);
   const stock = Ld.charts ? fromChart(Ld.charts.unspent) : routes.filter((r) => Number.isFinite(r.size_cr) && r.size_cr > 0 && (r.recurring === false || r.size_kind === 'unspent balance'))
     .map((r) => ({ id: r.id, label: r.name, value: r.size_cr, text: r.size_text || '' })).sort((a, b) => b.value - a.value);
-  // No-brainers: good proof, light on the budget (or pays for itself), and a real vote gain by our estimate.
+  // Vote-winners that do not break the budget (some or strong vote gain, not heavy); no-brainers also have good proof.
   const proven = (p) => p.evidence_level === 'A' || p.evidence_level === 'B';
   const affordable = (p) => p.funding?.strain === 'pays-for-itself' || p.funding?.strain === 'light';
   const byVote = (a, b) => (b.vote?.central ?? -99) - (a.vote?.central ?? -99);
-  const winners = [...L, ...D.fresh].filter((p) => proven(p) && affordable(p) && p.vote_n >= 2).sort(byVote);
+  const voteWinners = [...L, ...D.fresh].filter((p) => p.vote_n >= 2).sort(byVote);
+  const pack = voteWinners.filter((p) => p.funding?.strain !== 'heavy');
+  const heavyWinners = voteWinners.filter((p) => p.funding?.strain === 'heavy');
+  const winners = pack.filter((p) => proven(p) && affordable(p));
   const S = seatsFor();
-  const pack = winners.length ? winners : [...L, ...D.fresh].filter((p) => proven(p) && affordable(p) && p.vote).sort(byVote).slice(0, 10);
   const packVote = combine(pack.map((p) => p.vote));
   const packReach = pack.length ? seatsInReach(packVote.central, S) : null;
   const vOpts = voteStateOptions();
@@ -1453,6 +1469,8 @@ function viewLeaders(params) {
   setTimeout(() => {
     const f = params.get('s');
     const el = f && document.getElementById(f);
+    const folded = el?.closest('details');
+    if (folded) folded.open = true;
     if (el) { el.scrollIntoView({ block: 'start' }); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1800); }
   }, 0);
   const row = (p) => `<tr>
@@ -1465,7 +1483,8 @@ function viewLeaders(params) {
   const winRow = (p) => {
     const r = seatsInReach(p.vote.central, S);
     return `<tr>
-      <td><a href="#/policy/${esc(p.id)}"><b>${esc(p.name)}</b></a><br><span class="small muted">${esc(isNew(p) ? 'New for India' : p.state)} · ${esc(p.sector)}</span></td>
+      <td><a href="#/policy/${esc(p.id)}"><b>${esc(p.name)}</b></a><br><span class="small muted">${esc(isNew(p) ? 'New for India' : p.state)} · ${esc(p.sector)}</span>
+        ${proven(p) && affordable(p) ? '<br><span class="tag-easy">No-brainer: good proof and light on the budget</span>' : ''}</td>
       <td data-l="Votes">${voteChip(p)}</td>
       <td class="num" data-l="Extra votes a seat">${r ? esc(fmtVotes(r.extra)) : '–'}</td>
       <td class="num" data-l="Seats won by fewer">${r ? esc(S.code ? `${r.n} of ${r.of}` : `${Math.round(r.per100)} in 100`) : '–'}</td>
@@ -1482,10 +1501,10 @@ function viewLeaders(params) {
         <p class="lede">Proven ideas that are easy to pay for, that people notice within a year, and that studies show tend to win votes.
         For each one we estimate the extra votes in a typical seat and compare them with real winning margins. Everything is sourced; an estimate is never a promise.</p>
         <div class="stats on-band">
-          <div class="stat"><b>${winners.length}</b><span>no-brainers: good proof, light on the budget, and a real vote gain</span></div>
+          <div class="stat"><b>${pack.length}</b><span>ideas likely to win votes without being heavy on the budget</span></div>
+          <div class="stat"><b>${winners.length}</b><span>of them are no-brainers: good proof and light on the budget too</span></div>
           <div class="stat"><b>${easy.length}</b><span>easy wins: good proof, light on the budget, felt within a year</span></div>
-          <div class="stat"><b>${pays.length}</b><span>ideas that pay for themselves</span></div>
-          <div class="stat"><b>${D.fresh.length || light.length}</b><span>${D.fresh.length ? 'proven ideas no state has tried yet' : 'more that are light on the budget'}</span></div>
+          <div class="stat"><b>${D.fresh.length || pays.length}</b><span>${D.fresh.length ? 'proven ideas no state has tried yet' : 'ideas that pay for themselves'}</span></div>
         </div>
         <nav class="jump" aria-label="On this page">
           ${pack.length ? `<a href="#/leaders?s=win">${icon('vote', { size: 18 })}Win votes</a>` : ''}
@@ -1500,7 +1519,7 @@ function viewLeaders(params) {
 
     ${pack.length ? `<section class="band tint">
       <div class="wrap">
-        ${head('vote', 'Good for people, good at the polls', winners.length ? 'The no-brainers' : 'Proven, affordable, and likely to help at the polls', 'win', 'Good proof, light on the budget, and a real vote gain by our estimate. The squares are real seats: gold ones were won by fewer votes than these ideas could bring together.')}
+        ${head('vote', 'Good for people, good at the polls', 'Ideas likely to win votes, without breaking the budget', 'win', 'Each has some or a strong vote gain by our estimate and is not heavy on the budget. Check the proof column: some rest on strong studies, others on weaker evidence. The squares are real seats: gold ones were won by fewer votes than these ideas could bring together.')}
         <div class="vote-panel big">
           <div class="vp-head"><h3>${icon('vote', { size: 24 })}If your state did all ${pack.length}</h3>
             ${vOpts.length ? `<label class="vp-state"><span>Your state</span><select data-vote-state>
@@ -1518,6 +1537,7 @@ function viewLeaders(params) {
         <div class="table-wrap" style="margin-top:18px"><table class="stack leaders-table">
           <thead><tr><th>Idea</th><th>Votes</th><th class="num">Extra votes a seat</th><th class="num">Seats won by fewer</th><th>Proof</th><th>Budget</th></tr></thead>
           <tbody>${pack.map(winRow).join('')}</tbody></table></div>
+        ${heavyWinners.length ? `<p class="small" style="margin-top:12px"><strong>Also likely to win votes, but heavy on the budget:</strong> ${heavyWinners.map((p) => `<a href="#/policy/${esc(p.id)}">${esc(p.name)}</a> (${esc(fmtPts(p.vote.central))} points)`).join(', ')}. Big gains at the polls often come from big, permanent bills; each page shows a lighter version.</p>` : ''}
         <p style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn primary" href="#/impact?p=${pack.map((p) => p.id).join(',')}">${icon('calc', { size: 20 })}Cost these for India</a>
           <a class="btn" href="#/method">${icon('book', { size: 20 })}How we estimate votes</a></p>
         <p class="small muted">An estimate, not a promise. It uses careful studies of similar policies in India and abroad, real seat margins, and how many voters each idea reaches. Elections turn on many things: prices, jobs, candidates and alliances matter too. We count voters by need, age, gender, work and place, never by caste or religion.</p>
@@ -1541,7 +1561,7 @@ function viewLeaders(params) {
         ${head('wallet', 'Paying for it', 'Much of the money already exists', 'money', 'Most ideas here can be paid for, at least in part, from funds that are already set aside for the same purpose. Each pot has rules, so check them before you plan.')}
         ${yearly.length ? `<div class="chart"><h3>Money that flows every year</h3><p class="sub">Yearly budgets or spending for all of India, in ₹ crore. A big pot is not always easy to use: each has rules (see the cards below).${stateBudget ? ` Not shown, because it dwarfs the rest: the states’ own budgets, ${esc(fmtCrore(stateBudget.size_cr))} in ${esc(stateBudget.year || '')}, much of it already committed (<a href="#/leaders?s=route-state-budget">see its card</a>).` : ''}</p>${poolBars(yearly)}</div>` : ''}
         ${stock.length ? `<div class="chart" style="margin-top:16px"><h3>Money already set aside but not yet spent</h3><p class="sub">Balances at the date shown, all of India. Best for one-time costs like buildings and equipment, not salaries.</p>${poolBars(stock)}</div>` : ''}
-        ${routes.length ? `<div class="route-cards">${routes.map((r) => {
+        ${routes.length ? fold([...routes].sort((a, b) => usedBy(b.id) - usedBy(a.id)), 6, 'route-cards', 'Show every source of money', (r) => {
           const n = usedBy(r.id);
           return `<article class="route-card" id="route-${esc(r.id)}">
             <h3>${esc(r.name)}</h3>
@@ -1553,7 +1573,7 @@ function viewLeaders(params) {
               ${r.size_text ? `<p>${esc(r.size_text)}</p>` : ''}${r.example ? `<p><strong>Example:</strong> ${esc(r.example)}</p>` : ''}</details>` : ''}
             <p class="small">${n ? `<a href="#/ideas?route=${esc(r.id)}">${plural(n, 'idea here can', 'ideas here can')} use this</a> · ` : ''}${leaderSource(r.sources)}</p>
           </article>`;
-        }).join('')}</div>` : '<p class="muted">The catalogue of funding sources is being compiled.</p>'}
+        }) : '<p class="muted">The catalogue of funding sources is being compiled.</p>'}
         ${(Ld.central_schemes || []).length ? `<details class="more" style="margin-top:22px">
           <summary>${icon('down', { size: 20 })}Central schemes a state can use (${Ld.central_schemes.length})</summary>
           <div class="table-wrap" style="margin-top:12px"><table class="stack">
@@ -1572,23 +1592,23 @@ function viewLeaders(params) {
         ${head('check', 'Spending without strain', 'Rules that keep a good idea affordable', 'rules', 'States have little room in their budgets. These rules come from what has worked, and from the warnings of the RBI and Finance Commissions.')}
         ${(Ld.principles || []).length ? `<ol class="principles">${Ld.principles.map((x) => `<li><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p>${x.example ? `<p class="small"><strong>Example:</strong> ${esc(x.example)}</p>` : ''}${x.source ? `<p class="small">${leaderSource(x.source)}</p>` : ''}</li>`).join('')}</ol>` : ''}
         ${(Ld.fiscal_context || []).length ? `<h3 class="sub-h" style="margin-top:28px">The money situation in the states</h3>
-          <div class="facts">${Ld.fiscal_context.map((x) => `<div class="fact">${factValue(x.value)}<span>${esc(x.label)}</span>${x.detail ? `<p>${esc(x.detail)}</p>` : ''}<p class="small">${leaderSource(x.source)}</p></div>`).join('')}</div>` : ''}
+          ${fold(Ld.fiscal_context, 4, 'facts', 'Show more facts', (x) => `<div class="fact">${factValue(x.value)}<span>${esc(x.label)}</span>${x.detail ? `<p>${esc(x.detail)}</p>` : ''}<p class="small">${leaderSource(x.source)}</p></div>`)}` : ''}
       </div>
     </section>` : ''}
 
     <section class="band tint">
       <div class="wrap">
         ${head('vote', 'What voters reward', 'Good policy and votes: what the evidence says', 'votes', 'Leaders need a reason to act. Here is what studies and post-poll surveys show, including when large schemes did not save a government. No policy guarantees votes.')}
-        ${lessonsV.length ? `<div class="vote-lessons">${lessonsV.map((x) => `
+        ${lessonsV.length ? fold(lessonsV, 4, 'vote-lessons', 'Show every lesson', (x) => `
           <article class="vote-lesson">
             <div class="vl-top"><span class="ev-badge" data-s="${esc(x.strength)}" data-tip="${esc(VOTE_EV[x.strength]?.long || '')}" tabindex="0">${esc(VOTE_EV[x.strength]?.label || x.strength)}</span></div>
             <h3>${esc(x.title)}</h3>
             <p>${esc(x.text)}</p>
             ${(x.examples || []).length ? `<ul class="vl-cases">${x.examples.map((e) => `<li>${esc(e)}</li>`).join('')}</ul>` : ''}
             <p class="small">${leaderSource(x.sources)}</p>
-          </article>`).join('')}</div>` : '<p class="muted">The evidence review is being compiled.</p>'}
+          </article>`) : '<p class="muted">The evidence review is being compiled.</p>'}
         ${groups.length ? `<h3 class="sub-h" style="margin-top:28px">Large groups of voters these ideas reach</h3>
-          <div class="facts">${groups.map(([id, g]) => `<div class="fact"><b>${esc(fmtCount(g.size))}</b><span>${esc(cap(g.label) || GROUPS[id] || id)}${g.year ? ` (${esc(g.year)})` : ''}</span><p>${esc(cap(g.size_text))}</p><p class="small">${leaderSource(g.source)}</p></div>`).join('')}</div>` : ''}
+          ${fold(groups, 4, 'facts', 'Show every group', ([id, g]) => `<div class="fact"><b>${esc(fmtCount(g.size))}</b><span>${esc(cap(g.label) || GROUPS[id] || id)}${g.year ? ` (${esc(g.year)})` : ''}</span><p>${esc(cap(g.size_text))}</p><p class="small">${leaderSource(g.source)}</p></div>`)}` : ''}
       </div>
     </section>
 
@@ -1673,7 +1693,9 @@ function methodVotes() {
     ${V.credit ? `<p>Credit to the government: ${['state', 'shared', 'unclear'].filter((k) => V.credit[k]).map((k) => `<strong>${esc({ state: 'state-branded', shared: 'shared with a central scheme', unclear: 'back-office' }[k])}</strong> ${esc(String(V.credit[k].value))}`).join(', ')}.
       ${V.credit.state?.basis ? esc(firstSentence(V.credit.state.basis)) : ''}</p>` : ''}
     ${S ? `<p>Seat data: ${esc(fmtCount(S.seats))} seats in ${esc(String(S.elections))} recent state elections. A typical seat had about ${esc(fmtVotes(S.votesPerSeat))} votes cast.
-      ${[1, 2, 5].map((x) => `${Math.round(S.margins.filter((m) => m < x).length / S.seats * 100)}% were won by less than ${x}% of the vote`).join(', ')}.</p>` : ''}
+      ${[1, 2, 5].map((x) => `${Math.round(shareUnder(S, x))}% were won by less than ${x}% of the vote`).join(', ')}.
+      ${(() => { const r = Object.values(D.votes.elections || {}).filter((e) => e.ruling_returned != null); return r.length ? `In these elections, ${r.filter((e) => e.ruling_returned).length} of ${r.length} governments were re-elected.` : ''; })()}
+      Source: the Election Commission of India’s statistical reports.</p>` : ''}
     <p>Labels: ${lvl.map(([k, v]) => `<strong>${esc(v.label)}</strong> means a central estimate of at least ${esc(fmtPts(v.min).replace('+', ''))} points`).join('; ')}; below that, <strong>${esc(VOTE_LEVELS.none.label)}</strong>.</p>
     <details class="more"><summary>${icon('down', { size: 20 })}The studies behind these numbers (${types.reduce((n, [, t]) => n + (t.studies || []).length, 0)})</summary>
       ${types.filter(([, t]) => (t.studies || []).length).map(([k, t]) => `<h3>${esc(VOTE_TYPES[k] || k)}</h3><ul class="study-list">${t.studies.map((st) => `<li>
@@ -1981,7 +2003,7 @@ async function main() {
   // A printed brief should show the full vote evidence, not a folded list.
   let opened = [];
   window.addEventListener('beforeprint', () => {
-    opened = [...document.querySelectorAll('main details.more-ev:not([open])')];
+    opened = [...document.querySelectorAll('main details.more-ev:not([open]), main details.fold:not([open])')];
     opened.forEach((d) => { d.open = true; });
   });
   window.addEventListener('afterprint', () => { opened.forEach((d) => { d.open = false; }); opened = []; });

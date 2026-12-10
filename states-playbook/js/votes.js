@@ -8,7 +8,8 @@
 //         get (½), or a small improvement (⅕). The studies behind c mostly measure big, new benefits.
 //   minus the same sum for groups that lose something.
 //   extra votes in a typical seat = swing × votes cast per seat
-//   seats won by fewer votes than that = seats whose winning margin (as % of votes cast) is below the swing
+//   seats won by fewer votes than that = seats whose winning margin, in votes, is below the swing × that
+//   election's votes cast per seat
 //
 // It is an estimate, not a promise: elections turn on many things. Every input is in data/votes.json and
 // on each idea, with its source, so anyone can check or change it.
@@ -38,26 +39,33 @@ export const VOTE_TYPES = {
 
 // Levels, by the central swing in points of the vote (see the Method page for why these cut-offs).
 export const VOTE_LEVELS = {
-  high: { n: 3, min: 1, label: 'Strong vote gain', short: 'Strong' },
-  medium: { n: 2, min: 0.3, label: 'Some vote gain', short: 'Some' },
-  low: { n: 1, min: 0.02, label: 'Small vote gain', short: 'Small' },
+  high: { n: 3, min: 0.75, label: 'Strong vote gain', short: 'Strong' },
+  medium: { n: 2, min: 0.25, label: 'Some vote gain', short: 'Some' },
+  low: { n: 1, min: 0.05, label: 'Small vote gain', short: 'Small' },
   none: { n: 0, min: -Infinity, label: 'Little vote gain', short: 'Little' },
 };
 
 const sum = (a) => a.reduce((s, x) => s + x, 0);
 
-/** Margins (as % of votes cast) and mean votes per seat for a state code, or pooled across all elections. */
+/** Seats for a state code (its latest election), or pooled across all elections: each with its margin in votes. */
 export function seatData(V, code) {
   const els = V?.elections || {};
-  if (code && els[code]?.margins_pct?.length) {
+  const list = (e) => (e.margins_votes || []).map((mv, i) => ({ mv, vps: e.mean_votes_per_seat, name: e.seat_names?.[i] || '', pct: e.margins_pct?.[i] }));
+  if (code && els[code]?.margins_votes?.length) {
     const e = els[code];
-    return { code, label: `${e.state} ${e.year}`, state: e.state, year: e.year, margins: e.margins_pct, votesPerSeat: e.mean_votes_per_seat, seats: e.margins_pct.length };
+    const seats = list(e);
+    return { code, label: `${e.state} ${e.year}`, state: e.state, year: e.year, list: seats, votesPerSeat: e.mean_votes_per_seat, seats: seats.length, elections: 1 };
   }
-  const all = Object.values(els).filter((e) => e.margins_pct?.length);
+  const all = Object.values(els).filter((e) => e.margins_votes?.length);
   if (!all.length) return null;
-  const margins = all.flatMap((e) => e.margins_pct);
-  const votes = sum(all.map((e) => (e.mean_votes_per_seat || 0) * e.margins_pct.length)) / margins.length;
-  return { code: '', label: `${all.length} recent state elections`, margins, votesPerSeat: votes, seats: margins.length, elections: all.length };
+  const seats = all.flatMap(list);
+  const votes = sum(seats.map((x) => x.vps)) / seats.length;
+  return { code: '', label: `${all.length} recent state elections`, list: seats, votesPerSeat: votes, seats: seats.length, elections: all.length };
+}
+
+/** Share of seats won by less than x% of the votes cast, as a percentage. */
+export function shareUnder(S, x) {
+  return S ? (S.list.filter((s) => s.mv < (x / 100) * s.vps).length / S.seats) * 100 : null;
 }
 
 /** The estimate for one idea, or null when its reach or type is unknown. */
@@ -90,7 +98,7 @@ export function voteLevel(est) {
 export function seatsInReach(swing, S) {
   if (!S || !Number.isFinite(swing)) return null;
   const extra = (swing / 100) * S.votesPerSeat;
-  const n = swing > 0 ? S.margins.filter((m) => m < swing).length : 0;
+  const n = swing > 0 ? S.list.filter((s) => s.mv < (swing / 100) * s.vps).length : 0;
   return { extra, n, of: S.seats, per100: (n / S.seats) * 100 };
 }
 
@@ -114,17 +122,23 @@ export const fmtVotes = (x) => {
   return `${x < 0 ? '−' : ''}${new Intl.NumberFormat('en-IN').format(r)}`;
 };
 
-/** One small square per seat (or per 1% of seats when there are many), lit where the margin is below the swing. */
+/** One small square per seat (or per 1% of seats when there are many), gold where the margin is below the gain. */
 export function seatSquares(S, swing, { title = '' } = {}) {
   if (!S) return '';
-  const sorted = [...S.margins].sort((a, b) => a - b);
+  const sorted = [...S.list].sort((a, b) => a.mv / a.vps - b.mv / b.vps);
   const many = sorted.length > 420;
-  const cells = many
-    ? Array.from({ length: 100 }, (_, i) => sorted[Math.floor(((i + 0.5) / 100) * sorted.length)])
-    : sorted;
-  const lit = cells.filter((m) => swing > 0 && m < swing).length;
+  const cells = many ? Array.from({ length: 100 }, (_, i) => sorted[Math.floor(((i + 0.5) / 100) * sorted.length)]) : sorted;
+  const tipped = (s) => swing > 0 && s.mv < (swing / 100) * s.vps;
+  const lit = cells.filter(tipped).length;
   const label = `${title} ${lit} of ${cells.length} ${many ? 'in every 100 seats' : 'seats'} were won by fewer votes than this.`;
-  return `<div class="seat-squares${many ? ' per100' : ''}" role="img" aria-label="${esc(label.trim())}">${cells.map((m) => `<i class="${swing > 0 && m < swing ? 'on' : ''}" title="Won by ${esc(m.toFixed(1))}% of the vote"></i>`).join('')}</div>`;
+  const fmt = new Intl.NumberFormat('en-IN');
+  return `<div class="seat-squares${many ? ' per100' : ''}" role="img" aria-label="${esc(label.trim())}">${cells.map((s) => `<i class="${tipped(s) ? 'on' : ''}" title="${esc(`${s.name ? `${s.name}: ` : ''}won by ${fmt.format(s.mv)} votes`)}"></i>`).join('')}</div>`;
+}
+
+/** Names of the closest seats the gain would have covered, for a state. */
+export function tippedSeats(S, swing, max = 12) {
+  if (!S?.code || !(swing > 0)) return [];
+  return S.list.filter((s) => s.name && s.mv < (swing / 100) * s.vps).sort((a, b) => a.mv - b.mv).slice(0, max);
 }
 
 export const votersText = (n) => `${fmtCount(n)} voters`;

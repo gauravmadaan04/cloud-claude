@@ -408,6 +408,22 @@
      }
     ],
     "watch_out": "If the state buys bicycles itself, quality complaints follow: West Bengal's new chief minister called the earlier cycles 'substandard'. Paying money against receipts, as Bihar did, avoids a big purchase contract and the blame that comes with it."
+   },
+   "votes": {
+    "type": "private-goods",
+    "felt_as": "personal",
+    "beneficiary_households": 42000000,
+    "beneficiary_voters": 126000000,
+    "basis": "About 93 lakh girls start Class 9 each year (entry, derived from UDISE+ 2025-26), so 4.65 crore girls in a five-year term; allowing for sisters, about 4.2 crore households × 3.0 voters ≈ 12.6 crore voters. Smaller in practice: states that already give bicycles (West Bengal, Tamil Nadu) add little new reach, and not every girl collects the money.",
+    "credit": "state",
+    "credit_note": "Chief Minister-branded cycle money, handed out at school ceremonies; families see it as the state's gift",
+    "losers": [],
+    "sources": [
+     "s6",
+     "s2"
+    ],
+    "intensity": "new",
+    "intensity_note": "A bicycle in the family is something new and visible."
    }
   },
   {
@@ -688,6 +704,26 @@
     "visibility": "low",
     "evidence": [],
     "watch_out": "Industry may resist and monitor data can be faked, so test monitors for months first and penalise non-compliant plants from the first period, as Gujarat did. The air will not clear overnight: in Surat industry is about a third of fine dust, so pair it with other measures."
+   },
+   "votes": {
+    "type": "rules-reforms",
+    "felt_as": "shared",
+    "beneficiary_households": null,
+    "beneficiary_voters": null,
+    "basis": "No countable direct beneficiaries: it is a permit market for about 3,758 large polluting plants (PIB), and the gain is cleaner air whose national size the entry could not estimate (industry is about a third of Surat's fine dust). People near industrial clusters benefit, but no household count or measured national exposure change exists.",
+    "credit": "unclear",
+    "credit_note": "Regulator-run market people never see; cleaner air is slow and not branded",
+    "losers": [
+     {
+      "who": "Owners of large coal-burning factories",
+      "voters": null,
+      "why": "About 3,758 plants pay for monitors (~$5,000 a year), deposits and permits; few voters but organised and well-funded"
+     }
+    ],
+    "sources": [
+     "s1",
+     "s6"
+    ]
    }
   },
   {
@@ -950,6 +986,31 @@
     "visibility": "low",
     "evidence": [],
     "watch_out": "Auditors who sold lenient reports and plants that bought them will push back, and the 2025 national rules still allow owner-chosen audits, which could reopen the conflict. Accurate reports change nothing unless the board acts on them."
+   },
+   "votes": {
+    "type": "rules-reforms",
+    "felt_as": "shared",
+    "beneficiary_households": null,
+    "beneficiary_voters": null,
+    "basis": "Not counted: an audit system has no direct household beneficiaries. People living near red-category plants may get cleaner water and air, but no national count of audited plants or of people near them exists (entry), and the pollution gain cannot be mapped to households.",
+    "credit": "unclear",
+    "credit_note": "A back-office change at the pollution board; residents never see who picks the auditor",
+    "losers": [
+     {
+      "who": "Owners of polluting red-category plants",
+      "voters": null,
+      "why": "Honest audits expose excess pollution and bring penalties or clean-up costs"
+     },
+     {
+      "who": "Auditors who sold lenient reports",
+      "voters": null,
+      "why": "Lose clients who paid for 'within the limit' reports"
+     }
+    ],
+    "sources": [
+     "s1",
+     "s4"
+    ]
    }
   },
   {
@@ -1207,6 +1268,28 @@
     "visibility": "medium",
     "evidence": [],
     "watch_out": "Commission agents and local traders who gain from closed auctions will resist; Karnataka needed legal backing for single licences. Gains are small and were zero for cotton, tur and green gram, so do not promise big price rises."
+   },
+   "votes": {
+    "type": "rules-reforms",
+    "felt_as": "household",
+    "beneficiary_households": 18000000,
+    "beneficiary_voters": 54000000,
+    "basis": "The entry's 1.8 crore farmers registered on e-NAM (March 2026), taken as one per household, × 3.0 voters ≈ 5.4 crore voters. An upper bound: registration is not trading (e-NAM handles about ₹48,400 crore a year), some homes have two registered members, and price gains showed up only for paddy, groundnut and maize, not cotton, tur or green gram.",
+    "credit": "unclear",
+    "credit_note": "Better bids arrive by SMS; few farmers will trace them to a state licence reform, and e-NAM is a central brand",
+    "losers": [
+     {
+      "who": "Commission agents and local traders who gain from closed, shouted auctions",
+      "voters": null,
+      "why": "Open online bids from traders across the state cut their margins; they resisted in Karnataka"
+     }
+    ],
+    "sources": [
+     "s5",
+     "s2"
+    ],
+    "intensity": "better",
+    "intensity_note": "Farmers already sell their crop; the gain is a better price."
    }
   },
   {
@@ -1501,6 +1584,23 @@
      }
     ],
     "watch_out": "In Odisha better-off families gained most, and only 54% of surveyed mothers got any money; the poorest need outreach and simple paperwork. Late or short payments quickly turn the promise into a grievance."
+   },
+   "votes": {
+    "type": "cash-transfer",
+    "felt_as": "personal",
+    "beneficiary_households": 90000000,
+    "beneficiary_voters": 270000000,
+    "basis": "2.3 crore first and second births a year (entry, SRS 2021) × 5 years = 11.5 crore births; less about 1 in 6 that are a second birth to a mother already counted in the same term (≈9.4 crore mothers) and about 5% for two mothers in one household ≈ 9 crore households × 3.0 voters ≈ 27 crore. Smaller in practice: only 54% of eligible Odisha mothers got any money (2014 survey), births are falling, and PMMVY already pays most first births, so the truly new money reaches mainly second-born boys (about 33 lakh a year, ≈1.65 crore in a term).",
+    "credit": "shared",
+    "credit_note": "PMMVY already pays most first births with central money; a state top-up shares credit",
+    "losers": [],
+    "sources": [
+     "s7",
+     "s5",
+     "s3"
+    ],
+    "intensity": "better",
+    "intensity_note": "A top-up on the central maternity payment mothers already get."
    }
   },
   {
@@ -1793,6 +1893,28 @@
      }
     ],
     "watch_out": "Patrols can slide into moral policing of couples or bullying of young men, which brings backlash; set clear rules and a complaint line. Undercover-only teams did not cut harassment, so keep teams in uniform and visible."
+   },
+   "votes": {
+    "type": "safety",
+    "felt_as": "shared",
+    "beneficiary_households": 18000000,
+    "beneficiary_voters": 54000000,
+    "basis": "The 53 cities of 10 lakh+ had 16.07 crore people (Census 2011, entry) ÷ 4.4 per household ≈ 3.65 crore households; we assume about half have a woman or girl who regularly passes patrolled hotspots (bus stops, colleges, markets) ≈ 1.8 crore households × 3.0 = 5.4 crore voters.",
+    "credit": "state",
+    "credit_note": "Uniformed city police teams under a state police brand; Nirbhaya Fund money is not visible",
+    "losers": [
+     {
+      "who": "Young men stopped or warned at hotspots",
+      "voters": null,
+      "why": "Patrols can slide into moral policing of couples and young men (entry's watch-out)"
+     }
+    ],
+    "sources": [
+     "s1",
+     "s4"
+    ],
+    "intensity": "better",
+    "intensity_note": "Women already use these streets; they become safer, which is felt but not handed over."
    }
   },
   {
@@ -2085,6 +2207,29 @@
     "visibility": "medium",
     "evidence": [],
     "watch_out": "Teachers and their unions may see tests and regrouping as extra work or blame, so present it as support and keep results from shaming schools or children. It fails quietly if the hour is not protected, as in Bihar and Uttarakhand."
+   },
+   "votes": {
+    "type": "schooling",
+    "felt_as": "personal",
+    "beneficiary_households": 50000000,
+    "beneficiary_voters": 150000000,
+    "basis": "About 3.2 crore government-school children are in Classes 3–5 at any time (entry); over five years the three classes in school plus four new Class 3 intakes make about 7 cohorts × 1.07 crore ≈ 7.5 crore children, ÷ 1.5 for brothers and sisters (our assumption) ≈ 5 crore households × 3.0 ≈ 15 crore voters. Counts every child in the regrouped hour, though about half can already read a Class 2 text by Class 5; reach is nil where the hour is not protected (Bihar, Uttarakhand).",
+    "credit": "unclear",
+    "credit_note": "A teaching method inside state schools; parents see a child reading, not a branded scheme",
+    "losers": [
+     {
+      "who": "Primary school teachers",
+      "voters": null,
+      "why": "Extra testing, regrouping and sometimes an extra school hour; unions may read it as blame"
+     }
+    ],
+    "sources": [
+     "s7",
+     "s8",
+     "s1"
+    ],
+    "intensity": "better",
+    "intensity_note": "Children already attend school; they are taught at their level."
    }
   },
   {
@@ -2344,6 +2489,26 @@
      }
     ],
     "watch_out": "Officials may resent being ranked; use the first reports to help, not punish, until several rounds agree. The effect fades if officials learn that nothing follows from the reports."
+   },
+   "votes": {
+    "type": "service-delivery",
+    "felt_as": "personal",
+    "beneficiary_households": null,
+    "beneficiary_voters": null,
+    "basis": "An audit system: the 9 crore PM-KISAN families it would watch are checked, not paid more. Telangana's effect (1.3 more farmers paid per 100, 2.4 more on time) applied to 9 crore would be about 12 lakh households, but PM-KISAN already pays by bank transfer, so the entry declines to carry that effect over; no defensible count.",
+    "credit": "unclear",
+    "credit_note": "Back-office calls; farmers notice only that money came on time",
+    "losers": [
+     {
+      "who": "Frontline officials who delayed payments or took bribes",
+      "voters": null,
+      "why": "They are ranked and reported to their bosses; a few thousand officials nationally, not a voter bloc"
+     }
+    ],
+    "sources": [
+     "s1",
+     "s3"
+    ]
    }
   },
   {
@@ -2613,6 +2778,22 @@
     "visibility": "medium",
     "evidence": [],
     "watch_out": "New half-time workers may later press for regular jobs and higher pay, raising the long-term bill, so set the terms clearly from day one. The results came from Tamil Nadu's stronger anganwadis, so promise a measured pilot, not a miracle."
+   },
+   "votes": {
+    "type": "schooling",
+    "felt_as": "personal",
+    "beneficiary_households": 22000000,
+    "beneficiary_voters": 66000000,
+    "basis": "Anganwadis serve about 3.6 crore children aged 3–6, about 1.2 crore per yearly cohort (study, entry); 7 cohorts pass through in five years, and about a third attend regularly (entry) = 2.8 crore children ÷ 1.3 children per household ≈ 2.15 crore households, plus some of the 13.5 lakh new workers' households ≈ 2.2 crore × 3.0 = 6.6 crore voters.",
+    "credit": "shared",
+    "credit_note": "Anganwadis run under central Poshan 2.0/ICDS with state staff; a new state-paid worker may read as ICDS",
+    "losers": [],
+    "sources": [
+     "s1",
+     "s2"
+    ],
+    "intensity": "better",
+    "intensity_note": "Children already attend anganwadis; they get a preschool teacher."
    }
   },
   {
@@ -2887,6 +3068,31 @@
     "visibility": "medium",
     "evidence": [],
     "watch_out": "Forest officials may resist losing control; Uttarakhand's own rule changes slowly hollowed the councils out. Keep elections regular and powers in law, and watch for capture by village elites."
+   },
+   "votes": {
+    "type": "rules-reforms",
+    "felt_as": "shared",
+    "beneficiary_households": null,
+    "beneficiary_voters": null,
+    "basis": "Not counted: the entry has no figure for the forest land or villages that would get councils, so there is no scale to apply. The benefit (fodder, fuelwood and a better-kept village forest) is shared by forest-edge villages; Uttarakhand alone has 11,000–12,000 councils, about half inactive.",
+    "credit": "unclear",
+    "credit_note": "Villagers credit their own elected forest council; the state's hand-over is mostly invisible",
+    "losers": [
+     {
+      "who": "Forest department staff",
+      "voters": null,
+      "why": "Lose control over forest patches handed to village councils"
+     },
+     {
+      "who": "Villagers who graze or cut freely today, including migrant herders",
+      "voters": null,
+      "why": "Council rules limit grazing, lopping and fuelwood collection"
+     }
+    ],
+    "sources": [
+     "s1",
+     "s3"
+    ]
    }
   },
   {
@@ -3280,6 +3486,27 @@
     "visibility": "medium",
     "evidence": [],
     "watch_out": "Success is hard to see: few people notice a death that did not happen and heat deaths are poorly recorded, so publish a summer dashboard of alerts, cases and deaths, and do not claim big 'lives saved' numbers. Changing work hours can upset employers, and alerts set too low cause alert fatigue."
+   },
+   "votes": {
+    "type": "disaster-relief",
+    "felt_as": "shared",
+    "beneficiary_households": null,
+    "beneficiary_voters": null,
+    "basis": "No countable direct beneficiaries: alerts reach the whole urban population (about 52 crore people, roughly 12 crore households at 4.4 a home), but a warning is not felt as a benefit, and the services people do use (water points, cool roofs, heatstroke beds) have no national usage counts. The 52 crore figure is a ceiling on exposure, not reach.",
+    "credit": "unclear",
+    "credit_note": "City alerts and water points are low-key; few people notice a death that did not happen",
+    "losers": [
+     {
+      "who": "Employers of outdoor workers",
+      "voters": null,
+      "why": "Shifted work hours on red-alert days cost output; alerts set too low cause fatigue"
+     }
+    ],
+    "sources": [
+     "s7",
+     "s1",
+     "s3"
+    ]
    }
   },
   {
@@ -3585,6 +3812,14 @@
      "year": 2022,
      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jul/doc202272273001.pdf",
      "type": "government"
+    },
+    {
+     "id": "s8",
+     "title": "India's total crimes against women reach 4.45 lakh; Bengal 34,500 in 2023: NCRB",
+     "publisher": "Siasat (PTI)",
+     "year": 2025,
+     "url": "https://www.siasat.com/indias-total-crimes-against-women-reach-4-45-lakh-bengal-34500-in-2023-ncrb-3278198",
+     "type": "news"
     }
    ],
    "benefits": {
@@ -3660,6 +3895,29 @@
     "visibility": "medium",
     "evidence": [],
     "watch_out": "Recorded crimes against women will go up as more women report, and opponents may call it a crime wave; say clearly that more reporting is the goal. Stations that push 'compromise' instead of registering cases lose women's trust quickly."
+   },
+   "votes": {
+    "type": "safety",
+    "felt_as": "personal",
+    "beneficiary_households": 1000000,
+    "beneficiary_voters": 3000000,
+    "basis": "4.48 lakh crimes against women were registered in 2023 (NCRB). The ~3,000 new stations (entry) are 80% of the ~3,750 needed at Tamil Nadu's density, so about 80% of cases × 1.2 (20% more reporting) ≈ 4.3 lakh a year; if half are filed at the women's station, that is ~10.7 lakh complainants in five years ≈ 10 lakh households × 3.0 = 30 lakh voters.",
+    "credit": "state",
+    "credit_note": "Police are a state subject; the stations are state-run and staffed by state police",
+    "losers": [
+     {
+      "who": "Husbands and in-laws named in more registered complaints",
+      "voters": null,
+      "why": "More dowry and domestic-violence cases get registered against them; some groups allege misuse of these laws"
+     }
+    ],
+    "sources": [
+     "s5",
+     "s1",
+     "s8"
+    ],
+    "intensity": "new",
+    "intensity_note": "A station run by women where women can file complaints."
    }
   },
   {
@@ -3982,6 +4240,28 @@
     "visibility": "medium",
     "evidence": [],
     "watch_out": "Pressure to spread the money thinly (smaller assets, no coaching) would cut the effect. Families just above the line may resent being left out, so explain the community selection openly."
+   },
+   "votes": {
+    "type": "jobs-income",
+    "felt_as": "household",
+    "beneficiary_households": 1600000,
+    "beneficiary_voters": 4800000,
+    "basis": "The entry's 16 lakh most deprived rural households (SECC 2011 'automatically included', 0.9% of 17 crore), all enrolled within five years, × 3.0 voters ≈ 48 lakh voters. Could be fewer: many are small women-headed homes with fewer adults, and enrolment may lag where women's self-help groups are weak.",
+    "credit": "state",
+    "credit_note": "Run by the state livelihood mission and women's groups (JEEViKA in Bihar); central DAY-NRLM money is little seen",
+    "losers": [
+     {
+      "who": "Poor families just above the selection line",
+      "voters": null,
+      "why": "See neighbours get livestock or a shop plus cash while they get nothing; community selection must be open"
+     }
+    ],
+    "sources": [
+     "s6",
+     "s1"
+    ],
+    "intensity": "new",
+    "intensity_note": "An asset, a monthly allowance and a coach for families who had none."
    }
   },
   {
@@ -4376,6 +4656,29 @@
      }
     ],
     "watch_out": "Private ration dealers and transporters lose income and may go to court; give notice and put the change in a statutory control order. Never cut rations to show savings, as Jharkhand's 2017 experience shows."
+   },
+   "votes": {
+    "type": "service-delivery",
+    "felt_as": "household",
+    "beneficiary_households": 185000000,
+    "beneficiary_voters": 555000000,
+    "basis": "81.35 crore NFSA ration beneficiaries (PIB) ÷ 4.4 people a household ≈ 18.5 crore households × 3.0 ≈ 55.5 crore voters, all of whom would draw rations from reformed shops. This is the households served, not those who get more grain: the extra grain is the 7.3% now lost (about 0.4 kg a person a month if spread evenly), states that already reformed (Chhattisgarh, Odisha) gain little, and if national leakage is already near 9% (Tata-Cornell) the gain is close to zero.",
+    "credit": "state",
+    "credit_note": "Ration shops and SMS alerts are state-run, but the free grain itself is branded PMGKAY by the Centre",
+    "losers": [
+     {
+      "who": "Private ration-shop dealers and grain transporters",
+      "voters": null,
+      "why": "They lose shop licences to panchayats and self-help groups, and lose income from diverted grain; may go to court"
+     }
+    ],
+    "sources": [
+     "s10",
+     "s5",
+     "s1"
+    ],
+    "intensity": "small",
+    "intensity_note": "Families already get rations; less is stolen, so a little more reaches them."
    }
   },
   {
@@ -4668,6 +4971,26 @@
      }
     ],
     "watch_out": "State departments and legislators lose control over projects and may push back; lock the share into a Finance Commission formula so it survives changes of government. Handing duties without money or staff backfires."
+   },
+   "votes": {
+    "type": "local-works",
+    "felt_as": "shared",
+    "beneficiary_households": null,
+    "beneficiary_voters": null,
+    "basis": "Not counted: devolution moves existing plan money (Kerala: about 28% of its plan) to panchayats rather than adding works, so there is no new group of households that gets something; it changes who decides. Every household lives under a local government, but that is not a direct benefit.",
+    "credit": "unclear",
+    "credit_note": "Works carry the panchayat's name; voters credit ward members, not the state government",
+    "losers": [
+     {
+      "who": "Legislators and state department officials",
+      "voters": null,
+      "why": "Lose control over which local projects get money"
+     }
+    ],
+    "sources": [
+     "s3",
+     "s4"
+    ]
    }
   },
   {
@@ -4966,6 +5289,22 @@
     "visibility": "medium",
     "evidence": [],
     "watch_out": "Cases rose again in Odisha in 2023-24 and bed nets ran short, so do not declare victory early. Global Fund money for nets is ending, so the state must budget for nets itself."
+   },
+   "votes": {
+    "type": "health-care",
+    "felt_as": "household",
+    "beneficiary_households": 840000,
+    "beneficiary_voters": 2520000,
+    "basis": "The entry's rough 37 lakh people in remote high-malaria villages ÷ 4.4 people per household (NFHS-5) ≈ 8.4 lakh households × 3.0 ≈ 25 lakh voters; the same villages are tested every year, so five years adds few new homes. Not everyone attends the camps, and the 37 lakh is itself scaled from Odisha's share of India's cases.",
+    "credit": "shared",
+    "credit_note": "State health teams run the camps, but nets, tests and money come through the central NHM malaria programme",
+    "losers": [],
+    "sources": [
+     "s5",
+     "s4"
+    ],
+    "intensity": "new",
+    "intensity_note": "Testing and treatment camps come to villages that had none."
    }
   },
   {
@@ -5371,6 +5710,27 @@
      }
     ],
     "watch_out": "Men who hold seats lose some to rotation, and many may put up wives as proxies ('sarpanch pati'); MoPR's 2025 committee suggests penalties for proxies and public oath-taking. Voters often rate women leaders lower at first even when they do as well."
+   },
+   "votes": {
+    "type": "representation",
+    "felt_as": "personal",
+    "beneficiary_households": 110000,
+    "beneficiary_voters": 330000,
+    "basis": "Going from 46.6% to 50% women among over 32 lakh elected panchayat members (MoPR 2025) means about 1.1 lakh more women in office each term; one per household × 3.0 ≈ 3.3 lakh voters. Women voters at large (47.6 crore) may value it, but they are not direct beneficiaries; most of the gain is in Uttar Pradesh and the few places still at one-third.",
+    "credit": "state",
+    "credit_note": "A change in the state's own Panchayati Raj Act, with no central scheme to share credit",
+    "losers": [
+     {
+      "who": "Men who hold or seek panchayat seats",
+      "voters": 110000,
+      "why": "About 1.1 lakh seats move to women each term; some sitting men lose their posts to rotation"
+     }
+    ],
+    "sources": [
+     "s1"
+    ],
+    "intensity": "new",
+    "intensity_note": "Seats in local government for women who did not hold them."
    }
   },
   {
@@ -5664,6 +6024,28 @@
     "visibility": "high",
     "evidence": [],
     "watch_out": "Teachers' groups and experts raised worries in 2021 about low pay, volunteer quality and children tired in the evening. Pay stipends on time and choose volunteers openly online, or it becomes a patronage scheme."
+   },
+   "votes": {
+    "type": "schooling",
+    "felt_as": "personal",
+    "beneficiary_households": 34000000,
+    "beneficiary_voters": 101000000,
+    "basis": "The entry's own plan of 3 crore children a year in normal years (not the post-COVID peak of 5.8 crore): about 3 crore plus four new intakes of about 60 lakh ≈ 5.4 crore children in five years ÷ 1.6 primary-age children per household ≈ 3.4 crore households × 3.0 ≈ 10 crore voters.",
+    "credit": "state",
+    "credit_note": "Run by the state school department under a state brand; Samagra Shiksha money is not visible to parents",
+    "losers": [
+     {
+      "who": "Private tutors and tuition centres",
+      "voters": null,
+      "why": "Free classes near home replace some paid tuition"
+     }
+    ],
+    "sources": [
+     "s1",
+     "s4"
+    ],
+    "intensity": "new",
+    "intensity_note": "Free evening classes near home."
    }
   },
   {
@@ -5850,6 +6232,21 @@
      "year": 2026,
      "url": "https://prsindia.org/files/policy/policy_committee_reports/16th_FC_Report_Summary.pdf",
      "type": "other"
+    },
+    {
+     "id": "s6",
+     "title": "Cities and Towns (Arthapedia)",
+     "publisher": "Indian Economic Service, Ministry of Finance",
+     "url": "https://ies.gov.in/arthapedia/concept/cities-and-towns",
+     "type": "government"
+    },
+    {
+     "id": "s7",
+     "title": "97 pc urban wards across country now covered by door-to-door waste collection: Centre",
+     "publisher": "Devdiscourse",
+     "year": 2026,
+     "url": "https://www.devdiscourse.com/article/science-environment/3916110-97-pc-urban-wards-across-country-now-covered-by-door-to-door-waste-collection-centre",
+     "type": "news"
     }
    ],
    "benefits": {
@@ -5948,6 +6345,34 @@
     "visibility": "high",
     "evidence": [],
     "watch_out": "Households resist the ₹50 fee when pickups are missed, and sorters often work without gloves or masks. If the women's pay depends on a tax top-up that gets cut, they stop and the town slides back, so protect that line in the budget."
+   },
+   "votes": {
+    "type": "local-works",
+    "felt_as": "household",
+    "beneficiary_households": 32700000,
+    "beneficiary_voters": 98100000,
+    "basis": "The entry says the model suits small towns, so we count towns under 1 lakh people, about 30% of city dwellers (Census 2011: 70% live in the 468 Class I cities): 30% × 48 crore city residents (the playbook's figure in the Indore entry) ≈ 14.4 crore people ÷ 4.4 ≈ 3.3 crore households × 3.0 ≈ 9.8 crore voters. Applied to all city waste, as the entry's upper-bound cost is, it would be about 10.9 crore households; most towns already report doorstep pickup (97% of wards), so the felt change is reliable service and cleaner streets, and some homes refuse the ₹50 fee.",
+    "credit": "shared",
+    "credit_note": "Town councils and women's groups deliver it under Swachh Bharat, a central brand; state credit is diluted",
+    "losers": [
+     {
+      "who": "Households asked to pay a new ₹50 monthly fee",
+      "voters": null,
+      "why": "Most served homes pay; anger grows when pickups are missed"
+     },
+     {
+      "who": "Private waste contractors and informal scrap buyers",
+      "voters": null,
+      "why": "Women's groups take over collection and the sale of recyclables"
+     }
+    ],
+    "sources": [
+     "s1",
+     "s6",
+     "s7"
+    ],
+    "intensity": "better",
+    "intensity_note": "Most towns already collect some waste; this makes it regular and clean."
    }
   },
   {
@@ -6288,6 +6713,28 @@
      }
     ],
     "watch_out": "Canteens were shut, renamed or had budgets cut after changes of government in Andhra Pradesh and Rajasthan; a neutral name and a ring-fenced budget help them last. Pay operators on time and inspect quality, or kitchens close and decay."
+   },
+   "votes": {
+    "type": "private-goods",
+    "felt_as": "personal",
+    "beneficiary_households": 3000000,
+    "beneficiary_voters": 9000000,
+    "basis": "About 15 lakh meals a day at Tamil Nadu's density (entry: 6,700 canteens × 224 guests), one per guest; over half eat there daily, so we count about 15 lakh regular users at a time, doubled for turnover over five years (migrants and hospital attendants come and go) ≈ 30 lakh people, nearly all from different households, × 3.0 ≈ 90 lakh voters. Smaller where users are migrants registered to vote elsewhere or homeless people not on rolls; one-off diners (not counted) would add many more who gain little.",
+    "credit": "state",
+    "credit_note": "Canteens carry the ruling party's or CM's chosen name; renamed or cut after changes of government",
+    "losers": [
+     {
+      "who": "Roadside food stalls near canteens",
+      "voters": null,
+      "why": "₹1-8 plates draw away low-price customers"
+     }
+    ],
+    "sources": [
+     "s1",
+     "s6"
+    ],
+    "intensity": "new",
+    "intensity_note": "Meals for a few rupees where there were none."
    }
   },
   {
@@ -6515,6 +6962,14 @@
      "year": 2026,
      "url": "https://dailypioneer.com/india/union-govt-asks-states-to-integrate-water-sanitation-works-to-vb-g-ram-g",
      "type": "news"
+    },
+    {
+     "id": "s5",
+     "title": "23rd instalment of PM-KISAN (PIB backgrounder, 20 June 2026)",
+     "publisher": "Press Information Bureau",
+     "year": 2026,
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026620898101.pdf",
+     "type": "government"
     }
    ],
    "benefits": {
@@ -6592,6 +7047,23 @@
     "visibility": "low",
     "evidence": [],
     "watch_out": "Owners of deep borewells may ignore voluntary limits, and saved water was used to irrigate more land (irrigated area rose 62%; 79% of units stayed over-used). Promise better information, not rising water tables, and pair it with power or recharge measures."
+   },
+   "votes": {
+    "type": "service-delivery",
+    "felt_as": "shared",
+    "beneficiary_households": 6500000,
+    "beneficiary_voters": 19500000,
+    "basis": "931 of India's 6,762 groundwater units (13.8%) are over-exploited or critical (CGWB 2025, entry); 13.8% of 9.44 crore PM-KISAN farmer families ≈ 1.3 crore, and we assume about half irrigate from wells and use the seasonal crop-water budget ≈ 65 lakh households × 3.0 = 1.95 crore voters.",
+    "credit": "unclear",
+    "credit_note": "Run by NGOs and village water committees; the national version (Atal Bhujal) is central",
+    "losers": [],
+    "sources": [
+     "s3",
+     "s1",
+     "s5"
+    ],
+    "intensity": "better",
+    "intensity_note": "Farmers already irrigate; they learn to plan water and save it."
    }
   },
   {
@@ -6873,6 +7345,28 @@
      }
     ],
     "watch_out": "The cost grows every year and is almost impossible to cut later. Re-verification drives that drop names (65.5 lakh to 63.9 lakh in six months in Andhra Pradesh) anger families; give notice and an appeal before any deletion."
+   },
+   "votes": {
+    "type": "cash-transfer",
+    "felt_as": "personal",
+    "beneficiary_households": 21000000,
+    "beneficiary_voters": 63000000,
+    "basis": "The entry's 2.21 crore poor elderly on the central old-age pension list (NSAP) ≈ 2.1 crore households after allowing for couples who both draw a pension, × 3.0 (the pensioner plus about two other voters) ≈ 6.3 crore voters. New pensioners replacing those who die could add up to a fifth over five years; widows and disabled people are not counted.",
+    "credit": "state",
+    "credit_note": "Paid each month by state staff under the CM's name; the central ₹200 share is barely visible",
+    "losers": [
+     {
+      "who": "Pensioners struck off in re-verification drives, and their families",
+      "voters": null,
+      "why": "Andhra Pradesh's list fell from 65.5 to 63.9 lakh in six months; deletions anger families"
+     }
+    ],
+    "sources": [
+     "s3",
+     "s4"
+    ],
+    "intensity": "better",
+    "intensity_note": "A higher pension for people who already get a small one."
    }
   },
   {
@@ -7151,6 +7645,29 @@
     "visibility": "high",
     "evidence": [],
     "watch_out": "The yearly subsidy grows with the fleet and is hard to cut once people rely on the buses, and private bus and auto operators may push back. A fixed budget line and per-km contracts keep the service steady through changes of government (Mo Bus was renamed Ama Bus in 2025)."
+   },
+   "votes": {
+    "type": "local-works",
+    "felt_as": "shared",
+    "beneficiary_households": 14500000,
+    "beneficiary_voters": 43500000,
+    "basis": "1.5 lakh more buses (entry, CSE-CITIES gap) × about 250 rides per bus a day (Bhubaneswar 2022: 1 lakh+ riders on about 390 buses; 2026 is higher at ~395) ÷ 2 rides per regular rider ≈ 1.9 crore regular riders, ÷ about 1.3 riders per rider household ≈ 1.45 crore households × 3.0 ≈ 4.35 crore voters. Smaller if fewer buses arrive in one term (PM e-Bus Sewa funds 10,000 over 10 years) or small towns fill buses less well.",
+    "credit": "state",
+    "credit_note": "State-owned company and brand (Mo Bus, now Ama Bus); PM e-Bus Sewa pays for some e-buses",
+    "losers": [
+     {
+      "who": "Private bus, shared-auto and auto drivers on the same routes",
+      "voters": null,
+      "why": "Subsidised buses take their riders (57% of Mo Bus riders left private vehicles)"
+     }
+    ],
+    "sources": [
+     "s4",
+     "s1",
+     "s2"
+    ],
+    "intensity": "better",
+    "intensity_note": "Many cities have some buses; this makes them frequent and reliable."
    }
   },
   {
@@ -7450,6 +7967,28 @@
      }
     ],
     "watch_out": "Male job-seekers may protest and quota rules can be challenged in court; pair the quota with a large recruitment drive so fewer feel they lose. Without toilets, fair postings and promotions, women leave or get stuck at desks."
+   },
+   "votes": {
+    "type": "representation",
+    "felt_as": "personal",
+    "beneficiary_households": 250000,
+    "beneficiary_voters": 750000,
+    "basis": "About 2.5 lakh more women police if every state matched Bihar's 23.7% share (20.9 lakh police × 23.7% minus 2.46 lakh now, entry), one recruit per household × 3.0 = 7.5 lakh voters; assumes the gap is filled within one term, while Bihar took about four years to gain 18 points.",
+    "credit": "state",
+    "credit_note": "State police recruitment; commentators credit Bihar's quota to the Chief Minister",
+    "losers": [
+     {
+      "who": "Male police job-seekers",
+      "voters": 750000,
+      "why": "The quota fills existing posts, so about 2.5 lakh posts go to women instead of men (≈2.5 lakh households × 3.0); many more aspirants may feel shut out"
+     }
+    ],
+    "sources": [
+     "s7",
+     "s2"
+    ],
+    "intensity": "new",
+    "intensity_note": "Police jobs for women who would not have got them."
    }
   },
   {
@@ -7620,6 +8159,14 @@
      "year": 2024,
      "url": "https://www.oneindia.com/india/delhi-government-restarts-doorstep-delivery-services-011-3870667.html",
      "type": "news"
+    },
+    {
+     "id": "s4",
+     "title": "States and union territories of India by urban population (Census of India 2011 figures)",
+     "publisher": "Wikipedia",
+     "year": 2011,
+     "url": "https://en.wikipedia.org/wiki/List_of_states_and_union_territories_of_India_by_urban_population",
+     "type": "data"
     }
    ],
    "benefits": {
@@ -7694,6 +8241,28 @@
     "visibility": "medium",
     "evidence": [],
     "watch_out": "The service depends on private call-centre and field agencies; Delhi had to replace one, and a lapsed contract can stop it. Waive the ₹50 fee for the poor and protect documents collected at home."
+   },
+   "votes": {
+    "type": "service-delivery",
+    "felt_as": "personal",
+    "beneficiary_households": 12000000,
+    "beneficiary_voters": 36000000,
+    "basis": "Delhi took about 2.16 lakh requests in its first year and held 4.3% of India's town population in 2011 (1.64 of 37.71 crore), so all towns ≈ 2.16 lakh × 23 ≈ 50 lakh requests a year, 2.5 crore in a term; if each user household books about twice (our assumption), ≈ 1.2 crore households × 3.0 ≈ 3.6 crore voters. Rough: rural areas are left out, and the service lapsed in Delhi when contracts ended.",
+    "credit": "state",
+    "credit_note": "A state helpline and a helper at the door; private agencies run it but the brand is the state's",
+    "losers": [
+     {
+      "who": "Touts and private agents who file applications for a fee",
+      "voters": null,
+      "why": "Home visits replace their paid help at government offices"
+     }
+    ],
+    "sources": [
+     "s1",
+     "s4"
+    ],
+    "intensity": "better",
+    "intensity_note": "The same certificates, applied for at home instead of at an office."
    }
   },
   {
@@ -7973,6 +8542,33 @@
     "visibility": "high",
     "evidence": [],
     "watch_out": "Bans on new petrol two-wheelers from 2028 will anger some buyers and dealers, and disputed charger counts (2,452 claimed vs 414 on a central dashboard) erode trust. Incentive bills grow with sales, so cap them and set end dates."
+   },
+   "votes": {
+    "type": "rules-reforms",
+    "felt_as": "personal",
+    "beneficiary_households": 10000000,
+    "beneficiary_voters": 30000000,
+    "basis": "Buyers who would get state purchase incentives and road-tax waivers: today about 22 lakh electric two- and three-wheelers sell a year (6.5% of 2.14 crore two-wheelers + 61% of 13.6 lakh three-wheelers, FADA 2025-26) × 5 years ≈ 1.1 crore, less about 10% for fleets and repeat buyers ≈ 1 crore households × 3.0 ≈ 3 crore voters. 15 states already pay EV incentives (CEEW), so the new gain is smaller; a Delhi-style registration ban would touch all 2.28 crore buyers a year, but as a cost as much as a gift.",
+    "credit": "shared",
+    "credit_note": "Central PM E-DRIVE subsidy sits on the same vehicles; the state adds tax waivers and top-ups",
+    "losers": [
+     {
+      "who": "Buyers who want a petrol two-wheeler once a registration ban starts",
+      "voters": null,
+      "why": "About 2 crore petrol two-wheelers sell a year (93.5% of 2.14 crore); a ban forces dearer EVs on them"
+     },
+     {
+      "who": "Petrol two-wheeler dealers and mechanics",
+      "voters": null,
+      "why": "Sales and repair work shift to EVs"
+     }
+    ],
+    "sources": [
+     "s5",
+     "s2"
+    ],
+    "intensity": "better",
+    "intensity_note": "A discount for people already buying a scooter or auto."
    }
   },
   {
@@ -8188,6 +8784,14 @@
      "year": 2024,
      "url": "https://www.isas.nus.edu.sg/wp-content/uploads/2024/12/ISAS-Brief-1186-ISAS_v2-1.pdf",
      "type": "report"
+    },
+    {
+     "id": "s9",
+     "title": "Rajya Sabha unstarred question on hours of power supply (reply dated 3 February 2025)",
+     "publisher": "Rajya Sabha / Ministry of Power",
+     "year": 2025,
+     "url": "https://rsdebate.nic.in/bitstream/123456789/758173/1/PQ_267_03022025_U153_p494_p495.pdf",
+     "type": "government"
     }
    ],
    "benefits": {
@@ -8286,6 +8890,34 @@
      }
     ],
     "watch_out": "Paying households on high-loss feeders feel punished for others' theft, and cutting hours back is unpopular; explain the rule early and act fast on theft. Slow contracts (flagged by the CAG) delay the payoff."
+   },
+   "votes": {
+    "type": "power-water-supply",
+    "felt_as": "household",
+    "beneficiary_households": 12000000,
+    "beneficiary_voters": 36000000,
+    "basis": "In 2023-24 only Uttar Pradesh, Haryana, J&K and Nagaland averaged under 20 hours of rural supply (Rajya Sabha reply); they have about 3 crore rural households (Census 2011, more today). Haryana moved 5,805 of 7,256 villages to 24 hours in ten years (entry), about 40% per five-year term: 40% × 3 crore ≈ 1.2 crore households × 3.0 = 3.6 crore voters.",
+    "credit": "state",
+    "credit_note": "Supply hours come from the state power company; the central RDSS money behind the cabling is not visible",
+    "losers": [
+     {
+      "who": "Households drawing power illegally",
+      "voters": null,
+      "why": "Insulated cable and meters moved onto poles end hooking and meter tampering"
+     },
+     {
+      "who": "Paying households on feeders that stay high-loss",
+      "voters": null,
+      "why": "Their hours stay low or are cut because of neighbours' theft"
+     }
+    ],
+    "sources": [
+     "s3",
+     "s1",
+     "s9"
+    ],
+    "intensity": "better",
+    "intensity_note": "Villages already have power; this raises it to 24 hours."
    }
   },
   {
@@ -8654,6 +9286,34 @@
      }
     ],
     "watch_out": "People resist fees and fines ('no one wants to pay', Scroll 2019), and neighbours of processing plants complain of smell. The yearly bill of about ₹200 crore passes to every future council, so tie fees to good service and publish ward-wise results."
+   },
+   "votes": {
+    "type": "local-works",
+    "felt_as": "household",
+    "beneficiary_households": 109000000,
+    "beneficiary_voters": 327000000,
+    "basis": "The entry scales to all city waste, so all city households: 48 crore city residents (entry's funding note) ÷ 4.4 ≈ 10.9 crore households × 3.0 ≈ 33 crore voters. An upper bound: 97% of wards already report doorstep pickup, so the new gain is sorted, daily, reliable collection and no street heaps; cities of 1 lakh+ alone (70% of city people) give 7.6 crore households, and small towns overlap the Ambikapur entry.",
+    "credit": "shared",
+    "credit_note": "Credit goes to the mayor and city council; Swachh Bharat and its rankings are central brands",
+    "losers": [
+     {
+      "who": "Households and shops paying new user fees and fines",
+      "voters": null,
+      "why": "'No one wants to pay' (Scroll 2019); fines for mixing waste or littering"
+     },
+     {
+      "who": "Neighbours of compost and bio-CNG plants",
+      "voters": null,
+      "why": "Complain of smell"
+     }
+    ],
+    "sources": [
+     "s3",
+     "s7",
+     "s1"
+    ],
+    "intensity": "better",
+    "intensity_note": "Most wards already have some pickup; this makes streets visibly cleaner."
    }
   },
   {
@@ -8864,6 +9524,13 @@
      "year": 2026,
      "url": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31",
      "type": "report"
+    },
+    {
+     "id": "s9",
+     "title": "Lok Sabha unstarred question 800 (answer quoting NFHS-5 2019-21: source of health care households generally use)",
+     "publisher": "Lok Sabha / Ministry of Health and Family Welfare",
+     "url": "https://eparlib.sansad.in/bitstream/123456789/2983466/1/AU800_5MQyS5.pdf",
+     "type": "government"
     }
    ],
    "benefits": {
@@ -8956,6 +9623,22 @@
     "visibility": "high",
     "evidence": [],
     "watch_out": "Salaries recur and posts are hard to cut later, so add only what the budget can carry. Drug shortages and rushed consultations (Malappuram study) erode trust, and few patients used evening hours at first (8.3%)."
+   },
+   "votes": {
+    "type": "health-care",
+    "felt_as": "household",
+    "beneficiary_households": 33500000,
+    "beneficiary_voters": 100500000,
+    "basis": "10.3% of households name a PHC or additional PHC as where they usually go when sick (NFHS-5, as quoted in a Lok Sabha answer) × 32.5 crore households ≈ 3.35 crore × 3.0 ≈ 10 crore voters. Households using a PHC only now and then, and urban PHC users, are left out, so this is cautious; it could still be smaller where the extra doctors are never hired.",
+    "credit": "shared",
+    "credit_note": "Upgraded PHCs carry the central Ayushman Arogya Mandir name; extra doctors and hours are state-paid",
+    "losers": [],
+    "sources": [
+     "s9",
+     "s6"
+    ],
+    "intensity": "better",
+    "intensity_note": "An upgrade of the health centre people already use."
    }
   },
   {
@@ -9252,6 +9935,22 @@
     "visibility": "high",
     "evidence": [],
     "watch_out": "Families expect medicines at home, but only 26.7% of Kerala's home-care patients got any, which causes frustration. Donations and volunteers vary, so poorer panchayats need a steady grant, and oral morphine must reach PHCs for real pain relief."
+   },
+   "votes": {
+    "type": "health-care",
+    "felt_as": "household",
+    "beneficiary_households": 9000000,
+    "beneficiary_voters": 27000000,
+    "basis": "70 lakh Indians a year need palliative care (entry, lower estimate). Kerala, with 3% of India's people, gives about two-thirds of India's care while only 2–4% of need is met, so it reaches roughly 45–90% of its own need; at 45%, ~31.5 lakh patients a year, and since many die within months, about 3× that (~95 lakh) in five years ≈ 90 lakh households × 3.0 = 2.7 crore voters.",
+    "credit": "state",
+    "credit_note": "State policy delivered through panchayat-paid nurses; families may credit the local council too",
+    "losers": [],
+    "sources": [
+     "s2",
+     "s1"
+    ],
+    "intensity": "new",
+    "intensity_note": "Home visits and pain relief for the very ill, who mostly get nothing today."
    }
   },
   {
@@ -9551,6 +10250,26 @@
     "visibility": "low",
     "evidence": [],
     "watch_out": "Better counting can make reported maternal deaths go up at first, which critics may use; explain this before the first report. Doctors fear blame, so keep reviews anonymous, run by the obstetric society and never used for punishment."
+   },
+   "votes": {
+    "type": "health-care",
+    "felt_as": "shared",
+    "beneficiary_households": null,
+    "beneficiary_voters": null,
+    "basis": "Not counted: this is a confidential audit of deaths by doctors, so no mother receives anything directly. For scale only, the four target states have about 89 lakh births a year (entry), about 4.5 crore in a term, but any gain reaches them through hospital standards they cannot see.",
+    "credit": "unclear",
+    "credit_note": "A confidential review inside hospitals; mothers and families never see it",
+    "losers": [
+     {
+      "who": "Obstetricians and private hospitals",
+      "voters": null,
+      "why": "Must report every maternal death and follow new standards; they fear blame"
+     }
+    ],
+    "sources": [
+     "s9",
+     "s10"
+    ]
    }
   },
   {
@@ -9768,6 +10487,14 @@
      "year": 2026,
      "url": "https://prsindia.org/files/policy/policy_committee_reports/16th_FC_Report_Summary.pdf",
      "type": "other"
+    },
+    {
+     "id": "s10",
+     "title": "Kudumbashree Haritha Karma Sena: Kerala Model of Cleanliness",
+     "publisher": "Local Self Government Department, Government of Kerala",
+     "year": 2025,
+     "url": "https://lsgkerala.gov.in/en/kudumbashree/news/kudumbashree-haritha-karma-sena-kerala-model-cleanliness",
+     "type": "government"
     }
    ],
    "benefits": {
@@ -9855,6 +10582,31 @@
     "visibility": "high",
     "evidence": [],
     "watch_out": "The monthly fee draws complaints, especially when pickups are missed, and auditors found weak monitoring. Free home units were often abandoned (38% of biogas users quit in Alappuzha), and one failed central plant like Brahmapuram can wipe out public trust."
+   },
+   "votes": {
+    "type": "local-works",
+    "felt_as": "household",
+    "beneficiary_households": null,
+    "beneficiary_voters": null,
+    "basis": "No national count of homes without dry-waste pickup exists (entry). For scale only: Kerala's teams took ₹341 crore in fees in a year (LSGD, March 2025), at most about 57 lakh homes at ₹600 a year, roughly half of Kerala's homes after 6+ years and fines; the same share of India's ~21 crore rural homes would be ~10 crore, an upper bound, not a forecast.",
+    "credit": "state",
+    "credit_note": "Collected by local-body women's teams under a state mission; the monthly fee makes it a mixed blessing",
+    "losers": [
+     {
+      "who": "Households made to pay a new ₹50 monthly fee",
+      "voters": null,
+      "why": "The fee draws complaints, especially when pickups are missed; Kerala recovers it with property tax and fines"
+     },
+     {
+      "who": "Informal scrap dealers and waste pickers",
+      "voters": null,
+      "why": "Dry waste goes to the women's teams instead of them"
+     }
+    ],
+    "sources": [
+     "s4",
+     "s10"
+    ]
    }
   },
   {
@@ -10135,6 +10887,28 @@
     "visibility": "high",
     "evidence": [],
     "watch_out": "Riders stayed far below plans (6,000-7,000 a day against 34,000 at full build-out) and only 20 of 78 boats ran after 2.5 years, so slow delivery can become an embarrassment. Fares per km are higher than Kochi Metro's, so poorer commuters may stay away; promise only routes that are funded."
+   },
+   "votes": {
+    "type": "local-works",
+    "felt_as": "shared",
+    "beneficiary_households": 57000,
+    "beneficiary_voters": 171000,
+    "basis": "Kochi carried 21.03 lakh trips in 2024-25 (entry). If 60% are by local regular riders making ~400 trips a year, that is ~3,150 regular riders per city; × 18 cities ≈ 57,000 households × 3.0 = 1.7 lakh voters. Island families who ride now and then, and tourists, are not counted.",
+    "credit": "shared",
+    "credit_note": "Kochi's is state-run, but scaling relies on a draft central scheme paying about half the build cost",
+    "losers": [
+     {
+      "who": "Private boat and bus operators on parallel routes",
+      "voters": null,
+      "why": "Lose riders to subsidised water-metro boats"
+     }
+    ],
+    "sources": [
+     "s1",
+     "s2"
+    ],
+    "intensity": "new",
+    "intensity_note": "A fast, cheap boat service for island families."
    }
   },
   {
@@ -10430,6 +11204,28 @@
     "visibility": "high",
     "evidence": [],
     "watch_out": "Developers often run late (84 got notices in Maharashtra) and land near substations is hard to find, so clear land before bidding and say so honestly. Reliable daytime power can raise pumping where groundwater is already low; pair it with groundwater rules."
+   },
+   "votes": {
+    "type": "power-water-supply",
+    "felt_as": "household",
+    "beneficiary_households": 2200000,
+    "beneficiary_voters": 6600000,
+    "basis": "The entry's 23.8 lakh farm pumps approved for feeder solar under PM-KUSUM C (Dec 2025), at about 22 lakh farm households (allowing for some with two pumps, our assumption), × 3.0 ≈ 66 lakh voters. Smaller if plants run late (84 developers got notices in Maharashtra) or land near substations is not found within the term.",
+    "credit": "shared",
+    "credit_note": "The state power company delivers daytime power under a CM-named scheme, but central PM-KUSUM pays part",
+    "losers": [
+     {
+      "who": "Neighbouring well owners where groundwater is already low",
+      "voters": null,
+      "why": "Reliable daytime power can raise pumping and lower water tables"
+     }
+    ],
+    "sources": [
+     "s3",
+     "s1"
+    ],
+    "intensity": "better",
+    "intensity_note": "Farmers already get some farm power; this gives it in the day, reliably."
    }
   },
   {
@@ -10672,6 +11468,23 @@
     "visibility": "medium",
     "evidence": [],
     "watch_out": "Much of the work is meetings and data that voters never see, so make it visible through named waiting homes, vehicles and a public count of maternal deaths. Register counts can fall because deaths go unreported, so do not claim success on them alone."
+   },
+   "votes": {
+    "type": "health-care",
+    "felt_as": "personal",
+    "beneficiary_households": 9100000,
+    "beneficiary_voters": 27300000,
+    "basis": "About 24 lakh births a year still happen outside a health facility (2.54 crore × 9.4%, entry) × 5 years = 1.2 crore births, less about 1 in 5 that are a mother's second within the term (home births are often higher-order) ≈ 96 lakh mothers, and 5% for shared homes ≈ 91 lakh households × 3.0 ≈ 2.7 crore voters. Smaller in practice: home births are falling fast, and only some women use the vehicles and waiting homes (Meghalaya moved about a quarter of home births into facilities).",
+    "credit": "shared",
+    "credit_note": "ASHAs, ambulances and birth incentives are NHM-funded; waiting homes and vehicles are a CM scheme",
+    "losers": [],
+    "sources": [
+     "s3",
+     "s2",
+     "s1"
+    ],
+    "intensity": "better",
+    "intensity_note": "Better care at births, from services that already exist."
    }
   },
   {
@@ -10924,6 +11737,31 @@
     "visibility": "medium",
     "evidence": [],
     "watch_out": "Staff unions may oppose 'no work, no pay' control by villages; involve them early and pay on time. Committees can be captured or go inactive, so keep women co-chairs and regular audits."
+   },
+   "votes": {
+    "type": "service-delivery",
+    "felt_as": "shared",
+    "beneficiary_households": null,
+    "beneficiary_voters": null,
+    "basis": "Not counted: households in communitised villages do benefit, but the entry sets no target (a voluntary rollout in villages with strong councils, mainly the North-East and Scheduled Areas) and no source counts such villages or measures any gain, so any figure would be a guess.",
+    "credit": "unclear",
+    "credit_note": "Villagers see their own committee running school, clinic and power, not the state",
+    "losers": [
+     {
+      "who": "Teachers, health staff and linemen in communitised villages",
+      "voters": null,
+      "why": "Village committees can withhold pay under 'no work, no pay'"
+     },
+     {
+      "who": "Households that did not pay for power",
+      "voters": null,
+      "why": "Village boards collect bills house by house under a single bulk meter"
+     }
+    ],
+    "sources": [
+     "s1",
+     "s3"
+    ]
    }
   },
   {
@@ -11341,6 +12179,20 @@
      }
     ],
     "watch_out": "Few deaths can hide huge damage: Cyclone Fani (2019) killed 64 but damaged 5.56 lakh houses, and people also judge relief and power restoration. Shelters and volunteers decay in calm years, so fund upkeep and hold the drill every year, not only before a storm."
+   },
+   "votes": {
+    "type": "disaster-relief",
+    "felt_as": "shared",
+    "beneficiary_households": null,
+    "beneficiary_voters": null,
+    "basis": "Not counted: the entry has no count of people in cyclone-prone coastal villages, and how many are moved to safety depends on how many storms hit in a term. For scale, Odisha alone evacuated about 12 lakh people before Fani (2019) and 8.1 lakh before Dana (2024).",
+    "credit": "state",
+    "credit_note": "Evacuation is run by state and district staff; central forecasts and World Bank shelter money are less seen",
+    "losers": [],
+    "sources": [
+     "s8",
+     "s21"
+    ]
    }
   },
   {
@@ -11644,6 +12496,29 @@
     "visibility": "medium",
     "evidence": [],
     "watch_out": "Ragi incomes depend on the support-price purchase, so this becomes a yearly bill that is hard to withdraw; Odisha's 31% cut for 2026-27 alarmed farmers. Ration-card holders were slow to take ragi, so check demand before buying large stocks."
+   },
+   "votes": {
+    "type": "jobs-income",
+    "felt_as": "household",
+    "beneficiary_households": 13800000,
+    "beneficiary_voters": 41400000,
+    "basis": "The entry's scale is all 138 lakh hectares under millets (2019); at about 1 hectare of millets per farm household that is about 1.38 crore households × 3.0 ≈ 4.1 crore voters (Odisha's own mission farmers have only 0.44 ha each, so this is the cautious end). It is an upper limit: Odisha reached only 1.3 lakh farmers and 1.5% of its sown area, about 60,000 sold ragi to the state, and ration-card holders who get ragi instead of rice are not counted.",
+    "credit": "state",
+    "credit_note": "State mission pays incentives and its cooperative buys ragi; the support price itself is set by the Centre",
+    "losers": [
+     {
+      "who": "Private traders who bought ragi below the support price",
+      "voters": null,
+      "why": "State buying at MSP takes their margin"
+     }
+    ],
+    "sources": [
+     "s7",
+     "s1",
+     "s4"
+    ],
+    "intensity": "better",
+    "intensity_note": "Farmers already grow millets; they get seed, advice and a buyer."
    }
   },
   {
@@ -11941,6 +12816,33 @@
     "visibility": "medium",
     "evidence": [],
     "watch_out": "Staff unions may resist personal fines, so pair them with enough staff, computers and connectivity. Officials can meet deadlines by rejecting forms; publish rejection rates by district, not just 'disposed' counts."
+   },
+   "votes": {
+    "type": "service-delivery",
+    "felt_as": "personal",
+    "beneficiary_households": 162500000,
+    "beneficiary_voters": 487500000,
+    "basis": "Bihar reports 52 crore applications since 2011 (entry), about 3.7 crore a year for ~13 crore people, or ~1.5 per household a year, so most households apply at least once in five years. We conservatively count half of India's 32.5 crore households = 16.25 crore × 3.0 = 48.75 crore voters. A gross figure: about 20 states already have such laws, so for them the extra gain is small.",
+    "credit": "unclear",
+    "credit_note": "Few people know the law exists. They notice faster certificates, and may credit the local office rather than the government.",
+    "losers": [
+     {
+      "who": "Touts and middlemen at government offices",
+      "voters": null,
+      "why": "Dated receipts and deadlines cut fees for speeding up certificates"
+     },
+     {
+      "who": "Officials facing personal fines",
+      "voters": null,
+      "why": "Appeal officers can fine staff who miss deadlines"
+     }
+    ],
+    "sources": [
+     "s2",
+     "s5"
+    ],
+    "intensity": "small",
+    "intensity_note": "People already apply for certificates; the law sets deadlines."
    }
   },
   {
@@ -12205,6 +13107,26 @@
     "visibility": "low",
     "evidence": [],
     "watch_out": "Owners resent fines and many pits silt up within 3-4 years, so pair the rule with pre-monsoon checks and fix government buildings first. Do not oversell it: Chennai still ran short of water in the 2019 drought."
+   },
+   "votes": {
+    "type": "rules-reforms",
+    "felt_as": "shared",
+    "beneficiary_households": null,
+    "beneficiary_voters": null,
+    "basis": "Not counted: the benefit is groundwater that may last longer in shared aquifers, which no source has measured (one Chennai area rose 3 m, partly from heavy rain), and the entry has no count of urban buildings. Building owners carry the cost.",
+    "credit": "unclear",
+    "credit_note": "A building rule; any rise in well water is slow and not traced back to the state",
+    "losers": [
+     {
+      "who": "Owners of existing buildings",
+      "voters": null,
+      "why": "Must build and repair recharge pits at their own cost and face fines"
+     }
+    ],
+    "sources": [
+     "s1",
+     "s3"
+    ]
    }
   },
   {
@@ -12466,6 +13388,13 @@
      "year": null,
      "url": "https://drishtiias.com/pdf/free-medicine-scheme-of-rajasthan.pdf",
      "type": "report"
+    },
+    {
+     "id": "s12",
+     "title": "Lok Sabha unstarred question 800 (answer quoting NFHS-5 2019-21: source of health care households generally use)",
+     "publisher": "Lok Sabha / Ministry of Health and Family Welfare",
+     "url": "https://eparlib.sansad.in/bitstream/123456789/2983466/1/AU800_5MQyS5.pdf",
+     "type": "government"
     }
    ],
    "benefits": {
@@ -12550,6 +13479,33 @@
     "visibility": "high",
     "evidence": [],
     "watch_out": "Local buyers, some suppliers and middlemen lose business and may resist, and tenders can attract cartels. A bad batch or long stock-outs quickly becomes a scandal (CAG found gaps in Tamil Nadu in 2024), so test every batch and publish stock levels."
+   },
+   "votes": {
+    "type": "service-delivery",
+    "felt_as": "household",
+    "beneficiary_households": 140000000,
+    "beneficiary_voters": 420000000,
+    "basis": "50.1% of households usually use public health facilities (NFHS-5, as quoted in a Lok Sabha answer) × 32.5 crore ≈ 16.3 crore; leaving out Tamil Nadu, Rajasthan and Kerala (about 14% of people), which already have the model, ≈ 14 crore households × 3.0 ≈ 42 crore voters. The felt gain is fewer stock-outs, not a new benefit (every state already has a free-medicines policy), and it shrinks further where other states' corporations already work well.",
+    "credit": "unclear",
+    "credit_note": "A back-office buyer; patients notice stocked shelves, credit only if branded as free medicines",
+    "losers": [
+     {
+      "who": "Local drug buyers, some suppliers and middlemen",
+      "voters": null,
+      "why": "Pooled open tenders cut their business; cartels may resist"
+     },
+     {
+      "who": "Private chemists near government facilities",
+      "voters": null,
+      "why": "Fewer patients sent out to buy medicines"
+     }
+    ],
+    "sources": [
+     "s12",
+     "s10"
+    ],
+    "intensity": "small",
+    "intensity_note": "Patients already use these clinics; medicines are in stock more often."
    }
   },
   {
@@ -12882,6 +13838,26 @@
     "visibility": "low",
     "evidence": [],
     "watch_out": "Clinical doctors may oppose losing posts or promotions; Odisha protected clinicians' promotion paths to reduce resistance. Renaming posts without a separate budget and legal powers gives neither health gains nor credit."
+   },
+   "votes": {
+    "type": "health-care",
+    "felt_as": "shared",
+    "beneficiary_households": null,
+    "beneficiary_voters": null,
+    "basis": "Not counted: a management cadre has no direct beneficiaries. Its gains (outbreaks caught sooner, maternal deaths reviewed) reach everyone a little, but no study measures them and there is nothing a household receives.",
+    "credit": "unclear",
+    "credit_note": "A back-office staffing reform; patients do not see who manages the PHC",
+    "losers": [
+     {
+      "who": "Clinical government doctors",
+      "voters": null,
+      "why": "Can lose posts or promotion routes when medical officer posts become public health posts (Odisha converted 578 of 6,719)"
+     }
+    ],
+    "sources": [
+     "s5",
+     "s1"
+    ]
    }
   },
   {
@@ -13154,6 +14130,27 @@
     "visibility": "medium",
     "evidence": [],
     "watch_out": "Hostels built where few factories hire women stay empty. Employer-run dormitories can restrict women's freedom, so keep state or independent management."
+   },
+   "votes": {
+    "type": "private-goods",
+    "felt_as": "personal",
+    "beneficiary_households": 100000,
+    "beneficiary_voters": 300000,
+    "basis": "Illustrative only: the entry has no national scale, so we use its funding note's 1 lakh beds; beds open in years 2–3 of a term, so about 1 lakh women from as many households × 3.0 ≈ 3 lakh voters (perhaps 1.5 lakh households with turnover). Many residents stay registered to vote in their home districts.",
+    "credit": "state",
+    "credit_note": "Hostels run by state corporations (SIPCOT, Tamil Nadu Working Women's Hostels Corporation)",
+    "losers": [
+     {
+      "who": "Private hostel and paying-guest owners near factory clusters",
+      "voters": null,
+      "why": "Lose tenants to cheaper state-run beds"
+     }
+    ],
+    "sources": [
+     "s2"
+    ],
+    "intensity": "new",
+    "intensity_note": "A safe, affordable bed near work that did not exist before."
    }
   },
   {
@@ -13411,6 +14408,14 @@
      "year": 2023,
      "url": "https://www.oneindia.com/hyderabad/what-went-wrong-for-brs-in-telangana-polls-the-findings-of-lokniti-csds-survey-is-here-3698745.html",
      "type": "news"
+    },
+    {
+     "id": "s14",
+     "title": "Sample Registration System (SRS) Statistical Report 2021 (births by birth order: 86.1% first or second)",
+     "publisher": "Office of the Registrar General, India",
+     "year": 2021,
+     "url": "https://censusindia.gov.in/nada/index.php/catalog/45556/download/49753/SRS_STAT_2021.pdf",
+     "type": "data"
     }
    ],
    "benefits": {
@@ -13508,6 +14513,30 @@
      }
     ],
     "watch_out": "A scheme named after one leader is easy for the next government to drop, as reportedly happened in Telangana, so use a neutral name. Costs rise as more births move to government hospitals, and late payments turn a gift into a grievance."
+   },
+   "votes": {
+    "type": "cash-transfer",
+    "felt_as": "personal",
+    "beneficiary_households": 51000000,
+    "beneficiary_voters": 153000000,
+    "basis": "About 1.5 crore public-hospital births a year (2.54 crore × 58.6%, entry) × 86% that are first or second births (SRS 2021) × 5 years ≈ 6.45 crore births, less about 1 in 6 that are a mother's second in the same term and 5% for shared homes ≈ 5.1 crore households × 3.0 ≈ 15.3 crore voters. Higher-order births are more common in public hospitals, so the 86% may be generous; the scheme would also pull more births into public hospitals.",
+    "credit": "state",
+    "credit_note": "Named after the CM and handed over in state hospitals; PMMVY and JSY pay part of the same cash",
+    "losers": [
+     {
+      "who": "Private maternity hospitals and nursing homes",
+      "voters": null,
+      "why": "Births move to government hospitals"
+     }
+    ],
+    "sources": [
+     "s10",
+     "s1",
+     "s14",
+     "s4"
+    ],
+    "intensity": "new",
+    "intensity_note": "Up to ₹12,000 and a baby kit, far more than the small existing payment."
    }
   },
   {
@@ -13811,6 +14840,28 @@
      }
     ],
     "watch_out": "Contractors removed a third less silt than estimated and works ran late (CAG), so let villagers check measurements. Tanks need yearly upkeep: restored tanks in Telangana breached in the 2024 floods after maintenance lapsed."
+   },
+   "votes": {
+    "type": "local-works",
+    "felt_as": "shared",
+    "beneficiary_households": 3300000,
+    "beneficiary_voters": 9900000,
+    "basis": "Telangana aimed to bring 10 lakh acres back under 46,531 tanks (entry), ~21.5 acres a tank, or ~8.6 farm households at about 2.5 acres each; × 3,81,805 census tanks (entry) ≈ 33 lakh households × 3.0 = 99 lakh voters. Many census tanks are small or private and 10 lakh acres was a target, but farmers already in tank commands and silt users are left out.",
+    "credit": "state",
+    "credit_note": "Telangana branded and paid for the mission; tanks repaired with central RRR money would be co-branded",
+    "losers": [
+     {
+      "who": "Farmers cultivating dry tank beds",
+      "voters": null,
+      "why": "Fuller, restored tanks cover land they farm or have encroached"
+     }
+    ],
+    "sources": [
+     "s5",
+     "s2"
+    ],
+    "intensity": "better",
+    "intensity_note": "The tanks exist; restoring them brings water back to fields."
    }
   },
   {
@@ -14157,6 +15208,21 @@
      }
     ],
     "watch_out": "Once started it is very hard to stop: Telangana's 2023 scheme halted after December 2023, and its 2026 relaunch plan with smaller portions drew teachers' complaints. One food-safety scare becomes big news, so fund it as a yearly budget line with strict kitchen checks."
+   },
+   "votes": {
+    "type": "private-goods",
+    "felt_as": "personal",
+    "beneficiary_households": 80000000,
+    "beneficiary_voters": 240000000,
+    "basis": "11.2 crore children in Balvatika and Classes 1–8 get the PM POSHAN lunch (entry); over five years the 9 classes plus 4 new intakes make about 13 cohorts × 1.24 crore ≈ 16 crore children, ÷ 2 for brothers and sisters (our assumption) ≈ 8 crore households × 3.0 ≈ 24 crore voters. Smaller if it starts in high-undernutrition districts, as the entry suggests, or if children skip the meal.",
+    "credit": "state",
+    "credit_note": "Paid by the state and served under the CM's name; PM POSHAN pays only for lunch",
+    "losers": [],
+    "sources": [
+     "s1"
+    ],
+    "intensity": "new",
+    "intensity_note": "A daily breakfast at school is a new meal, felt every school day."
    }
   },
   {
@@ -14458,6 +15524,29 @@
      }
     ],
     "watch_out": "Volunteers' pay and workload must be fair or the service stalls. Report how many patients have BP and sugar under control, not just kits handed out, or critics will call it mere distribution."
+   },
+   "votes": {
+    "type": "health-care",
+    "felt_as": "personal",
+    "beneficiary_households": 95000000,
+    "beneficiary_voters": 285000000,
+    "basis": "31.5 crore adults have high BP (ICMR-INDIAB, entry); we assume one in three get diagnosed and onto monthly home delivery in a term (many treated patients stay with private doctors) ≈ 10.5 crore patients, about 1.1 per patient household ≈ 9.5 crore households × 3.0 ≈ 28.5 crore voters. Tamil Nadu's official count (1.86 crore of about 7.7 crore people) would imply more, but it counts kits and services, not checked patients; diabetes-only patients are left out.",
+    "credit": "state",
+    "credit_note": "State-branded home visits by state volunteers; NHM's NCD programme pays for drugs and screening",
+    "losers": [
+     {
+      "who": "Private clinics and chemists serving BP and diabetes patients",
+      "voters": null,
+      "why": "About 30% of patients moved to public care within a year"
+     }
+    ],
+    "sources": [
+     "s3",
+     "s1",
+     "s4"
+    ],
+    "intensity": "new",
+    "intensity_note": "Blood pressure and sugar medicines delivered at home every month."
    }
   },
   {
@@ -14661,6 +15750,14 @@
      "year": 2026,
      "url": "https://openthemagazine.com/india/tamil-nadus-political-earthquake-everything-you-need-to-know-about-the-2026-assembly-election-results",
      "type": "news"
+    },
+    {
+     "id": "s9",
+     "title": "All India Survey on Higher Education 2021-22",
+     "publisher": "Ministry of Education",
+     "year": 2024,
+     "url": "https://education.gov.in/sites/upload_files/mhrd/files/statistics-new/AISHE%20Book_2021-22_4.pdf",
+     "type": "data"
     }
    ],
    "benefits": {
@@ -14738,6 +15835,29 @@
      }
     ],
     "watch_out": "The bill grows every year as new students join, and boys' families will ask for the same (Tamil Nadu added a boys' scheme in 2024). Without an evaluation, critics can say it pays students who would have gone to college anyway."
+   },
+   "votes": {
+    "type": "cash-transfer",
+    "felt_as": "personal",
+    "beneficiary_households": 14000000,
+    "beneficiary_voters": 42000000,
+    "basis": "Tamil Nadu budgets ₹730 crore a year (entry) ÷ ₹12,000 ≈ 6.1 lakh students. Scaled by population (7.7 of 142 crore) and cut for Tamil Nadu's higher college enrolment (GER 47 vs 28.4, AISHE 2021-22) ≈ 70 lakh students paid at a time; with ~22 lakh new entrants a year, ~1.6 crore students in five years, less 10% siblings ≈ 1.4 crore households × 3.0 = 4.2 crore voters.",
+    "credit": "state",
+    "credit_note": "₹1,000 a month credited by the state under a state scheme name; students and parents see it as state money",
+    "losers": [
+     {
+      "who": "Students from private and English-medium schools",
+      "voters": null,
+      "why": "Left out of a payment their college classmates get; boys' families pressed for parity in Tamil Nadu"
+     }
+    ],
+    "sources": [
+     "s3",
+     "s4",
+     "s9"
+    ],
+    "intensity": "new",
+    "intensity_note": "₹1,000 a month to students in college."
    }
   },
   {
@@ -15095,6 +16215,28 @@
      }
     ],
     "watch_out": "Late wages (144 days on average in one Odisha sample) and unfunded promises turn a guarantee into a grievance. Once it is law it is hard to withdraw, so budget for it every year."
+   },
+   "votes": {
+    "type": "jobs-income",
+    "felt_as": "household",
+    "beneficiary_households": 3200000,
+    "beneficiary_voters": 9600000,
+    "basis": "The entry's 32 lakh town households doing paid work in a year at Rajasthan's rate (1.44 lakh × 22, scaled by 2011 town population) × 3.0 ≈ 96 lakh voters. Rajasthan's 41% is a since-launch share, so one year may be lower; more job-card homes might work over five years, which we do not add.",
+    "credit": "state",
+    "credit_note": "State-named and run by town councils; there is no central urban jobs scheme to share the credit",
+    "losers": [
+     {
+      "who": "Job-card families who get little or no work, or are paid late",
+      "voters": null,
+      "why": "In Rajasthan 59% of job-card homes had not worked by May 2024; one Odisha sample waited 144 days for wages"
+     }
+    ],
+    "sources": [
+     "s3",
+     "s8"
+    ],
+    "intensity": "new",
+    "intensity_note": "Paid work on demand in towns, which had no guarantee."
    }
   },
   {
@@ -15384,6 +16526,29 @@
     "visibility": "medium",
     "evidence": [],
     "watch_out": "Yields can dip in the first years and AP gives no cash support then, so some farmers drop out; fertiliser dealers also lose sales. Enrolment targets invite padded numbers, so pay for an independent check before claiming success."
+   },
+   "votes": {
+    "type": "jobs-income",
+    "felt_as": "household",
+    "beneficiary_households": 1819000,
+    "beneficiary_voters": 5457000,
+    "basis": "18.19 lakh farmers enrolled in the National Mission on Natural Farming (PIB, March 2026), one per household × 3.0 ≈ 55 lakh voters. Smaller if enrolment is padded (Down To Earth) or farmers drop out when yields dip in the first years; AP alone enrolled 10.6 lakh, so AP-level depth nationwide would be far larger than the entry's scale.",
+    "credit": "shared",
+    "credit_note": "The central mission pays ₹4,000 an acre; training runs through state SHG federations",
+    "losers": [
+     {
+      "who": "Fertiliser and pesticide dealers",
+      "voters": null,
+      "why": "Farmers stop buying chemical inputs"
+     }
+    ],
+    "sources": [
+     "s5",
+     "s6",
+     "s1"
+    ],
+    "intensity": "better",
+    "intensity_note": "Training and inputs for farmers already farming."
    }
   },
   {
@@ -15766,6 +16931,29 @@
      }
     ],
     "watch_out": "In Delhi the clinics were tied to one party and were shut or renamed after the government changed, so give them a neutral public name. Per-patient pay led to fake-patient claims in Punjab and one-minute consultations in Delhi, which critics will use unless checks start on day one."
+   },
+   "votes": {
+    "type": "health-care",
+    "felt_as": "personal",
+    "beneficiary_households": 44500000,
+    "beneficiary_voters": 133500000,
+    "basis": "In early 2020, about 4.5 years after launch, 37.5% of Delhi respondents had used a mohalla clinic (Lokniti, entry). India's 52.2 crore city people (entry) ÷ 4.4 ≈ 11.9 crore households × 37.5% ≈ 4.45 crore households × 3.0 = 13.35 crore voters.",
+    "credit": "state",
+    "credit_note": "Lokniti: 89% (2020) and 92.5% (2025) of Delhi users credited the state government",
+    "losers": [
+     {
+      "who": "Private clinics, chemists and labs near new clinics",
+      "voters": null,
+      "why": "Lose patients to free consultations, medicines and tests"
+     }
+    ],
+    "sources": [
+     "s14",
+     "s15",
+     "s11"
+    ],
+    "intensity": "new",
+    "intensity_note": "A free doctor and medicines in the neighbourhood."
    }
   },
   {
@@ -16271,6 +17459,35 @@
      }
     ],
     "watch_out": "Costs rise every year, and unpaid dues to bus corporations mean fewer buses or fare rises for men (Karnataka owed ₹5,800 crore in December 2026). It is almost impossible to withdraw, and crowding or rude staff (54% of surveyed Delhi women reported insulting remarks) can turn thanks into anger."
+   },
+   "votes": {
+    "type": "private-goods",
+    "felt_as": "personal",
+    "beneficiary_households": 105000000,
+    "beneficiary_voters": 315000000,
+    "basis": "In Delhi, 49.5% of voters said they or their family had benefited three months in (Lokniti 2020) and 64.6% by 2025; many states run few state buses, so we assume half of Delhi's 2025 rate nationally (our assumption): 32% × 97.97 crore ≈ 31.5 crore voters, ≈ 10.5 crore households at 3.0. Regular riders are fewer: in Delhi in 2020, 33% of voters used a bus at least weekly.",
+    "credit": "state",
+    "credit_note": "Delhi surveys: about 9 in 10 who benefited credited the state government (Lokniti 2020, 2025)",
+    "losers": [
+     {
+      "who": "Male bus passengers",
+      "voters": null,
+      "why": "Fewer buses or higher fares when states fall behind paying bus companies (Karnataka owed ₹5,800 crore)"
+     },
+     {
+      "who": "Private bus, auto and shared-taxi operators",
+      "voters": null,
+      "why": "Lose women passengers to free state buses"
+     }
+    ],
+    "sources": [
+     "s18",
+     "s20",
+     "s11",
+     "s10"
+    ],
+    "intensity": "new",
+    "intensity_note": "Free rides on every trip: money saved every day."
    }
   },
   {
@@ -16548,6 +17765,14 @@
      "year": 2021,
      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1731473",
      "type": "government"
+    },
+    {
+     "id": "s15",
+     "title": "Report on Metering status of Feeders, DTs and Consumers as on 31st March 2024",
+     "publisher": "Central Electricity Authority",
+     "year": 2024,
+     "url": "https://cea.nic.in/wp-content/uploads/notification/2024/09/Report_on_Metering_status_of_Feeders_DTs_and_Consumers__as_on_31st_March_2024.pdf",
+     "type": "data"
     }
    ],
    "benefits": {
@@ -16651,6 +17876,39 @@
      }
     ],
     "watch_out": "Farmers dislike rationing, and in Gujarat water buyers paid 30-50% more, so plan help for small farmers and the landless who buy water. The biggest risk is raising farm hours later under pressure, which wipes out the savings."
+   },
+   "votes": {
+    "type": "power-water-supply",
+    "felt_as": "household",
+    "beneficiary_households": 32000000,
+    "beneficiary_voters": 96000000,
+    "basis": "31,119 mixed farm feeders still to be separated (Rajya Sabha, Dec 2024) × about 1,370 consumers per feeder (34.18 crore consumers on about 2.50 lakh feeders, CEA 2024) ≈ 4.3 crore connections; taking about three in four as homes ≈ 3.2 crore households × 3.0 ≈ 9.6 crore voters. Rural supply hours have risen a lot since Gujarat's 2003-06 rollout, so the felt gain is steadier power and voltage rather than a jump from blackouts; it also depends on states keeping the farm-power schedule.",
+    "credit": "shared",
+    "credit_note": "Central RDSS pays for the wiring; villagers see the state power company's 24-hour supply",
+    "losers": [
+     {
+      "who": "Farmers whose pump hours are rationed to a fixed schedule",
+      "voters": null,
+      "why": "They lose unscheduled power on mixed lines and may get fewer hours"
+     },
+     {
+      "who": "Marginal farmers and landless people who buy water",
+      "voters": null,
+      "why": "In Gujarat pump owners raised water prices 30-50%"
+     },
+     {
+      "who": "Pump owners drawing unmetered or illegal power from village lines",
+      "voters": null,
+      "why": "Separate, metered farm lines cut it off"
+     }
+    ],
+    "sources": [
+     "s4",
+     "s15",
+     "s1"
+    ],
+    "intensity": "better",
+    "intensity_note": "Homes already have power; this makes it round the clock."
    }
   },
   {
@@ -16914,6 +18172,28 @@
     "visibility": "medium",
     "evidence": [],
     "watch_out": "Equipment that breaks or sits unused becomes a symbol of waste, so budget for repairs and teacher training. Enrolment can still fall as births fall, so do not promise numbers you cannot control."
+   },
+   "votes": {
+    "type": "schooling",
+    "felt_as": "personal",
+    "beneficiary_households": 90000000,
+    "beneficiary_voters": 270000000,
+    "basis": "12.16 crore children are in government schools (UDISE+ 2024-25, entry) plus 4 new Class 1 cohorts of ~1 crore = ~16.2 crore children in five years ÷ 1.8 school-age children per household over that span ≈ 9 crore households × 3.0 = 27 crore voters. A gross figure: many states already have smart classrooms, so the extra gain there is smaller.",
+    "credit": "state",
+    "credit_note": "State school department and KITE brand the classrooms; MLAs open the ₹5 crore flagship schools",
+    "losers": [
+     {
+      "who": "Low-fee and unrecognised private schools",
+      "voters": null,
+      "why": "Lose pupils to upgraded government schools; Kerala also closed unrecognised schools"
+     }
+    ],
+    "sources": [
+     "s5",
+     "s1"
+    ],
+    "intensity": "better",
+    "intensity_note": "Children already attend these schools; the classrooms improve."
    }
   },
   {
@@ -17237,6 +18517,22 @@
      }
     ],
     "watch_out": "Marriage may simply move to just after 18, and critics will point to the state's still-high child-marriage rate, so publish honest numbers. False 'unmarried' declarations and late payments need checks, and a ₹25,000 promise is hard to cut later."
+   },
+   "votes": {
+    "type": "cash-transfer",
+    "felt_as": "personal",
+    "beneficiary_households": 55000000,
+    "beneficiary_voters": 165000000,
+    "basis": "The entry's upper bound of 3.2 crore girls in Classes 9–12 plus four new Class 9 intakes of about 93 lakh ≈ 6.9 crore girls in a term, ÷ 1.25 for sisters ≈ 5.5 crore households × 3.0 ≈ 16.5 crore voters. An income limit like West Bengal's would cut this, yet in West Bengal 34% of voters said a household member had benefited in the last five years (Lokniti 2021).",
+    "credit": "state",
+    "credit_note": "96% of West Bengal families who benefited credited the state government (Lokniti 2021)",
+    "losers": [],
+    "sources": [
+     "s8",
+     "s9"
+    ],
+    "intensity": "new",
+    "intensity_note": "Yearly cash and a lump sum for girls who stay in school and unmarried."
    }
   },
   {
